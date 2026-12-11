@@ -1,0 +1,135 @@
+{
+  "zero_call_resume": {
+    "before": {
+      "usage_lines": 141,
+      "sha256": {
+        "kb/cards_critique.parquet": "180dbbe0240d568c22db1fbf455d3a423f747b71370ad4322d0ed42999b99e03",
+        "kb/kb.duckdb": "12a9f057a1d1553fbe164c257d560eb26d6a4b3a1eb704957180711ac97af557",
+        "kb/base_rates.parquet": "440b1dce1cd4b8d62740250eadf3c92eb5bf766e0c102745d26740df885329ad"
+      },
+      "mtimes": {
+        "kb/cards_critique.parquet": 1794489859768131800,
+        "kb/kb.duckdb": 1794490018279405700,
+        "kb/base_rates.parquet": 1794490018295675800
+      }
+    },
+    "after": {
+      "usage_lines": 141,
+      "sha256": {
+        "kb/cards_critique.parquet": "180dbbe0240d568c22db1fbf455d3a423f747b71370ad4322d0ed42999b99e03",
+        "kb/kb.duckdb": "12a9f057a1d1553fbe164c257d560eb26d6a4b3a1eb704957180711ac97af557",
+        "kb/base_rates.parquet": "440b1dce1cd4b8d62740250eadf3c92eb5bf766e0c102745d26740df885329ad"
+      },
+      "mtimes": {
+        "kb/cards_critique.parquet": 1794489859768131800,
+        "kb/kb.duckdb": 1794490018279405700,
+        "kb/base_rates.parquet": 1794490018295675800
+      }
+    },
+    "all_pairs_skipped": true,
+    "build_status": "unchanged"
+  },
+  "indexes": {
+    "a": {
+      "documents": 9721,
+      "loaded": true,
+      "sample_card_ids": [
+        "D:ccie-w16966",
+        "D:ccie-w28707",
+        "D:ccie-w23125"
+      ],
+      "scores": [
+        5.950310707092285,
+        5.747159004211426,
+        5.734709739685059
+      ]
+    },
+    "b": {
+      "documents": 155,
+      "loaded": true,
+      "sample_card_ids": [
+        "T:roth2023trending:DID-ANTICIPATION:2",
+        "T:roth2023trending:DID-PT-TREND:1",
+        "T:roth2023trending:ANY-BAD-CONTROLS"
+      ],
+      "scores": [
+        4.666610240936279,
+        3.5393176078796387,
+        3.063580274581909
+      ]
+    }
+  },
+  "counts": {
+    "design_cards": 9721,
+    "threat_cards": 155,
+    "critique_cards": 3,
+    "base_rates_threat": 3779,
+    "base_rates_method": 465,
+    "papers": 19
+  },
+  "max_denominators": {
+    "DID": 3,
+    "IV": 4,
+    "SSIV": 2
+  },
+  "critique_quotes_passed": 19,
+  "critique_quotes_total": 19,
+  "temporal_and_unique_paper_checks_passed": true,
+  "pytest": {
+    "summary": "338 passed",
+    "seconds": 23.14
+  },
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  },
+  "usage_lines_final": 141,
+  "truncated_pair_inputs": [
+    {
+      "pair_id": "institutions",
+      "source_paper_id": "acemoglu2012institutions",
+      "input_characters": 156126,
+      "available_characters": 160080,
+      "included_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "truncated": true,
+      "truncated_pages": [
+        30,
+        31
+      ],
+      "excluded_pages": []
+    }
+  ],
+  "all_pair_inputs_untruncated": false
+}

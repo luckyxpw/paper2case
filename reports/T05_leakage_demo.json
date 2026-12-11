@@ -1,0 +1,406 @@
+{
+  "request": {
+    "design": "IV",
+    "motif_ids": [
+      "IV-INSTRUMENT-SPEC",
+      "IV-EXCLUSION",
+      "ANY-DYNAMICS"
+    ],
+    "threat_text": "rainfall growth mean reversion agricultural income conflict persistence",
+    "query_fields": [
+      "O"
+    ],
+    "as_of_year": 2004,
+    "exclude_paper_ids": [
+      "miguel2004conflict"
+    ],
+    "k": 10
+  },
+  "B": {
+    "results": [
+      {
+        "card_id": "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-EXCLUSION",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "diagnostic_test",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Historical mortality may affect current income through settlement-related culture or population composition, rather than solely through institutions.",
+        "mechanism": "If settlers brought productive cultural attributes or European ancestry independently affects income, mortality-induced settlement changes could influence performance outside the institutional channel.",
+        "response_detail": "The authors use settlement in 1900 and early institutional measures as additional or alternative instruments. Overidentifying restrictions are never rejected; adding log mortality directly gives, for example, -0.06 (s.e. 0.07). They also control for current European descent and report that institutions remain significant. They qualify the overidentification results by the tests' power and explicit",
+        "linked_critique_ids": [],
+        "score": 2.0,
+        "motif_match": true,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 1.0,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-EXCLUSION",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Historical settler mortality may capture direct effects of climate and the current disease environment on income rather than only the effect of institutions.",
+        "mechanism": "Persistent climate and malaria exposure could connect historical European mortality to present productivity and health through channels outside institutions.",
+        "response_detail": "The authors control for temperature and humidity and for the population share exposed to endemic falciporum malaria in 1994. The prose reports an institutional coefficient of 0.76 (s.e. 0.27), compared with 0.95 at baseline, while malaria is insignificant. They also argue that local immunity and the endogeneity of malaria prevalence weaken the direct-disease interpretation.",
+        "linked_critique_ids": [],
+        "score": 1.766318,
+        "motif_match": true,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.7663176554724321,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:angrist1991qob:IV-EXCLUSION:2",
+        "paper_id": "angrist1991qob",
+        "source_paper_id": "angrist1991qob",
+        "design": "IV",
+        "available_year": 1991,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-EXCLUSION",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "I",
+          "J"
+        ],
+        "threat_statement": "Quarter of birth also determines age, which can affect earnings independently of schooling. Simple Wald estimates for younger men therefore confound schooling returns with life-cycle earnings growth.",
+        "mechanism": "First-quarter births are older but have less schooling. On an upward-sloping age-earnings profile, their age advantage offsets the earnings difference attributable to schooling, biasing the estimated return downward.",
+        "response_detail": "The authors focus primarily on men aged 40–49, whose age-earnings profile is approximately flat, and estimate TSLS specifications with within-year quadratic age controls. For men aged 30–39, the simple Wald return is trivial and insignificant, whereas TSLS returns are positive and significant; adding age and age-squared raises the TSLS estimate further.",
+        "linked_critique_ids": [],
+        "score": 1.607085,
+        "motif_match": true,
+        "is_cross_field": true,
+        "score_components": {
+          "bm25": 0.6070850888194271,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Later nineteenth-century military mortality may understate the mortality civilian settlers would have faced because military medicine and campaign management improved.",
+        "mechanism": "Mortality observed during short, managed campaigns captures medical and operational conditions as well as the settlement disease environment, making the timing of the instrument consequential.",
+        "response_detail": "The authors use the earliest available mortality observation for each country and separately estimate the model using only the early Curtin data. That 17-country sample produces institutional coefficients of 1.0 and 1.1, both significant. They retain Ethiopia despite acknowledging that its successful campaign understates settler mortality.",
+        "linked_critique_ids": [],
+        "score": 1.0,
+        "motif_match": true,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.0,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:angrist1991qob:IV-EXCLUSION:1",
+        "paper_id": "angrist1991qob",
+        "source_paper_id": "angrist1991qob",
+        "design": "IV",
+        "available_year": 1991,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-EXCLUSION",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "diagnostic_test",
+        "response_outcome": "mixed",
+        "severity": "medium",
+        "fields": [
+          "I",
+          "J"
+        ],
+        "threat_statement": "Age at school entry could affect academic performance and earnings independently of completed schooling. This would invalidate quarter of birth as an excluded instrument.",
+        "mechanism": "If first-quarter births benefit from entering school older, they may have greater unobserved ability at a given schooling level despite completing less schooling. If employers reward that ability, season-of-birth IV estimates understate the schooling return; the authors treat this psychological mechanism as hypothetical.",
+        "response_detail": "The authors examine postsecondary schooling and earnings among college graduates, whose schooling was not prolonged by compulsory attendance. Postsecondary patterns are weaker and different, although some differences remain statistically significant. Quarter-of-birth earnings effects among college graduates are insignificant: the 1970 joint test does not reject at the 25 percent level, with simila",
+        "linked_critique_ids": [],
+        "score": 1.0,
+        "motif_match": true,
+        "is_cross_field": true,
+        "score_components": {
+          "bm25": 0.0,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:angrist1991qob:IV-EXCLUSION:3",
+        "paper_id": "angrist1991qob",
+        "source_paper_id": "angrist1991qob",
+        "design": "IV",
+        "available_year": 1991,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-EXCLUSION",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "argument_only",
+        "response_outcome": "na",
+        "severity": "low",
+        "fields": [
+          "I",
+          "J"
+        ],
+        "threat_statement": "Quarter of birth is related to World War II veteran status for men born between 1925 and 1928, potentially introducing an earnings channel other than schooling.",
+        "mechanism": "If birth timing affects military service and service affects earnings, the quarter-of-birth instrument captures a veteran earnings effect as well as the schooling effect.",
+        "response_detail": "The authors state that men born after 1930 were not covered by the World War II draft and that the veteran earnings premium for men born in 1925–1928 is negative but very close to zero.",
+        "linked_critique_ids": [],
+        "score": 1.0,
+        "motif_match": true,
+        "is_cross_field": true,
+        "score_components": {
+          "bm25": 0.0,
+          "motif": 1
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "motif_other_label": null,
+        "layer": "inference",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "The estimated institutional effect could be driven by the Neo-Europes or African observations.",
+        "mechanism": "Extreme regional observations may dominate the cross-country mortality-institutions-income relationship.",
+        "response_detail": "Dropping the United States, Canada, Australia, and New Zealand gives coefficients of 1.29 (s.e. 0.37) without latitude and 1.20 (s.e. 0.35) with latitude. Dropping Africa gives 0.61 (s.e. 0.11) and 0.59 (s.e. 0.12). All remain significant.",
+        "linked_critique_ids": [],
+        "score": 0.875684,
+        "motif_match": false,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.8756839115781234,
+          "motif": 0
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "IV-INDEPENDENCE",
+        "motif_other_label": null,
+        "layer": "identification",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Settler mortality may be correlated with other determinants of current income, so the instrument could attribute their effects to institutions.",
+        "mechanism": "Geography, colonial origin, legal origin, religion, resources, soil quality, and ethnolinguistic fragmentation could confound the relationship between historical mortality and current economic performance.",
+        "response_detail": "The authors add latitude, continent indicators, colonizer indicators, legal origin, religion, soil quality, natural resources, landlocked status, and ethnolinguistic fragmentation. They report little change overall; the fragmentation specification gives an institutions coefficient of 0.74 (s.e. 0.13), versus 0.95 at baseline.",
+        "linked_critique_ids": [],
+        "score": 0.770902,
+        "motif_match": false,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.7709024178229935,
+          "motif": 0
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:ANY-BAD-CONTROLS",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "ANY-BAD-CONTROLS",
+        "motif_other_label": null,
+        "layer": "estimation",
+        "agreement": 1.0,
+        "response_type": "argument_only",
+        "response_outcome": "na",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Current malaria prevalence and ethnolinguistic fragmentation are endogenous robustness controls that can bias the estimated institutional effect downward.",
+        "mechanism": "Development and institutional quality affect disease eradication and fragmentation. Under the authors' stated sign and stability assumptions, conditioning on these jointly determined variables introduces downward bias.",
+        "response_detail": "The authors provide a simultaneous-equations derivation in Appendix C and interpret the controlled estimates as understating institutional effects. The malaria-controlled estimate is 0.76 versus 0.95 at baseline; the fragmentation-controlled estimate is 0.74 (s.e. 0.13). No estimator resolving the controls' endogeneity is reported.",
+        "linked_critique_ids": [],
+        "score": 0.0,
+        "motif_match": false,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.0,
+          "motif": 0
+        }
+      },
+      {
+        "card_id": "T:acemoglu2001institutions:ANY-DATA-ERROR:2",
+        "paper_id": "acemoglu2001institutions",
+        "source_paper_id": "acemoglu2001institutions",
+        "design": "IV",
+        "available_year": 2000,
+        "card_kind": "instance",
+        "raised_by": "authors",
+        "motif_id": "ANY-DATA-ERROR",
+        "motif_other_label": null,
+        "layer": "estimation",
+        "agreement": 1.0,
+        "response_type": "robustness_check",
+        "response_outcome": "passed",
+        "severity": "medium",
+        "fields": [
+          "H",
+          "O",
+          "P"
+        ],
+        "threat_statement": "Historical military mortality may mismeasure potential settler mortality, particularly for later, well-managed campaigns and estimates based on small samples.",
+        "mechanism": "Military disease prevention and short deployments can understate civilian settlement risks, while epidemic episodes and small military samples can yield unusually high rates.",
+        "response_detail": "The authors use the earliest available estimates, retain Ethiopia despite its acknowledged underestimate, and vary source quality and sample coverage. Restricting to 17 early-data countries gives 1.0 (s.e. 0.25) without latitude and 1.1 (s.e. 0.33) with latitude. A conservative African series based on longer observation periods also gives similar results.",
+        "linked_critique_ids": [],
+        "score": 0.0,
+        "motif_match": false,
+        "is_cross_field": false,
+        "score_components": {
+          "bm25": 0.0,
+          "motif": 0
+        }
+      }
+    ],
+    "filters": {
+      "as_of_year": 2004,
+      "exclude_paper_ids": [
+        "miguel2004conflict"
+      ]
+    },
+    "quota": {
+      "instance_results": 10,
+      "generic_results": 0,
+      "required_cross_field": 3,
+      "available_cross_field": 6,
+      "returned_cross_field": 3,
+      "satisfied_to_available_capacity": true
+    }
+  },
+  "get_card_rejections": {
+    "T:miguel2004conflict:ANY-DYNAMICS:1": {
+      "cutoff_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      },
+      "exclude_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      }
+    },
+    "T:miguel2004conflict:IV-INSTRUMENT-SPEC:1": {
+      "cutoff_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      },
+      "exclude_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      }
+    },
+    "C:ciccone2011conflict": {
+      "cutoff_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      },
+      "exclude_only": {
+        "card": null,
+        "reason": "not_found_or_filtered"
+      }
+    }
+  },
+  "grep": {
+    "results": [],
+    "filters": {
+      "as_of_year": 2004,
+      "exclude_paper_ids": [
+        "miguel2004conflict"
+      ]
+    }
+  },
+  "checks": {
+    "all_results_available_by_2004": true,
+    "target_and_comment_excluded": true,
+    "future_linked_critiques_absent": true,
+    "cutoff_and_exclusion_independently_enforced": true
+  },
+  "distribution_note": {
+    "task": "T11",
+    "ccie_rows_kept_local": 4,
+    "note": "CCIE-derived grep payload is omitted from this distributable report. Full original remains local and ignored; self-extracted cards and validation outcomes are unchanged."
+  }
+}

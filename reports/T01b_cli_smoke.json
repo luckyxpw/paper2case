@@ -1,0 +1,232 @@
+[
+  {
+    "provider": "claude_cli",
+    "version": "2.1.209 (Claude Code)",
+    "status": "passed",
+    "validated": {
+      "title": "A Fictional Payroll Credit and Employment in Imaginary Towns",
+      "authors": [
+        "Ada Example",
+        "Lin Sample"
+      ],
+      "year": 2024,
+      "venue": "Synthetic Methods Working Notes",
+      "doi": null,
+      "research_question": "Whether a fictional payroll tax credit increases employment in small manufacturing establishments.",
+      "x_concept": "Reduction in employers' payroll tax costs (fictional payroll tax credit)",
+      "y_concept": "Employment",
+      "x_variable": "Interaction between a treated town indicator and an indicator for years from 2018 onward (treated_i * post_t)",
+      "y_variable": "Number of full-time-equivalent employees at each establishment",
+      "x_jel": [
+        "H20"
+      ],
+      "y_jel": [
+        "J21"
+      ],
+      "unit_of_analysis": "Establishment",
+      "sample_scope": "Balanced synthetic panel of 400 establishments in four fictional towns (Cedar and Maple treated; Birch and Elm untreated controls), observed annually from 2015 to 2020 with no entry or exit by construction.",
+      "design": "DID",
+      "design_subtype": "Canonical two-group, two-period difference-in-differences with a single common treatment date (no staggered adoption).",
+      "variation_source": "Pre-announced administrative boundary rule determining town-level policy eligibility (Cedar and Maple treated vs. Birch and Elm control), interacted with the common January 1, 2018 implementation date.",
+      "main_spec": "employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it, with establishment fixed effects (alpha_i), calendar-year fixed effects (lambda_t), and standard errors clustered by town.",
+      "key_result": "This is a synthetic software-testing fixture, not a real empirical finding. The fabricated specification reports a positive beta coefficient described in-text as 'two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.' The paper explicitly states this number is fabricated solely to test extraction of a stated direction and magnitude, that only four clusters are too few for conventional asymptotic inference, and that no real-world causal or policy conclusion should be drawn from it.",
+      "evidence": [
+        {
+          "quote": "The research question is whether the credit increases employment in small manufacturing establishments.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The measured treatment variable is the interaction between a treated town indicator and an indicator for years from 2018 onward.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The outcome variable is the number of full-time-equivalent employees at each establishment.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "This is a canonical two-group, two-period difference-in-differences design. There is one common treatment date and no staggered adoption.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The synthetic panel includes 400 establishments in four towns, with observations for each establishment in each of the six calendar years.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "JEL classifications: H20 for the treatment, J21 for the outcome.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "We report standard errors clustered by town.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The identifying variation is the policy eligibility boundary interacted with the common 2018 implementation date.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The fictional main coefficient is positive: two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "This number is fabricated solely to test extraction of a stated direction and magnitude.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "We state explicitly that four towns are too few clusters for conventional asymptotic inference, and consequently this software fixture is not evidence for a substantive conclusion.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        }
+      ]
+    },
+    "quotes_raw_exact": false,
+    "quotes_match_after_whitespace_normalization": true,
+    "request_hash": "d9824dd487270e88298b76a0465fe625d9cd8f24605eb5fda95e220831d781a6",
+    "cache_hit": true,
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 2805,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3448
+    },
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "tools_used": false,
+      "exit_code": 0
+    },
+    "raw_output": "{\"type\":\"system\",\"subtype\":\"init\",\"cwd\":\"${LOCALAPPDATA}\\\\Temp\\\\p2c-extract-ykvv6oix\",\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\",\"tools\":[\"StructuredOutput\"],\"mcp_servers\":[],\"model\":\"claude-sonnet-5\",\"permissionMode\":\"dontAsk\",\"slash_commands\":[],\"apiKeySource\":\"none\",\"claude_code_version\":\"2.1.209\",\"output_style\":\"default\",\"agents\":[\"claude\",\"Explore\",\"general-purpose\",\"Plan\"],\"skills\":[],\"plugins\":[],\"capabilities\":[\"interrupt_receipt_v1\",\"msg_lifecycle_v1\"],\"analytics_disabled\":true,\"product_feedback_disabled\":true,\"uuid\":\"8b871a73-304f-4ba6-a423-ad6731156b9f\",\"fast_mode_state\":\"off\"}\n{\"type\":\"assistant\",\"message\":{\"model\":\"claude-sonnet-5\",\"id\":\"msg_011CgoWCpw1ALT3QuVcCYwZa\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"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\"}],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":1,\"cache_creation_input_tokens\":3448,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":3448},\"output_tokens\":7,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null},\"parent_tool_use_id\":null,\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\",\"uuid\":\"e9e4d717-8bb5-489e-b89c-90491e930f07\",\"request_id\":\"req_011CgoWCpaR9HerL4zqtsxFe\"}\n{\"type\":\"assistant\",\"message\":{\"model\":\"claude-sonnet-5\",\"id\":\"msg_011CgoWCpw1ALT3QuVcCYwZa\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"tool_use\",\"id\":\"toolu_019CmpJjXRvKdKAnZEkAftmk\",\"name\":\"StructuredOutput\",\"input\":{\"title\":\"A Fictional Payroll Credit and Employment in Imaginary Towns\",\"authors\":[\"Ada Example\",\"Lin Sample\"],\"year\":2024,\"venue\":\"Synthetic Methods Working Notes\",\"doi\":null,\"research_question\":\"Whether a fictional payroll tax credit increases employment in small manufacturing establishments.\",\"x_concept\":\"Reduction in employers' payroll tax costs (fictional payroll tax credit)\",\"y_concept\":\"Employment\",\"x_variable\":\"Interaction between a treated town indicator and an indicator for years from 2018 onward (treated_i * post_t)\",\"y_variable\":\"Number of full-time-equivalent employees at each establishment\",\"x_jel\":[\"H20\"],\"y_jel\":[\"J21\"],\"unit_of_analysis\":\"Establishment\",\"sample_scope\":\"Balanced synthetic panel of 400 establishments in four fictional towns (Cedar and Maple treated; Birch and Elm untreated controls), observed annually from 2015 to 2020 with no entry or exit by construction.\",\"design\":\"DID\",\"design_subtype\":\"Canonical two-group, two-period difference-in-differences with a single common treatment date (no staggered adoption).\",\"variation_source\":\"Pre-announced administrative boundary rule determining town-level policy eligibility (Cedar and Maple treated vs. Birch and Elm control), interacted with the common January 1, 2018 implementation date.\",\"main_spec\":\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it, with establishment fixed effects (alpha_i), calendar-year fixed effects (lambda_t), and standard errors clustered by town.\",\"key_result\":\"This is a synthetic software-testing fixture, not a real empirical finding. The fabricated specification reports a positive beta coefficient described in-text as 'two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.' The paper explicitly states this number is fabricated solely to test extraction of a stated direction and magnitude, that only four clusters are too few for conventional asymptotic inference, and that no real-world causal or policy conclusion should be drawn from it.\",\"evidence\":[{\"quote\":\"The research question is whether the credit increases employment in small manufacturing establishments.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The measured treatment variable is the interaction between a treated town indicator and an indicator for years from 2018 onward.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The outcome variable is the number of full-time-equivalent employees at each establishment.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"This is a canonical two-group, two-period difference-in-differences design. There is one common treatment date and no staggered adoption.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The synthetic panel includes 400 establishments in four towns, with observations for each establishment in each of the six calendar years.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"JEL classifications: H20 for the treatment, J21 for the outcome.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"We report standard errors clustered by town.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The identifying variation is the policy eligibility boundary interacted with the common 2018 implementation date.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The fictional main coefficient is positive: two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"This number is fabricated solely to test extraction of a stated direction and magnitude.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"We state explicitly that four towns are too few clusters for conventional asymptotic inference, and consequently this software fixture is not evidence for a substantive conclusion.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"}]},\"caller\":{\"type\":\"direct\"}}],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":1,\"cache_creation_input_tokens\":3448,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":3448},\"output_tokens\":7,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null},\"parent_tool_use_id\":null,\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\",\"uuid\":\"59e4bd26-4533-4c4d-907b-a0b095cb47b3\",\"request_id\":\"req_011CgoWCpaR9HerL4zqtsxFe\"}\n{\"type\":\"user\",\"message\":{\"role\":\"user\",\"content\":[{\"tool_use_id\":\"toolu_019CmpJjXRvKdKAnZEkAftmk\",\"type\":\"tool_result\",\"content\":\"Structured output provided successfully\"}]},\"parent_tool_use_id\":null,\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\",\"uuid\":\"d1dcf8ab-5a16-4d17-943b-b022c75f2720\",\"timestamp\":\"2026-11-07T11:40:31.827Z\",\"tool_use_result\":\"Structured output provided successfully\"}\n{\"type\":\"rate_limit_event\",\"rate_limit_info\":{\"status\":\"allowed\",\"resetsAt\":1794069000,\"rateLimitType\":\"five_hour\",\"overageStatus\":\"rejected\",\"overageDisabledReason\":\"org_level_disabled\",\"isUsingOverage\":false},\"uuid\":\"ed4b50df-e34f-47e6-bcc5-5f031d7f821f\",\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\"}\n{\"type\":\"result\",\"subtype\":\"success\",\"is_error\":false,\"api_error_status\":null,\"duration_ms\":21877,\"duration_api_ms\":21860,\"ttft_ms\":9597,\"ttft_stream_ms\":2219,\"time_to_request_ms\":20,\"num_turns\":2,\"result\":\"{\\\"title\\\":\\\"A Fictional Payroll Credit and Employment in Imaginary Towns\\\",\\\"authors\\\":[\\\"Ada Example\\\",\\\"Lin Sample\\\"],\\\"year\\\":2024,\\\"venue\\\":\\\"Synthetic Methods Working Notes\\\",\\\"doi\\\":null,\\\"research_question\\\":\\\"Whether a fictional payroll tax credit increases employment in small manufacturing establishments.\\\",\\\"x_concept\\\":\\\"Reduction in employers' payroll tax costs (fictional payroll tax credit)\\\",\\\"y_concept\\\":\\\"Employment\\\",\\\"x_variable\\\":\\\"Interaction between a treated town indicator and an indicator for years from 2018 onward (treated_i * post_t)\\\",\\\"y_variable\\\":\\\"Number of full-time-equivalent employees at each establishment\\\",\\\"x_jel\\\":[\\\"H20\\\"],\\\"y_jel\\\":[\\\"J21\\\"],\\\"unit_of_analysis\\\":\\\"Establishment\\\",\\\"sample_scope\\\":\\\"Balanced synthetic panel of 400 establishments in four fictional towns (Cedar and Maple treated; Birch and Elm untreated controls), observed annually from 2015 to 2020 with no entry or exit by construction.\\\",\\\"design\\\":\\\"DID\\\",\\\"design_subtype\\\":\\\"Canonical two-group, two-period difference-in-differences with a single common treatment date (no staggered adoption).\\\",\\\"variation_source\\\":\\\"Pre-announced administrative boundary rule determining town-level policy eligibility (Cedar and Maple treated vs. Birch and Elm control), interacted with the common January 1, 2018 implementation date.\\\",\\\"main_spec\\\":\\\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it, with establishment fixed effects (alpha_i), calendar-year fixed effects (lambda_t), and standard errors clustered by town.\\\",\\\"key_result\\\":\\\"This is a synthetic software-testing fixture, not a real empirical finding. The fabricated specification reports a positive beta coefficient described in-text as 'two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.' The paper explicitly states this number is fabricated solely to test extraction of a stated direction and magnitude, that only four clusters are too few for conventional asymptotic inference, and that no real-world causal or policy conclusion should be drawn from it.\\\",\\\"evidence\\\":[{\\\"quote\\\":\\\"The research question is whether the credit increases employment in small manufacturing establishments.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"The measured treatment variable is the interaction between a treated town indicator and an indicator for years from 2018 onward.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"The outcome variable is the number of full-time-equivalent employees at each establishment.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"This is a canonical two-group, two-period difference-in-differences design. There is one common treatment date and no staggered adoption.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"The synthetic panel includes 400 establishments in four towns, with observations for each establishment in each of the six calendar years.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"JEL classifications: H20 for the treatment, J21 for the outcome.\\\",\\\"page\\\":1,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"We report standard errors clustered by town.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"The identifying variation is the policy eligibility boundary interacted with the common 2018 implementation date.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"The fictional main coefficient is positive: two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"This number is fabricated solely to test extraction of a stated direction and magnitude.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"},{\\\"quote\\\":\\\"We state explicitly that four towns are too few clusters for conventional asymptotic inference, and consequently this software fixture is not evidence for a substantive conclusion.\\\",\\\"page\\\":2,\\\"verified\\\":false,\\\"origin\\\":\\\"paper_text\\\"}]}\",\"stop_reason\":\"tool_use\",\"session_id\":\"0bdab56c-7ecc-4e88-a8e8-5acb5f301223\",\"total_cost_usd\":0.062766,\"usage\":{\"input_tokens\":1,\"cache_creation_input_tokens\":3448,\"cache_read_input_tokens\":0,\"output_tokens\":2805,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":3448,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[],\"speed\":\"standard\"},\"modelUsage\":{\"claude-sonnet-5\":{\"inputTokens\":1,\"outputTokens\":2805,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":3448,\"webSearchRequests\":0,\"costUSD\":0.062766,\"contextWindow\":1000000,\"maxOutputTokens\":64000}},\"permission_denials\":[],\"structured_output\":{\"title\":\"A Fictional Payroll Credit and Employment in Imaginary Towns\",\"authors\":[\"Ada Example\",\"Lin Sample\"],\"year\":2024,\"venue\":\"Synthetic Methods Working Notes\",\"doi\":null,\"research_question\":\"Whether a fictional payroll tax credit increases employment in small manufacturing establishments.\",\"x_concept\":\"Reduction in employers' payroll tax costs (fictional payroll tax credit)\",\"y_concept\":\"Employment\",\"x_variable\":\"Interaction between a treated town indicator and an indicator for years from 2018 onward (treated_i * post_t)\",\"y_variable\":\"Number of full-time-equivalent employees at each establishment\",\"x_jel\":[\"H20\"],\"y_jel\":[\"J21\"],\"unit_of_analysis\":\"Establishment\",\"sample_scope\":\"Balanced synthetic panel of 400 establishments in four fictional towns (Cedar and Maple treated; Birch and Elm untreated controls), observed annually from 2015 to 2020 with no entry or exit by construction.\",\"design\":\"DID\",\"design_subtype\":\"Canonical two-group, two-period difference-in-differences with a single common treatment date (no staggered adoption).\",\"variation_source\":\"Pre-announced administrative boundary rule determining town-level policy eligibility (Cedar and Maple treated vs. Birch and Elm control), interacted with the common January 1, 2018 implementation date.\",\"main_spec\":\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it, with establishment fixed effects (alpha_i), calendar-year fixed effects (lambda_t), and standard errors clustered by town.\",\"key_result\":\"This is a synthetic software-testing fixture, not a real empirical finding. The fabricated specification reports a positive beta coefficient described in-text as 'two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.' The paper explicitly states this number is fabricated solely to test extraction of a stated direction and magnitude, that only four clusters are too few for conventional asymptotic inference, and that no real-world causal or policy conclusion should be drawn from it.\",\"evidence\":[{\"quote\":\"The research question is whether the credit increases employment in small manufacturing establishments.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The measured treatment variable is the interaction between a treated town indicator and an indicator for years from 2018 onward.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The outcome variable is the number of full-time-equivalent employees at each establishment.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"This is a canonical two-group, two-period difference-in-differences design. There is one common treatment date and no staggered adoption.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The synthetic panel includes 400 establishments in four towns, with observations for each establishment in each of the six calendar years.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"JEL classifications: H20 for the treatment, J21 for the outcome.\",\"page\":1,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"We report standard errors clustered by town.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The identifying variation is the policy eligibility boundary interacted with the common 2018 implementation date.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"The fictional main coefficient is positive: two additional full-time-equivalent employees per establishment after the payroll credit, relative to the control change.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"This number is fabricated solely to test extraction of a stated direction and magnitude.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"},{\"quote\":\"We state explicitly that four towns are too few clusters for conventional asymptotic inference, and consequently this software fixture is not evidence for a substantive conclusion.\",\"page\":2,\"verified\":false,\"origin\":\"paper_text\"}]},\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"uuid\":\"219e7397-a887-4553-8320-4bc002b048d7\"}\n"
+  },
+  {
+    "provider": "codex_cli",
+    "version": "codex-cli 0.167.0-alpha.3.2",
+    "status": "passed",
+    "validated": {
+      "title": "A Fictional Payroll Credit and Employment in Imaginary Towns",
+      "authors": [
+        "Ada Example",
+        "Lin Sample"
+      ],
+      "year": 2024,
+      "venue": "Synthetic Methods Working Notes",
+      "doi": null,
+      "research_question": "Does the fictional payroll tax credit increase employment in small manufacturing establishments?",
+      "x_concept": "A reduction in employers' payroll tax costs",
+      "y_concept": "Employment",
+      "x_variable": "Interaction between a treated town indicator and an indicator for years from 2018 onward",
+      "y_variable": "Number of full-time-equivalent employees at each establishment",
+      "x_jel": [
+        "H20"
+      ],
+      "y_jel": [
+        "J21"
+      ],
+      "unit_of_analysis": "Establishment",
+      "sample_scope": "Fictional balanced panel of 400 establishments in four imaginary towns over 2015–2020, with no entry or exit. Cedar and Maple are treated; Birch and Elm are controls. The principal comparison averages 2015–2017 as pre-policy and 2018–2020 as post-policy.",
+      "design": "DID",
+      "design_subtype": "Canonical two-group, two-period difference-in-differences with a common treatment date and no staggered adoption",
+      "variation_source": "Eligibility under a preannounced administrative boundary rule interacted with the common January 1, 2018 implementation date.",
+      "main_spec": "employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it. Establishment and calendar-year fixed effects; standard errors clustered by town. The paper states that four towns are too few clusters for conventional asymptotic inference.",
+      "key_result": "This fictional software fixture states a fabricated positive coefficient of two additional full-time-equivalent employees per establishment after the credit, relative to the control change. This is an invented test-input statement, not scientific evidence or a credible estimate of an actual causal effect.",
+      "evidence": [
+        {
+          "quote": "Title: A Fictional Payroll Credit and Employment in Imaginary Towns\nAuthors: Ada Example; Lin Sample\nYear: 2024\nVenue: Synthetic Methods Working Notes\nDOI: not assigned",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The research question is whether the\ncredit increases employment in small manufacturing establishments. The treatment\nconcept is a reduction in employers' payroll tax costs; the outcome concept is\nemployment. The measured treatment variable is the interaction between a treated\ntown indicator and an indicator for years from 2018 onward. The outcome variable\nis the number of full-time-equivalent employees at each establishment.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "This is\na canonical two-group, two-period difference-in-differences design. There is one\ncommon treatment date and no staggered adoption.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The tax\ncredit begins on January 1, 2018. A balanced establishment panel covers 2015 to\n2020. For the principal comparison we average 2015-2017 as the pre-policy period\nand 2018-2020 as the post-policy period. The unit of analysis is an establishment.\nThe synthetic panel includes 400 establishments in four towns, with observations\nfor each establishment in each of the six calendar years.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "JEL classifications: H20 for the treatment, J21 for the outcome.",
+          "page": 1,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.\nIt includes establishment fixed effects and calendar-year fixed effects. We\nreport standard errors clustered by town.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The identifying variation is the policy eligibility boundary interacted with\nthe common 2018 implementation date.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The fictional main coefficient is positive: two additional full-time-equivalent\nemployees per establishment after the payroll credit, relative to the control\nchange. This number is fabricated solely to test extraction of a stated direction\nand magnitude. The paper makes no claim that two employees is a credible estimate\nof any actual causal effect, and no extraction result should present it as one.",
+          "page": 2,
+          "verified": false,
+          "origin": "paper_text"
+        }
+      ]
+    },
+    "quotes_raw_exact": true,
+    "quotes_match_after_whitespace_normalization": true,
+    "request_hash": "ae932eca9dbe9d123671df4d31a6af500dd5ee53fe4d962fccfdf335a0268208",
+    "cache_hit": false,
+    "usage": {
+      "input_tokens": 12829,
+      "output_tokens": 1072,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": null
+    },
+    "cli_metadata": {
+      "cli_version": "codex-cli 0.167.0-alpha.3.2",
+      "cli_provider": "codex_cli",
+      "actual_model": null,
+      "selected_default_model": "gpt-6.1-sol",
+      "tools_used": false,
+      "item_types": [
+        "agent_message"
+      ],
+      "exit_code": 0
+    },
+    "raw_output": "{\"type\":\"thread.started\",\"thread_id\":\"01a1b5fb-6221-7281-a2ad-989325260d6a\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"{\\n  \\\"title\\\": \\\"A Fictional Payroll Credit and Employment in Imaginary Towns\\\",\\n  \\\"authors\\\": [\\\"Ada Example\\\", \\\"Lin Sample\\\"],\\n  \\\"year\\\": 2024,\\n  \\\"venue\\\": \\\"Synthetic Methods Working Notes\\\",\\n  \\\"doi\\\": null,\\n  \\\"research_question\\\": \\\"Does the fictional payroll tax credit increase employment in small manufacturing establishments?\\\",\\n  \\\"x_concept\\\": \\\"A reduction in employers' payroll tax costs\\\",\\n  \\\"y_concept\\\": \\\"Employment\\\",\\n  \\\"x_variable\\\": \\\"Interaction between a treated town indicator and an indicator for years from 2018 onward\\\",\\n  \\\"y_variable\\\": \\\"Number of full-time-equivalent employees at each establishment\\\",\\n  \\\"x_jel\\\": [\\\"H20\\\"],\\n  \\\"y_jel\\\": [\\\"J21\\\"],\\n  \\\"unit_of_analysis\\\": \\\"Establishment\\\",\\n  \\\"sample_scope\\\": \\\"Fictional balanced panel of 400 establishments in four imaginary towns over 2015–2020, with no entry or exit. Cedar and Maple are treated; Birch and Elm are controls. The principal comparison averages 2015–2017 as pre-policy and 2018–2020 as post-policy.\\\",\\n  \\\"design\\\": \\\"DID\\\",\\n  \\\"design_subtype\\\": \\\"Canonical two-group, two-period difference-in-differences with a common treatment date and no staggered adoption\\\",\\n  \\\"variation_source\\\": \\\"Eligibility under a preannounced administrative boundary rule interacted with the common January 1, 2018 implementation date.\\\",\\n  \\\"main_spec\\\": \\\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it. Establishment and calendar-year fixed effects; standard errors clustered by town. The paper states that four towns are too few clusters for conventional asymptotic inference.\\\",\\n  \\\"key_result\\\": \\\"This fictional software fixture states a fabricated positive coefficient of two additional full-time-equivalent employees per establishment after the credit, relative to the control change. This is an invented test-input statement, not scientific evidence or a credible estimate of an actual causal effect.\\\",\\n  \\\"evidence\\\": [\\n    {\\n      \\\"quote\\\": \\\"Title: A Fictional Payroll Credit and Employment in Imaginary Towns\\\\nAuthors: Ada Example; Lin Sample\\\\nYear: 2024\\\\nVenue: Synthetic Methods Working Notes\\\\nDOI: not assigned\\\",\\n      \\\"page\\\": 1,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"The research question is whether the\\\\ncredit increases employment in small manufacturing establishments. The treatment\\\\nconcept is a reduction in employers' payroll tax costs; the outcome concept is\\\\nemployment. The measured treatment variable is the interaction between a treated\\\\ntown indicator and an indicator for years from 2018 onward. The outcome variable\\\\nis the number of full-time-equivalent employees at each establishment.\\\",\\n      \\\"page\\\": 1,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"This is\\\\na canonical two-group, two-period difference-in-differences design. There is one\\\\ncommon treatment date and no staggered adoption.\\\",\\n      \\\"page\\\": 1,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"The tax\\\\ncredit begins on January 1, 2018. A balanced establishment panel covers 2015 to\\\\n2020. For the principal comparison we average 2015-2017 as the pre-policy period\\\\nand 2018-2020 as the post-policy period. The unit of analysis is an establishment.\\\\nThe synthetic panel includes 400 establishments in four towns, with observations\\\\nfor each establishment in each of the six calendar years.\\\",\\n      \\\"page\\\": 1,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"JEL classifications: H20 for the treatment, J21 for the outcome.\\\",\\n      \\\"page\\\": 1,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.\\\\nIt includes establishment fixed effects and calendar-year fixed effects. We\\\\nreport standard errors clustered by town.\\\",\\n      \\\"page\\\": 2,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"The identifying variation is the policy eligibility boundary interacted with\\\\nthe common 2018 implementation date.\\\",\\n      \\\"page\\\": 2,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    },\\n    {\\n      \\\"quote\\\": \\\"The fictional main coefficient is positive: two additional full-time-equivalent\\\\nemployees per establishment after the payroll credit, relative to the control\\\\nchange. This number is fabricated solely to test extraction of a stated direction\\\\nand magnitude. The paper makes no claim that two employees is a credible estimate\\\\nof any actual causal effect, and no extraction result should present it as one.\\\",\\n      \\\"page\\\": 2,\\n      \\\"verified\\\": false,\\n      \\\"origin\\\": \\\"paper_text\\\"\\n    }\\n  ]\\n}\"}}\n{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":12829,\"cached_input_tokens\":0,\"cache_write_input_tokens\":0,\"output_tokens\":1072,\"reasoning_output_tokens\":0}}\n"
+  }
+]

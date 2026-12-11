@@ -1,0 +1,267 @@
+{
+  "review": "reviews/T09_review.md",
+  "diagnostics_sha256": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6",
+  "stata_recomputed": false,
+  "scenarios": [
+    {
+      "scenario": "mpdta",
+      "workdir": "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study",
+      "before": {
+        "DID-CONTROL-CHOICE": "待定；无可自动判定的模板结果",
+        "DID-MEASUREMENT": "待定；无可自动判定的模板结果",
+        "DID-TWFE-STAGGERED": "通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na; did_bjs[lemp] passed att=-0.041651038, att_se=0.013633718, pretrend_joint_p=0.27401839",
+        "DID-INFERENCE": "待定；无可自动判定的模板结果",
+        "DID-PT-TREND": "未通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na; did_honest[lemp] failed breakdown_mbar=0, ci_lo_mbar1=-0.072442519, ci_hi_mbar1=0.038326325"
+      },
+      "after": {
+        "DID-TWFE-STAGGERED": "已处理（估计量或设定）；did_cs：用 csdid 分组—时期 ATT 替代交错处理 TWFE 的比较与加权；不以 pass_rule 判定，不证明识别假设",
+        "DID-MEASUREMENT": "待定；无可自动判定的模板结果",
+        "DID-PT-TREND": "未通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na; did_honest[lemp] failed breakdown_mbar=0, ci_lo_mbar1=-0.072442519, ci_hi_mbar1=0.038326325",
+        "DID-INFERENCE": "待定；无可自动判定的模板结果",
+        "DID-CONTROL-CHOICE": "待定；无可自动判定的模板结果"
+      },
+      "immutable_file_count": 26,
+      "immutable_files_unchanged": true,
+      "immutable_files": {
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/data/mpdta.dta": {
+          "sha256": "114e742ed979adb595e5642eda0262f00bd27f3570caa1ceecffa92d898326ae",
+          "mtime_ns": 1794740283320342700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/00_setup.do": {
+          "sha256": "d362c7759db1eba515594ca76e48a9d8225e2c6ac85bd3df3ab9d863d2e8bd2f",
+          "mtime_ns": 1794741188111119700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/00_setup.log": {
+          "sha256": "425aa01f2e570d6f63e673390364b12467daffb2c634a8d37ce2d3f767f78cf5",
+          "mtime_ns": 1794741210580701100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/01_datacheck.do": {
+          "sha256": "7ab88c439dffd401a0bc4b3f8611338fb8ddc83914802dccdbe15603f92318f8",
+          "mtime_ns": 1794740319674869700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/01_datacheck.log": {
+          "sha256": "b9f8b035c6a438b35de97bebfbc28511e8898c4e283c5ed4385c4bac05510ef6",
+          "mtime_ns": 1794740523917637700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/10_main.do": {
+          "sha256": "055132d876c8f697328698af50027c50af3b8ab5c50322c9c753469ededde91b",
+          "mtime_ns": 1794741188112193400
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/10_main.log": {
+          "sha256": "3d3b855db2678f4136d187b950413f23ca361a457ceb996018aaeceb06a324b7",
+          "mtime_ns": 1794741222921030100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/21_diag_did_bjs.do": {
+          "sha256": "ab5cd19245a41fa82183a0fe5c462bf95eba0f8103d36df485149081abc69c45",
+          "mtime_ns": 1794740319676000200
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/21_diag_did_bjs.log": {
+          "sha256": "c95dc4e58bc7569764810070c73211aa3a23b1d71f488ef6f811bdf1c26de6cf",
+          "mtime_ns": 1794740559484440600
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/22_diag_did_honest.do": {
+          "sha256": "40bbf1f25722b4714e9cab6ba9b7e5da2e5abf9e1f7802960a60dc2cdf6de03c",
+          "mtime_ns": 1794740319680016800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/do/22_diag_did_honest.log": {
+          "sha256": "fc60dacd8ee2e676ae397222dfdd67074c2de296f831939d6bae1ae8a75b1f7e",
+          "mtime_ns": 1794740596791643300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/00_setup.json": {
+          "sha256": "cbf4e65daaf457816291eab419620677797991d38035b14da363f11988f10a63",
+          "mtime_ns": 1794741210613530000
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/00_setup.log": {
+          "sha256": "425aa01f2e570d6f63e673390364b12467daffb2c634a8d37ce2d3f767f78cf5",
+          "mtime_ns": 1794741210611529500
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/01_datacheck.json": {
+          "sha256": "d1c2e032025436374c22ee6466ee135889cc75c77d7d60e6ed3e97ce2dfe149d",
+          "mtime_ns": 1794740523950002900
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/01_datacheck.log": {
+          "sha256": "b9f8b035c6a438b35de97bebfbc28511e8898c4e283c5ed4385c4bac05510ef6",
+          "mtime_ns": 1794740523949002300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/10_main.json": {
+          "sha256": "b02be51ecde7f50de16dd2d6f648dddedca288c73ab16d838351c7f41a46973e",
+          "mtime_ns": 1794741222983138400
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/10_main.log": {
+          "sha256": "3d3b855db2678f4136d187b950413f23ca361a457ceb996018aaeceb06a324b7",
+          "mtime_ns": 1794741222981340800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/21_diag_did_bjs.json": {
+          "sha256": "a554b82d076fa40d7e079ed0bd4d487b3bc6987ee1ac66662e6982c8baf206bc",
+          "mtime_ns": 1794740559516702300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/21_diag_did_bjs.log": {
+          "sha256": "c95dc4e58bc7569764810070c73211aa3a23b1d71f488ef6f811bdf1c26de6cf",
+          "mtime_ns": 1794740559515756100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/22_diag_did_honest.json": {
+          "sha256": "f6c9cef47bc1f409a238ef3eeb799cd62a0ea605fdbf4e82324a5664f19f41da",
+          "mtime_ns": 1794740596842907700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/logs/22_diag_did_honest.log": {
+          "sha256": "fc60dacd8ee2e676ae397222dfdd67074c2de296f831939d6bae1ae8a75b1f7e",
+          "mtime_ns": 1794740596842303600
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/results/01_datacheck.csv": {
+          "sha256": "29f1096d9a389ff55265970e5465ba104d5570900bea0831e5c76cd73857357f",
+          "mtime_ns": 1794740523913634300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/results/did_bjs.csv": {
+          "sha256": "c3f91dac64a8e7dc63f021edb45145372fee07dedf8e4b275f155d3ffc368f32",
+          "mtime_ns": 1794740559478504500
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/results/did_cs.csv": {
+          "sha256": "c4f93e9215a8cca1e915bab4f1cf36f1c31d5d8b644fe2fe5aed8697d1cdd4de",
+          "mtime_ns": 1794741221698063900
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/results/did_honest.csv": {
+          "sha256": "f45abcefe75b21f69530e0cee95dd71ec20fc281507a84bbe7feb7bb6c8208c2",
+          "mtime_ns": 1794740596783749300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/results/main_lemp.md": {
+          "sha256": "20ad7d6dfede33b0efdd41722361bb18d74aaa1f77521607f476ea1dc37f8777",
+          "mtime_ns": 1794741222390873000
+        }
+      }
+    },
+    {
+      "scenario": "ssiv",
+      "workdir": "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study",
+      "before": {
+        "SSIV-INFERENCE": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.01466379, eff_n_shocks=29.763436, fs_f=171.30082",
+        "SSIV-SHARES": "待定；ssiv_rotemberg[y] na top5_weight_sum=0.66672344, neg_weight_sum=-0.0044463978, top5_list=na, alpha_sum=1, weighted_iv_beta=1.8",
+        "SSIV-INCOMPLETE-SHARES": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.01466379, eff_n_shocks=29.763436, fs_f=171.30082",
+        "IV-EXCLUSION": "待定；无可自动判定的模板结果",
+        "SSIV-SHOCKS": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.01466379, eff_n_shocks=29.763436, fs_f=171.30082; ssiv_shock_balance[y] passed joint_p=0.99999998"
+      },
+      "after": {
+        "SSIV-SHOCKS": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.01466379, eff_n_shocks=29.763436, fs_f=171.30082; ssiv_shock_balance[y] passed joint_p=0.99999998",
+        "SSIV-SHARES": "待定；ssiv_rotemberg[y] na top5_weight_sum=0.66672344, neg_weight_sum=-0.0044463978, top5_list=na, alpha_sum=1, weighted_iv_beta=1.8",
+        "SSIV-INCOMPLETE-SHARES": "已处理（估计量或设定）；ssiv_shock_level：在 ssaggregate 残差化时控制各地区的基期份额和；不以 pass_rule 判定，不证明识别假设",
+        "IV-EXCLUSION": "待定；无可自动判定的模板结果",
+        "SSIV-INFERENCE": "已处理（估计量或设定）；ssiv_shock_level：使用 BHJ 冲击层面的 robust 标准误；以冲击近似独立为条件；不以 pass_rule 判定，不证明识别假设"
+      },
+      "immutable_file_count": 28,
+      "immutable_files_unchanged": true,
+      "immutable_files": {
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/data/shares.csv": {
+          "sha256": "4f70391b92d6703acce1f29620d7e230ecf717362460b79779cc033fe25dab7d",
+          "mtime_ns": 1794740376877448800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/data/shocks.csv": {
+          "sha256": "a626d5d28677f225e9a3dc1137d521fdedc782f098735307c50bdb1d5448ed4d",
+          "mtime_ns": 1794740376894031600
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/data/ssiv.csv": {
+          "sha256": "88ba46db97429a8b7f843b065900cfa486ab079e33ee71a4e8d870b180868c75",
+          "mtime_ns": 1794740376862337800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/00_setup.do": {
+          "sha256": "d362c7759db1eba515594ca76e48a9d8225e2c6ac85bd3df3ab9d863d2e8bd2f",
+          "mtime_ns": 1794741184116433800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/00_setup.log": {
+          "sha256": "2047de9dc7561294314773a707788f1c1afcdc8cd1dbeba0face506b5c0eafb8",
+          "mtime_ns": 1794741210223272300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/01_datacheck.do": {
+          "sha256": "bb093460b513d60e97f82f4390fbe059d4315e45309b2437e48ba08249f32e5b",
+          "mtime_ns": 1794740593538050700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/01_datacheck.log": {
+          "sha256": "a3f3291fe2cb8e31e78c9a949fcc3159f2ca6a5a82cd9a31956d631fc980de14",
+          "mtime_ns": 1794740601808057100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/10_main.do": {
+          "sha256": "f24e35edc2d2d5493caed4314266d551ec11a1bc63d579f8402e41445a91dd3e",
+          "mtime_ns": 1794741184118359700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/10_main.log": {
+          "sha256": "54e1cbdbc4613ce7dda49eeae4f16889b2f3b0623af370b080aab9f3fe4e8711",
+          "mtime_ns": 1794741222042194100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/21_diag_ssiv_rotemberg.do": {
+          "sha256": "a70af874f49ceb5d59dd764a8d359743183dfdff339879b85e89a813d8f1c631",
+          "mtime_ns": 1794740593540047800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/21_diag_ssiv_rotemberg.log": {
+          "sha256": "9a2e35e85332a2dbdd461175e4ac1c208dc07024d1629704266814262c729778",
+          "mtime_ns": 1794740639576718100
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/22_diag_ssiv_shock_balance.do": {
+          "sha256": "369b3128a6fbdb601d9f7c6d96bc7f815728bf5b465860b02a5a3fa9059330d9",
+          "mtime_ns": 1794740593544048700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/do/22_diag_ssiv_shock_balance.log": {
+          "sha256": "4a2cedfb0cce175b68912aaf5fce2843d70d735d0524af22bed7e4aef6cb4c88",
+          "mtime_ns": 1794740651780695800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/00_setup.json": {
+          "sha256": "ba012dc0b3a36f58b303b03f5ce94c069ebc7cb56914d4f3474021b6d89963d3",
+          "mtime_ns": 1794741210259611800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/00_setup.log": {
+          "sha256": "2047de9dc7561294314773a707788f1c1afcdc8cd1dbeba0face506b5c0eafb8",
+          "mtime_ns": 1794741210257614300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/01_datacheck.json": {
+          "sha256": "b5775cb8ea355416b013bae3a4ca1d8af8606a728b4d57e181bfb4a3b281e608",
+          "mtime_ns": 1794740601848649400
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/01_datacheck.log": {
+          "sha256": "a3f3291fe2cb8e31e78c9a949fcc3159f2ca6a5a82cd9a31956d631fc980de14",
+          "mtime_ns": 1794740601847650600
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/10_main.json": {
+          "sha256": "b4b9f2ff3683a51e9ddffea2380205f2661280e1f4d89852df7587d6ec2cb318",
+          "mtime_ns": 1794741222089770800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/10_main.log": {
+          "sha256": "54e1cbdbc4613ce7dda49eeae4f16889b2f3b0623af370b080aab9f3fe4e8711",
+          "mtime_ns": 1794741222087753300
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/21_diag_ssiv_rotemberg.json": {
+          "sha256": "de2eb43afa2f4799875c91216d2e138544c636c60b3fbf100db8dfd882f0a848",
+          "mtime_ns": 1794740639623298400
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/21_diag_ssiv_rotemberg.log": {
+          "sha256": "9a2e35e85332a2dbdd461175e4ac1c208dc07024d1629704266814262c729778",
+          "mtime_ns": 1794740639622296900
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/22_diag_ssiv_shock_balance.json": {
+          "sha256": "83882404f3b06ca7016c0f03e4a926be0f69c6cb23574310a6c50e7fbc5b4937",
+          "mtime_ns": 1794740651825347200
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/logs/22_diag_ssiv_shock_balance.log": {
+          "sha256": "4a2cedfb0cce175b68912aaf5fce2843d70d735d0524af22bed7e4aef6cb4c88",
+          "mtime_ns": 1794740651824345800
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/results/01_datacheck.csv": {
+          "sha256": "c6cf41b9c6f77958ae8b4d9472720bf4bd7b825880dd0ea6f29cb0c8679cc034",
+          "mtime_ns": 1794740600959256400
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/results/ssiv_rotemberg.csv": {
+          "sha256": "df54cfcfb1c18e9030fb3b09e71286189d7d636a0236e41c56f80bb7acbd1991",
+          "mtime_ns": 1794740639069861600
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/results/ssiv_shock_balance.csv": {
+          "sha256": "67bc816f97bd4deedb6f414d9a0522491290f3268e3c862991491af769959e3a",
+          "mtime_ns": 1794740651254474200
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/results/ssiv_shock_level.csv": {
+          "sha256": "d8d0ca7b08d42a278a68d35addd09d813b493c9f65786dc827b6866cc1c315c3",
+          "mtime_ns": 1794741221395527700
+        },
+        "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/results/main_y.md": {
+          "sha256": "3dd7ddb36fbea9cab03d747401a7a4c92cbaf7e72a5bae5711091b53c7b2e270",
+          "mtime_ns": 1794741221516000000
+        }
+      }
+    }
+  ]
+}

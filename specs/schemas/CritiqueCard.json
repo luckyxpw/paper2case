@@ -1,0 +1,196 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "verified": {
+          "default": false,
+          "title": "Verified",
+          "type": "boolean"
+        },
+        "origin": {
+          "default": "paper_text",
+          "enum": [
+            "paper_text",
+            "ccie_snippet"
+          ],
+          "title": "Origin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "MotifId": {
+      "enum": [
+        "DID-PT-TREND",
+        "DID-PT-PRETEST",
+        "DID-CONCURRENT",
+        "DID-ANTICIPATION",
+        "DID-SELECTION-TIMING",
+        "DID-TWFE-STAGGERED",
+        "DID-ES-CONTAMINATION",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-FUNCTIONAL-FORM",
+        "DID-CONTINUOUS",
+        "DID-INFERENCE",
+        "DID-CONTROL-CHOICE",
+        "DID-MEASUREMENT",
+        "ANY-BAD-CONTROLS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-REUSED",
+        "IV-WEAK",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-LATE-INTERPRETATION",
+        "IV-COVARIATE-WEIGHTING",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-OLS-GAP",
+        "IV-FORBIDDEN",
+        "ANY-DATA-ERROR",
+        "IV-INSTRUMENT-SPEC",
+        "IV-MECHANICAL",
+        "IV-SPATIAL",
+        "IV-SPECIFICATION-SEARCH",
+        "SSIV-SHARES",
+        "SSIV-SHOCKS",
+        "SSIV-INFERENCE",
+        "SSIV-INCOMPLETE-SHARES",
+        "SSIV-MECHANICAL",
+        "SSIV-DYNAMICS",
+        "SSIV-NONRANDOM-EXPOSURE",
+        "ANY-MISSING-INTERCEPT",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-DYNAMICS",
+        "GEN-OTHER"
+      ],
+      "title": "MotifId",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "critique_type": {
+      "enum": [
+        "comment",
+        "reply",
+        "rejoinder"
+      ],
+      "title": "Critique Type",
+      "type": "string"
+    },
+    "venue": {
+      "title": "Venue",
+      "type": "string"
+    },
+    "year": {
+      "minimum": 1,
+      "title": "Year",
+      "type": "integer"
+    },
+    "authors": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Authors",
+      "type": "array"
+    },
+    "motif_ids": {
+      "items": {
+        "$ref": "#/$defs/MotifId"
+      },
+      "title": "Motif Ids",
+      "type": "array"
+    },
+    "critique_summary": {
+      "minLength": 1,
+      "title": "Critique Summary",
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "overturned",
+        "weakened",
+        "survives",
+        "disputed"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "minItems": 1,
+      "title": "Evidence",
+      "type": "array"
+    },
+    "card_id": {
+      "minLength": 1,
+      "title": "Card Id",
+      "type": "string"
+    },
+    "target_paper_id": {
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "title": "Target Paper Id",
+      "type": "string"
+    },
+    "critique_paper_id": {
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "title": "Critique Paper Id",
+      "type": "string"
+    },
+    "reply_paper_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reply Paper Id"
+    }
+  },
+  "required": [
+    "critique_type",
+    "venue",
+    "year",
+    "authors",
+    "motif_ids",
+    "critique_summary",
+    "verdict",
+    "evidence",
+    "card_id",
+    "target_paper_id",
+    "critique_paper_id"
+  ],
+  "title": "CritiqueCard",
+  "type": "object"
+}

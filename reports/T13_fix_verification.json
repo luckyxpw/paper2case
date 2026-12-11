@@ -1,0 +1,80 @@
+{
+  "task": "T13-fix",
+  "model_calls": 0,
+  "usage_lines_before": 408,
+  "usage_lines_after": 408,
+  "protected_files_unchanged": true,
+  "protected_file_count": 30,
+  "immutable_journal_and_gap_files_unchanged": true,
+  "immutable_private_file_count": 12,
+  "before_after": [
+    {
+      "phase": "design_suggestion",
+      "case_id": "idea-immigration-wages",
+      "main_before": false,
+      "main_after": false,
+      "strict_before": false,
+      "strict_after": false
+    },
+    {
+      "phase": "design_suggestion",
+      "case_id": "idea-schooling-earnings",
+      "main_before": true,
+      "main_after": true,
+      "strict_before": false,
+      "strict_after": false
+    },
+    {
+      "phase": "design_suggestion_validation",
+      "case_id": "idea-immigration-wages",
+      "main_before": true,
+      "main_after": true,
+      "strict_before": true,
+      "strict_after": true
+    },
+    {
+      "phase": "design_suggestion_validation",
+      "case_id": "idea-schooling-earnings",
+      "main_before": false,
+      "main_after": true,
+      "strict_before": false,
+      "strict_after": true
+    }
+  ],
+  "changed_candidates": [
+    {
+      "phase": "design_suggestion_validation",
+      "case_id": "idea-schooling-earnings",
+      "option_id": "B",
+      "main_before": false,
+      "main_after": true,
+      "strict_before": false,
+      "strict_after": true,
+      "errors_before": [
+        "exclusion_risk_contains_denylisted_phrase"
+      ],
+      "errors_after": []
+    }
+  ],
+  "manifest_notes": {
+    "changed_notes_paper_ids": [
+      "roth2023trending",
+      "santanna2020drdid",
+      "butts2023spillover"
+    ],
+    "unchanged_non_notes_fields": true,
+    "unchanged_other_rows": 78,
+    "idempotent": true
+  },
+  "pytest": {
+    "passed": 561,
+    "seconds": 117.225
+  },
+  "old_v1_1_1_commit": "15767ff62fd349c593c8183c777e0df76ee112a6",
+  "review_docs_commit": "67e39e1",
+  "scoring_version": "T13_fix_v5_clause_negation",
+  "snapshot_sha256": {
+    "design_suggestion": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903",
+    "design_suggestion_validation": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903"
+  }
+}

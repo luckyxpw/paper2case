@@ -1,0 +1,498 @@
+{
+  "external_cwd": "${LOCALAPPDATA}/Temp/p2c-codex-catalog-tnby1dvm",
+  "method": "mcpServerStatus/list",
+  "inference_turns": 0,
+  "server": {
+    "name": "paper2case",
+    "runtimeStatus": null,
+    "pluginId": null,
+    "httpOrigin": null,
+    "serverInfo": {
+      "name": "paper2case",
+      "title": null,
+      "version": "1.30.0",
+      "description": null,
+      "icons": null,
+      "websiteUrl": null
+    },
+    "serverCapabilities": {
+      "experimental": {},
+      "prompts": {
+        "listChanged": false
+      },
+      "resources": {
+        "subscribe": false,
+        "listChanged": false
+      },
+      "tools": {
+        "listChanged": false
+      }
+    },
+    "toolListMeta": null,
+    "tools": {
+      "get_card": {
+        "name": "get_card",
+        "description": "Full visible card, physical source PDF/page, factual provenance and visible linked critiques.",
+        "inputSchema": {
+          "properties": {
+            "card_id": {
+              "title": "Card Id",
+              "type": "string"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "required": [
+            "card_id"
+          ],
+          "title": "get_cardArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      "get_base_rates": {
+        "name": "get_base_rates",
+        "description": "D: cumulative descriptive frequencies; repeat returned small-sample warnings to the user.",
+        "inputSchema": {
+          "properties": {
+            "design": {
+              "title": "Design",
+              "type": "string"
+            },
+            "motif_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Motif Ids"
+            },
+            "field": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Field"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "required": [
+            "design"
+          ],
+          "title": "get_base_ratesArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      "grep_kb": {
+        "name": "grep_kb",
+        "description": "Regex fallback. card_types: design, threat, critique. Filters apply before matching.",
+        "inputSchema": {
+          "properties": {
+            "pattern": {
+              "title": "Pattern",
+              "type": "string"
+            },
+            "card_types": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Card Types"
+            },
+            "k": {
+              "default": 20,
+              "title": "K",
+              "type": "integer"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "required": [
+            "pattern"
+          ],
+          "title": "grep_kbArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      "list_taxonomy": {
+        "name": "list_taxonomy",
+        "description": "List static motif definitions including layer; SSIV includes IV and ANY motifs.",
+        "inputSchema": {
+          "properties": {
+            "design": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Design"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "title": "list_taxonomyArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      "search_same_question": {
+        "name": "search_same_question",
+        "description": "A: same-question precedents; BM25 plus x/y JEL and design bonuses.",
+        "inputSchema": {
+          "properties": {
+            "x": {
+              "title": "X",
+              "type": "string"
+            },
+            "y": {
+              "title": "Y",
+              "type": "string"
+            },
+            "x_jel": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "X Jel"
+            },
+            "y_jel": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Y Jel"
+            },
+            "design": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Design"
+            },
+            "expansion_terms": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Expansion Terms"
+            },
+            "k": {
+              "default": 30,
+              "title": "K",
+              "type": "integer"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ],
+          "title": "search_same_questionArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      },
+      "search_isomorphic_threats": {
+        "name": "search_isomorphic_threats",
+        "description": "B: isomorphic mechanisms with 1-2 matching method cards and an instance-only cross-field quota.",
+        "inputSchema": {
+          "properties": {
+            "design": {
+              "title": "Design",
+              "type": "string"
+            },
+            "motif_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Motif Ids"
+            },
+            "threat_text": {
+              "default": "",
+              "title": "Threat Text",
+              "type": "string"
+            },
+            "query_fields": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Query Fields"
+            },
+            "cross_field_quota": {
+              "default": 0.3,
+              "title": "Cross Field Quota",
+              "type": "number"
+            },
+            "k": {
+              "default": 30,
+              "title": "K",
+              "type": "integer"
+            },
+            "as_of_year": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of Year"
+            },
+            "exclude_paper_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Exclude Paper Ids"
+            }
+          },
+          "required": [
+            "design"
+          ],
+          "title": "search_isomorphic_threatsArguments",
+          "type": "object"
+        },
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "openWorldHint": false
+        }
+      }
+    },
+    "toolsError": null,
+    "resources": [],
+    "resourceTemplates": [],
+    "authStatus": "unsupported"
+  },
+  "error": null
+}

@@ -1,0 +1,325 @@
+{
+  "pytest": "379 passed (final full suite)",
+  "case_count": 3,
+  "baseline_usage_lines": 149,
+  "usage_lines": 158,
+  "new_gateway_events": 9,
+  "events_success": 9,
+  "events_failed": 0,
+  "reported_usage_sums": {
+    "input_tokens": 684857,
+    "output_tokens": 170888,
+    "cache_read_input_tokens": 1443347,
+    "cache_creation_input_tokens": 286384
+  },
+  "coverage": [
+    {
+      "case_id": "retro-institutions",
+      "as_of_year": 2000,
+      "eligible_cards": 6,
+      "union_ceiling": 0.5,
+      "primary_ceiling": 0.6,
+      "unavailable_gold_motifs": [
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-WEAK"
+      ]
+    },
+    {
+      "case_id": "retro-rainfall",
+      "as_of_year": 2004,
+      "eligible_cards": 17,
+      "union_ceiling": 0.5,
+      "primary_ceiling": 1.0,
+      "unavailable_gold_motifs": [
+        "ANY-DYNAMICS"
+      ]
+    },
+    {
+      "case_id": "retro-abortion",
+      "as_of_year": 2000,
+      "eligible_cards": 0,
+      "union_ceiling": 0.0,
+      "primary_ceiling": 0.0,
+      "unavailable_gold_motifs": [
+        "ANY-DATA-ERROR",
+        "DID-CONCURRENT",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND",
+        "GEN-OTHER"
+      ]
+    }
+  ],
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  },
+  "summaries": {
+    "baseline": {
+      "retrieval": {
+        "reviewed_as_is": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "reviewed_no_motifs": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "automatic_as_is": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "automatic_no_motifs": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        }
+      },
+      "e2e_codex": {
+        "e2e": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.888888888888889,
+            "completed_only_motif_recall_medium_plus": 0.888888888888889,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 1.0,
+            "completed_only_motif_recall_medium_plus": 1.0,
+            "any_hit_cases": 3,
+            "all_hit_cases": 3
+          }
+        }
+      },
+      "e2e_claude": {
+        "e2e": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.7222222222222222,
+            "completed_only_motif_recall_medium_plus": 0.7222222222222222,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.7999999999999999,
+            "completed_only_motif_recall_medium_plus": 0.7999999999999999,
+            "any_hit_cases": 3,
+            "all_hit_cases": 2
+          }
+        }
+      }
+    },
+    "repaired": {
+      "retrieval": {
+        "reviewed_as_is": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "reviewed_no_motifs": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "automatic_as_is": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        },
+        "automatic_no_motifs": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.3333333333333333,
+            "completed_only_recall_at_10": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_recall_at_10": 0.5333333333333333,
+            "completed_only_recall_at_10": 0.5333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 1
+          }
+        }
+      },
+      "e2e_codex": {
+        "e2e": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.888888888888889,
+            "completed_only_motif_recall_medium_plus": 0.888888888888889,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 1.0,
+            "completed_only_motif_recall_medium_plus": 1.0,
+            "any_hit_cases": 3,
+            "all_hit_cases": 3
+          }
+        }
+      },
+      "e2e_claude": {
+        "e2e": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.8333333333333334,
+            "completed_only_motif_recall_medium_plus": 0.8333333333333334,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_motif_recall_medium_plus": 0.9333333333333332,
+            "completed_only_motif_recall_medium_plus": 0.9333333333333332,
+            "any_hit_cases": 3,
+            "all_hit_cases": 2
+          }
+        }
+      }
+    }
+  },
+  "artifact_writes": {
+    "baseline": {
+      "e2e_codex": {
+        "native_model": 0,
+        "adapter": 3,
+        "not_written": 0
+      },
+      "e2e_claude": {
+        "native_model": 3,
+        "adapter": 0,
+        "not_written": 0
+      }
+    },
+    "repaired": {
+      "e2e_codex": {
+        "native_model": 0,
+        "adapter": 3,
+        "not_written": 0
+      },
+      "e2e_claude": {
+        "native_model": 0,
+        "adapter": 3,
+        "not_written": 0
+      }
+    }
+  },
+  "attribution_counts": {
+    "extraction_coverage": 90,
+    "metric_parser": 2
+  },
+  "attribution_count_unit": "case x condition/runtime x phase x missed motif, not unique failed cases",
+  "after_e2e_all_cached": true
+}

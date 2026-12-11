@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "runtime": "codex",
+  "elapsed_seconds": 0.39,
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-skqoq2ht",
+  "ledger_created_by_runtime": false,
+  "artifact_writer": "runner_cache",
+  "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-skqoq2ht/paper2case_outputs/study/ledger.md",
+  "cached": true,
+  "filter_match": true,
+  "required_mcp_calls_observed": true,
+  "tool_names": [
+    "list_taxonomy",
+    "search_isomorphic_threats",
+    "search_same_question",
+    "get_base_rates",
+    "grep_kb",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "get_card",
+    "grep_kb",
+    "get_card",
+    "get_card",
+    "grep_kb"
+  ],
+  "filter_violations": [],
+  "jel_violations": [],
+  "request_hash": "78d769df069288c6f68761ecf956687b2ccc73a161db406955ff7dc5afc08051",
+  "provenance": {
+    "provider": "codex_cli",
+    "model_selector": null,
+    "run_id": "T06_runtime_v1:codex:synthetic_did_v1"
+  },
+  "actual_model": null,
+  "default_model_selector": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 319056,
+    "output_tokens": 8631,
+    "cache_read_input_tokens": 258560,
+    "cache_creation_input_tokens": null
+  },
+  "ledger_matches_response": false,
+  "trace_dir": "cache/eval_runtime/ba5c465f1925ba0d"
+}

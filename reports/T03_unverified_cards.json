@@ -1,0 +1,63 @@
+[
+  {
+    "card": {
+      "motif_id": "GEN-OTHER",
+      "motif_other_label": "Confounded interpretation of competition heterogeneity",
+      "threat_statement": "Differences in turnout effects between first and later newspaper entrants need not identify the causal effect of competition if other effect modifiers correlate with the pre-event newspaper count.",
+      "mechanism": "Market structure can proxy for other determinants of treatment-effect heterogeneity, so comparing entry effects across newspaper counts can conflate competition with those determinants.",
+      "bias_direction": "ambiguous",
+      "response_type": "argument_only",
+      "response_detail": "The authors explicitly condition the causal interpretation of competition coefficients on the absence of other effect heterogeneity correlated with prior newspaper counts. They compare turnout effects with readership changes but do not report a check establishing that exclusion.",
+      "response_outcome": "na",
+      "severity": "medium",
+      "severity_rationale": "The competition interpretation relies on an additional explicitly stated assumption that is not directly established by the reported checks.",
+      "data_requirements": "Pre-event newspaper counts, entry and exit events, turnout, readership, and potential market-level effect modifiers.",
+      "evidence": [
+        {
+          "quote": "If there are no other sources of heterogeneity in the effect of newspaper entries/exits that are correlated with the number of newspapers prior to the event, then",
+          "page": 21,
+          "verified": false,
+          "origin": "paper_text"
+        }
+      ],
+      "design": "DID",
+      "card_kind": "instance",
+      "raised_by": "authors",
+      "card_id": "T:gentzkow2011newspapers:GEN-OTHER:2",
+      "paper_id": "gentzkow2011newspapers",
+      "agreement": 0.3333333333333333,
+      "layer": "unknown"
+    },
+    "provenance": {
+      "selected_run": 1,
+      "statement_support_runs": [
+        1
+      ],
+      "motif_agreement": 0.6666666666666666,
+      "motif_support_runs": [
+        1,
+        2
+      ],
+      "source_paper_id": "gentzkow2011newspapers",
+      "source_role": "applied",
+      "source_year": "2011",
+      "pdf_sha256": "4be518655a0d35dbaa3d90858fbcbf0cb62161443636404bcda601046b13c9d1",
+      "request_hash": "97f0bb9db0ff8a2c8ba09154bbfe7ed195086e4ef8e36f691478cd6148d752be",
+      "card_id": "T:gentzkow2011newspapers:GEN-OTHER:2"
+    },
+    "checks": [
+      {
+        "included": true,
+        "quote": "If there are no other sources of heterogeneity in the effect of newspaper entries/exits that are correlated with the number of newspapers prior to the event, then",
+        "cited_page": 21,
+        "matched_page": 21,
+        "score": 88.272,
+        "verified": false,
+        "relocated": false,
+        "exact_match_pages": [],
+        "threat_index": 10,
+        "motif_id": "GEN-OTHER"
+      }
+    ]
+  }
+]

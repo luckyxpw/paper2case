@@ -1,0 +1,29 @@
+{
+  "core_templates": 16,
+  "optional_templates_implemented": 0,
+  "validation_cases": 29,
+  "simulation_cases": 26,
+  "real_mpdta_cases": 3,
+  "validation_passed": 29,
+  "inputs_unchanged": true,
+  "registered_packages_prepared": 22,
+  "repeat_setup_install_count": 0,
+  "stata": {
+    "status": "passed",
+    "executable": "${STATA_EXE}",
+    "version": "18",
+    "elapsed_seconds": 2.658,
+    "source": "common_directory"
+  },
+  "llm_calls": 0,
+  "protected_files_sha256": {
+    "docs/PLAN_v1.md": "7f4d74789b7fdf030761ae31016fc6ebae626e2f40b4bbbb38d867e4b7fb8e55",
+    "specs/diagnostics_v1.yaml": "8c35b000a5735c9eeca02a298234639b3a12be2abac1884dd13ebfef23f9a245",
+    "specs/threat_taxonomy_v1.yaml": "59da51275873fa253a6e055803ccfc3192ebe14b0fd333d7e7fd8e834e407c61"
+  },
+  "seed": 20261107,
+  "pytest": {
+    "passed": 268,
+    "seconds": 62.29
+  }
+}

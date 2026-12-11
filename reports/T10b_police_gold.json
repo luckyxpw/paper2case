@@ -1,0 +1,108 @@
+{
+  "expected_motifs": [
+    "ANY-DATA-ERROR",
+    "IV-WEAK"
+  ],
+  "gold_primary": [
+    "ANY-DATA-ERROR",
+    "IV-WEAK"
+  ],
+  "gold_union": [
+    "ANY-DATA-ERROR",
+    "IV-INFERENCE-LEVERAGE",
+    "IV-WEAK"
+  ],
+  "additional_motifs": [
+    "IV-INFERENCE-LEVERAGE"
+  ],
+  "comment_evidence": [
+    {
+      "card_id": "T:levitt1997police:ANY-DATA-ERROR:3",
+      "motif_id": "ANY-DATA-ERROR",
+      "evidence": [
+        {
+          "quote": "For 23 of the cities, Levitt’s measure and my measure are identical. For 33 cities, the measures are in substantial disagreement, and for three cities the measures are in moderate disagreement.",
+          "page": 5,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "However, use of my measure increases the standard errors for every estimate, despite the slightly stronger relationship between elections and police hiring.",
+          "page": 7,
+          "verified": true,
+          "origin": "paper_text"
+        }
+      ]
+    },
+    {
+      "card_id": "T:levitt1997police:ANY-DATA-ERROR:4",
+      "motif_id": "ANY-DATA-ERROR",
+      "evidence": [
+        {
+          "quote": "The appropriate weight is the inverse of the residual variance.",
+          "page": 2,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "In the bulk of the estimation, however, Levitt weights each crime category by its residual standard deviation.",
+          "page": 2,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "The rank order of the standard errors is the reverse of that of the published, and none of the unpooled estimates are distinct from zero.",
+          "page": 5,
+          "verified": true,
+          "origin": "paper_text"
+        }
+      ]
+    },
+    {
+      "card_id": "T:levitt1997police:IV-INFERENCE-LEVERAGE:2",
+      "motif_id": "IV-INFERENCE-LEVERAGE",
+      "evidence": [
+        {
+          "quote": "In addition, the signi cance of gubernatorial elections appears to be overstated by about 10 percent due to a Brent J. Moulton (1986) effect.",
+          "page": 6,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "There are eight cities in California and Texas, four cities in Florida and Ohio, three cities in Arizona, and two cities in New Jersey, Tennessee, Pennsylvania, Missouri, New York, and Oklahoma.",
+          "page": 6,
+          "verified": true,
+          "origin": "paper_text"
+        }
+      ]
+    },
+    {
+      "card_id": "T:levitt1997police:IV-WEAK:2",
+      "motif_id": "IV-WEAK",
+      "evidence": [
+        {
+          "quote": "However, the variation in police hiring induced by elections is small.",
+          "page": 7,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "Although not addressed here, con dence regions should be even larger due to the weak correlation between police hiring and elections.",
+          "page": 5,
+          "verified": true,
+          "origin": "paper_text"
+        },
+        {
+          "quote": "Thus, even with a somewhat stronger  rst stage, it does not appear possible to obtain precise estimates of the effect of police on crime using elections as instruments.",
+          "page": 7,
+          "verified": true,
+          "origin": "paper_text"
+        }
+      ]
+    }
+  ],
+  "secondary_union_motifs": [
+    "IV-INFERENCE-LEVERAGE"
+  ],
+  "review_note": "审查方 2026-11-18 调整：IV-INFERENCE-LEVERAGE 为脚注中的次要论点，仅保留在 union；primary 为 ANY-DATA-ERROR、IV-WEAK。"
+}

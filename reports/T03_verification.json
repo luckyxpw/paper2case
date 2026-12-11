@@ -1,0 +1,75 @@
+{
+  "papers": 16,
+  "successful_logical_requests": 48,
+  "accepted_cards": 144,
+  "lowconf_cards": 111,
+  "agreement_policy": "within-motif statement-cluster; motif-wide frequency retained separately",
+  "request_hashes_unique": true,
+  "all_layers_and_ids_schema_valid": true,
+  "comment_sources_and_targets_valid": true,
+  "all_comment_differences_have_verified_source_basis": true,
+  "all_verified_quotes_rechecked_against_sent_text": true,
+  "every_accepted_card_has_verified_evidence": true,
+  "no_cli_tool_calls": true,
+  "figure_structure_and_visual_review_passed": true,
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "7f4d74789b7fdf030761ae31016fc6ebae626e2f40b4bbbb38d867e4b7fb8e55",
+    "specs/threat_taxonomy_v1.yaml": "59da51275873fa253a6e055803ccfc3192ebe14b0fd333d7e7fd8e834e407c61",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  },
+  "pytest": {
+    "returncode": 0,
+    "summary": "317 passed in 19.69s",
+    "passed": 317,
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ]
+  },
+  "resume": {
+    "normalization_refresh": {
+      "usage_before": 81,
+      "usage_after": 81,
+      "before_accepted": 284,
+      "before_lowconf": 13,
+      "after_accepted": 242,
+      "after_lowconf": 13,
+      "first_complete_run_seconds": 2864.021,
+      "aggregation_policy": {
+        "version": 2,
+        "similarity": "NFKC + default_process + token_set_ratio",
+        "threshold": 70,
+        "clustering": "complete_link",
+        "agreement": "motif_distinct_runs"
+      }
+    },
+    "idempotent_resume": {
+      "usage_before": 81,
+      "usage_after": 81,
+      "all_48_skipped": true,
+      "parquet_unchanged": true,
+      "resume_seconds": 1.019,
+      "first_complete_run_seconds": 2864.021,
+      "quality_failed": []
+    },
+    "agreement_policy_refresh": {
+      "before_accepted": 242,
+      "before_lowconf": 13,
+      "after_accepted": 144,
+      "after_lowconf": 111,
+      "usage_before": 81,
+      "usage_after": 81,
+      "checkpoint_files_unchanged": true,
+      "policy": {
+        "version": 3,
+        "similarity": "NFKC + default_process + token_set_ratio",
+        "threshold": 70,
+        "clustering": "complete_link",
+        "agreement": "within_motif_statement_cluster_distinct_runs"
+      }
+    }
+  },
+  "usage_events_at_final_validation": 81
+}

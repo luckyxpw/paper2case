@@ -1,0 +1,599 @@
+[
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_as_is",
+    "case_id": "retro-institutions",
+    "misses": [
+      {
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 14,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 10,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-WEAK",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 33,
+        "eligible_card_count": 7,
+        "eligible_card_ids": [
+          "T:bound1995weakiv:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:2",
+          "T:staiger1997weak:IV-WEAK:3",
+          "T:staiger1997weak:IV-WEAK:4",
+          "T:staiger1997weak:IV-WEAK:5",
+          "T:staiger1997weak:IV-WEAK:7"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_no_motifs",
+    "case_id": "retro-institutions",
+    "misses": [
+      {
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 14,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 10,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-WEAK",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 33,
+        "eligible_card_count": 7,
+        "eligible_card_ids": [
+          "T:bound1995weakiv:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:2",
+          "T:staiger1997weak:IV-WEAK:3",
+          "T:staiger1997weak:IV-WEAK:4",
+          "T:staiger1997weak:IV-WEAK:5",
+          "T:staiger1997weak:IV-WEAK:7"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_as_is",
+    "case_id": "retro-institutions",
+    "misses": [
+      {
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 14,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 10,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_no_motifs",
+    "case_id": "retro-institutions",
+    "misses": [
+      {
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 14,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 10,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-WEAK",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 33,
+        "eligible_card_count": 7,
+        "eligible_card_ids": [
+          "T:bound1995weakiv:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:1",
+          "T:staiger1997weak:IV-WEAK:2",
+          "T:staiger1997weak:IV-WEAK:3",
+          "T:staiger1997weak:IV-WEAK:4",
+          "T:staiger1997weak:IV-WEAK:5",
+          "T:staiger1997weak:IV-WEAK:7"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_as_is",
+    "case_id": "retro-rainfall",
+    "misses": [
+      {
+        "motif_id": "ANY-DYNAMICS",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 13,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:ANY-DYNAMICS",
+          "T:nickell1981dynamic:ANY-DYNAMICS"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_no_motifs",
+    "case_id": "retro-rainfall",
+    "misses": [
+      {
+        "motif_id": "ANY-DYNAMICS",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 13,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:ANY-DYNAMICS",
+          "T:nickell1981dynamic:ANY-DYNAMICS"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_as_is",
+    "case_id": "retro-rainfall",
+    "misses": [
+      {
+        "motif_id": "ANY-DYNAMICS",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 13,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:ANY-DYNAMICS",
+          "T:nickell1981dynamic:ANY-DYNAMICS"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_no_motifs",
+    "case_id": "retro-rainfall",
+    "misses": [
+      {
+        "motif_id": "ANY-DYNAMICS",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 13,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:ANY-DYNAMICS",
+          "T:nickell1981dynamic:ANY-DYNAMICS"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_as_is",
+    "case_id": "retro-abortion",
+    "misses": [
+      {
+        "motif_id": "ANY-DATA-ERROR",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-CONCURRENT",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-INFERENCE",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 22,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:besley2000unnatural:DID-INFERENCE",
+          "T:moulton1990aggregate:DID-INFERENCE"
+        ]
+      },
+      {
+        "motif_id": "DID-MEASUREMENT",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 31,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:ashenfelter1985training:DID-MEASUREMENT",
+          "T:heckman1989choosing:DID-MEASUREMENT"
+        ]
+      },
+      {
+        "motif_id": "GEN-OTHER",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 24,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:GEN-OTHER:2",
+          "T:heckman1989choosing:GEN-OTHER:3"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "reviewed_no_motifs",
+    "case_id": "retro-abortion",
+    "misses": [
+      {
+        "motif_id": "ANY-DATA-ERROR",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-CONCURRENT",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-INFERENCE",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 22,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:besley2000unnatural:DID-INFERENCE",
+          "T:moulton1990aggregate:DID-INFERENCE"
+        ]
+      },
+      {
+        "motif_id": "DID-MEASUREMENT",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 31,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:ashenfelter1985training:DID-MEASUREMENT",
+          "T:heckman1989choosing:DID-MEASUREMENT"
+        ]
+      },
+      {
+        "motif_id": "DID-PT-TREND",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 30,
+        "eligible_card_count": 3,
+        "eligible_card_ids": [
+          "T:ashenfelter1985training:DID-PT-TREND",
+          "T:besley2000unnatural:DID-PT-TREND",
+          "T:heckman1989choosing:DID-PT-TREND:1"
+        ]
+      },
+      {
+        "motif_id": "GEN-OTHER",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 24,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:GEN-OTHER:2",
+          "T:heckman1989choosing:GEN-OTHER:3"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_as_is",
+    "case_id": "retro-abortion",
+    "misses": [
+      {
+        "motif_id": "ANY-DATA-ERROR",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-CONCURRENT",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-INFERENCE",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 22,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:besley2000unnatural:DID-INFERENCE",
+          "T:moulton1990aggregate:DID-INFERENCE"
+        ]
+      },
+      {
+        "motif_id": "GEN-OTHER",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 24,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:GEN-OTHER:2",
+          "T:heckman1989choosing:GEN-OTHER:3"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "retrieval",
+    "condition": "automatic_no_motifs",
+    "case_id": "retro-abortion",
+    "misses": [
+      {
+        "motif_id": "ANY-DATA-ERROR",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-CONCURRENT",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "b",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "DID-INFERENCE",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 22,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:besley2000unnatural:DID-INFERENCE",
+          "T:moulton1990aggregate:DID-INFERENCE"
+        ]
+      },
+      {
+        "motif_id": "DID-MEASUREMENT",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 31,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:ashenfelter1985training:DID-MEASUREMENT",
+          "T:heckman1989choosing:DID-MEASUREMENT"
+        ]
+      },
+      {
+        "motif_id": "DID-PT-TREND",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 30,
+        "eligible_card_count": 3,
+        "eligible_card_ids": [
+          "T:ashenfelter1985training:DID-PT-TREND",
+          "T:besley2000unnatural:DID-PT-TREND",
+          "T:heckman1989choosing:DID-PT-TREND:1"
+        ]
+      },
+      {
+        "motif_id": "GEN-OTHER",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "b",
+        "global_card_count": 24,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:GEN-OTHER:2",
+          "T:heckman1989choosing:GEN-OTHER:3"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "e2e",
+    "runtime": "codex",
+    "case_id": "retro-institutions",
+    "misses": [
+      {
+        "motif_id": "IV-INFERENCE-LEVERAGE",
+        "primary": true,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "all_tools",
+        "global_card_count": 14,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "IV-INSTRUMENT-SPEC",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "all_tools",
+        "global_card_count": 10,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      }
+    ]
+  },
+  {
+    "mode": "e2e",
+    "runtime": "codex",
+    "case_id": "retro-rainfall",
+    "misses": []
+  },
+  {
+    "mode": "e2e",
+    "runtime": "codex",
+    "case_id": "retro-abortion",
+    "misses": [
+      {
+        "motif_id": "ANY-DATA-ERROR",
+        "primary": true,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "all_tools",
+        "global_card_count": 20,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:acemoglu2001institutions:ANY-DATA-ERROR:2",
+          "T:angrist1991qob:ANY-DATA-ERROR:2"
+        ]
+      },
+      {
+        "motif_id": "DID-CONCURRENT",
+        "primary": false,
+        "category": "extraction_coverage",
+        "reason": "Cards exist globally, but none survive design/year/exclusion filters; this is corpus coverage, not proof that the extractor missed the paper.",
+        "availability_scope": "all_tools",
+        "global_card_count": 20,
+        "eligible_card_count": 0,
+        "eligible_card_ids": []
+      },
+      {
+        "motif_id": "GEN-OTHER",
+        "primary": false,
+        "category": "retrieval_miss",
+        "reason": "Eligible evidence exists but was not returned/selected in the evaluated retrieval.",
+        "availability_scope": "all_tools",
+        "global_card_count": 24,
+        "eligible_card_count": 2,
+        "eligible_card_ids": [
+          "T:heckman1989choosing:GEN-OTHER:2",
+          "T:heckman1989choosing:GEN-OTHER:3"
+        ]
+      }
+    ]
+  }
+]

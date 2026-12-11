@@ -1,0 +1,12 @@
+{
+  "usage_lines_before": 158,
+  "usage_lines_after": 158,
+  "new_gateway_events": 0,
+  "all_e2e_cached": true,
+  "ledger_parser_versions": {
+    "baseline": 1,
+    "repaired": 2
+  },
+  "retrieval_implementation_changed": false,
+  "notes": "Same native responses were replayed; severity parsing was repaired. No change to as_of_year, exclusions, gold labels, or retrieval ranking."
+}

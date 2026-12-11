@@ -1,0 +1,49 @@
+{
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "c5af28d69d30fb4e5aafcf4bfdbd63f6a82d76f9ef049580eb83d851b455c36d",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6"
+  },
+  "plan_changed_by_reviewer": true,
+  "plan_matches_reviewer_commit": true,
+  "taxonomy_unchanged": true,
+  "llm_usage_unchanged": true,
+  "llm_usage_events": 379,
+  "historical_evaluation_metrics_unchanged": {
+    "results_baseline_e2e_claude.json": true,
+    "results_baseline_e2e_codex.json": true,
+    "results_baseline_retrieval.json": true,
+    "results_expanded_e2e_codex.json": true,
+    "results_expanded_retrieval.json": true,
+    "results_incremental_e2e_codex.json": true,
+    "results_incremental_retrieval.json": true,
+    "results_repaired_e2e_claude.json": true,
+    "results_repaired_e2e_codex.json": true,
+    "results_repaired_retrieval.json": true
+  },
+  "case_content_unchanged_except_alias_locator": true,
+  "pytest": {
+    "passed": 437,
+    "elapsed_seconds": 312.91
+  },
+  "cards": {
+    "cards_design_self.parquet": {
+      "sha256": "77ebc9c2dcbdfa5314b97f13be4adc2edcdf3411d65473c8612c74f0b2ca3916",
+      "unchanged": true
+    },
+    "cards_threat.parquet": {
+      "sha256": "3abc1151ce2160eb66c1f387a94e871feb18d1ea3b1773b03700ecd76117b36e",
+      "unchanged": true
+    },
+    "cards_threat_lowconf.parquet": {
+      "sha256": "73018bce91ad8e678a6de78b3a27baad752a24a7aae9926d034bf6ac587837e3",
+      "unchanged": true
+    },
+    "cards_critique.parquet": {
+      "sha256": "2570242370dc1f1be66deb4137a7b25981a934bbdb1799d8c06051a3508d3ec1",
+      "unchanged": true
+    }
+  },
+  "v1_0_target": "5a9c8e72e4155a3cda23bae0fff79005ae83f19b",
+  "remote_count": 0
+}

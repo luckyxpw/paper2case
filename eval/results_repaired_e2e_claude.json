@@ -1,0 +1,370 @@
+{
+  "mode": "e2e",
+  "runtime": "claude",
+  "phase": "repaired",
+  "fingerprint": "589c2984054977ab057ef97d878cdc15ec49bfb668206a388706ef4955fef893",
+  "results": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-OLS-GAP",
+            "IV-REUSED",
+            "IV-SPATIAL"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-OLS-GAP",
+            "IV-REUSED",
+            "IV-SPATIAL"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "claude",
+        "elapsed_seconds": 0.266,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-2zoonmro",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_cache",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-2zoonmro/paper2case_outputs/study/ledger.md",
+        "cached": true,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "Skill",
+          "mcp__paper2case__list_taxonomy",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__search_same_question",
+          "mcp__paper2case__search_isomorphic_threats",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "Write",
+          "Write",
+          "Write",
+          "StructuredOutput"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "1ad5d6e424fbfb571dd9f1de720e462dba4bb032ee14df35bcdc876f01cc3dcc",
+        "provenance": {
+          "provider": "claude_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:claude:eval:retro-institutions"
+        },
+        "actual_model": "claude-opus-4-8",
+        "default_model_selector": null,
+        "usage": {
+          "input_tokens": 2204,
+          "output_tokens": 36402,
+          "cache_read_input_tokens": 222012,
+          "cache_creation_input_tokens": 71825
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/36ee70f223af9ec2"
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "IV-EXCLUSION",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-REUSED",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "IV-EXCLUSION",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-REUSED",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "claude",
+        "elapsed_seconds": 0.157,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-iuawx5yt",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_cache",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-iuawx5yt/paper2case_outputs/study/ledger.md",
+        "cached": true,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "Skill",
+          "mcp__paper2case__list_taxonomy",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__search_same_question",
+          "mcp__paper2case__search_isomorphic_threats",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "Write",
+          "Write",
+          "Write",
+          "StructuredOutput"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "3aa31fc46bb6f3cc61a8fd324974e7b1a712d2c1c069dbbdd09cb7b0493f5ca4",
+        "provenance": {
+          "provider": "claude_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:claude:eval:retro-rainfall"
+        },
+        "actual_model": "claude-opus-4-8",
+        "default_model_selector": null,
+        "usage": {
+          "input_tokens": 2208,
+          "output_tokens": 54548,
+          "cache_read_input_tokens": 487974,
+          "cache_creation_input_tokens": 113805
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/a9b7ad2fbb207d06"
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8333333333333334
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "claude",
+        "elapsed_seconds": 0.125,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-qk8vf95i",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_cache",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-qk8vf95i/paper2case_outputs/study/ledger.md",
+        "cached": true,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "Skill",
+          "mcp__paper2case__list_taxonomy",
+          "Write",
+          "mcp__paper2case__search_same_question",
+          "mcp__paper2case__search_isomorphic_threats",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__get_base_rates",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__grep_kb",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "mcp__paper2case__get_card",
+          "Write",
+          "StructuredOutput"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "78893eb9aa2c3c73fee91b9c134d10b542c6d484684bb598c7a88f1c85cabb8b",
+        "provenance": {
+          "provider": "claude_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:claude:eval:retro-abortion"
+        },
+        "actual_model": "claude-opus-4-8",
+        "default_model_selector": null,
+        "usage": {
+          "input_tokens": 2204,
+          "output_tokens": 51427,
+          "cache_read_input_tokens": 208787,
+          "cache_creation_input_tokens": 84539
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/2bf92d7c680219b3"
+      }
+    }
+  ],
+  "summary": {
+    "e2e": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_motif_recall_medium_plus": 0.8333333333333334,
+        "completed_only_motif_recall_medium_plus": 0.8333333333333334,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_motif_recall_medium_plus": 0.9333333333333332,
+        "completed_only_motif_recall_medium_plus": 0.9333333333333332,
+        "any_hit_cases": 3,
+        "all_hit_cases": 2
+      }
+    }
+  },
+  "ledger_parser_version": 2,
+  "artifact_writes": {
+    "native_model": 0,
+    "adapter": 3,
+    "not_written": 0
+  }
+}

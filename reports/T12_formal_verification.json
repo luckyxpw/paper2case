@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-21",
+  "cases_attempted": 6,
+  "provider_invocations": 6,
+  "attempts_per_case": 1,
+  "providers": [
+    "codex_cli"
+  ],
+  "actual_models": [
+    "gpt-6.1-sol"
+  ],
+  "usage": {
+    "input_tokens": 1702982,
+    "output_tokens": 54387,
+    "cache_read_input_tokens": 1333632
+  },
+  "all_provider_responses_validated": true,
+  "legacy_cases_unchanged": true,
+  "protected_files_unchanged": true,
+  "installed_skill_sha256": "987b5fe135f54b3779bb502cc67d5875a757740b788c4dd066daa7993a8be046",
+  "source_skill_sha256": "987b5fe135f54b3779bb502cc67d5875a757740b788c4dd066daa7993a8be046",
+  "installed_bundle_matches": true,
+  "rescore_llm_calls": 0,
+  "raw_journals_unchanged_by_rescore": true,
+  "journal_structured_responses_match_gateway_cache": true,
+  "artifact_repairs": [
+    {
+      "case_id": "idea-schooling-earnings",
+      "json_sha256_unchanged": "8f2dbbe057bed188344577cace63e347d6f7ae0f21d6ba3a07650b796a545dba",
+      "markdown_sha256_before": "3dd7ffa7289fa37202dd004560db81108d1bef93093910c0656aa760abd0b21f",
+      "markdown_sha256_after": "d3e016cb4a1e17a97f2869d06496a0210f0848b342136fd9473a37a0de2b3073",
+      "original_json_and_model_response_unchanged": true,
+      "hash_note": "Before refers to this idempotent rendering pass; the original renderer is archived in generation_snapshot."
+    },
+    {
+      "case_id": "idea-immigration-wages",
+      "json_sha256_unchanged": "b29994edd0c63f78890e0174ad2c330c7c314b5b1e6d5020b074ebaae88895ed",
+      "markdown_sha256_before": "fa973e12c05e9fe1b2bd33e618e6a4eb56c357971e2e9427810e98ff81622641",
+      "markdown_sha256_after": "21019e5d9d3c371220179d608392c7b62becea256f5debf59083e6bdb5312bbb",
+      "original_json_and_model_response_unchanged": true,
+      "hash_note": "Before refers to this idempotent rendering pass; the original renderer is archived in generation_snapshot."
+    }
+  ],
+  "generation_freeze": {
+    "date": "2026-11-21",
+    "source_skill_sha256": "987b5fe135f54b3779bb502cc67d5875a757740b788c4dd066daa7993a8be046",
+    "installed_skill_sha256": "987b5fe135f54b3779bb502cc67d5875a757740b788c4dd066daa7993a8be046",
+    "skill_bundle_sha256": "967baa46800621b08ee032843ff7234db7af3224957077ee174ead63bc37bd1f",
+    "reference_manifest": [
+      "references/analysis-plan.md",
+      "references/design-options.md"
+    ],
+    "installed_bundle_matches": true,
+    "legacy_case_lines_unchanged": true,
+    "llm_usage_before": 379
+  },
+  "post_run_source_changes": {
+    "src/p2c/evaluation/runtime.py": {
+      "generation_sha256": "e8aa7c72ae43a5fb521e2daf4467b985bcdf3245bcc15060adc465a503ee8796",
+      "final_sha256": "94e51ab970afcf43429065421de400896e03f8b7ce3b4b0c2948fc221494793f"
+    },
+    "src/p2c/evaluation/design_runner.py": {
+      "generation_sha256": "fc7a7922fe6f589916d49d6e90057d8fdf93b4dd6b52b358ff555c08255335eb",
+      "final_sha256": "ffb60c6a0e6c3892a86cdf6c80cacd13d12fb16b7ed5985f4cec70847f41a99a"
+    },
+    "src/p2c/evaluation/idea_only.py": {
+      "generation_sha256": "88607e52c3ab83fe01f0c6d3e36686ad8acba7dc6abf4f873375c0d0fb250138",
+      "final_sha256": "ccc852dfe0f3b6d90fe10f44f812c4a44257702894a4819c9a38258e88244559"
+    }
+  },
+  "post_run_changes_note": "Field-alias scoring and Markdown rendering were corrected; the installed reference is now supplied in future runtime prompts. The six recorded model invocations were not repeated.",
+  "public_results_exclude_raw_ccie_payloads": true,
+  "case_requests": [
+    {
+      "case_id": "idea-immigration-wages",
+      "request_hash": "aadefe67b03999564685b79d2de33232eabf2f826c2380164ef5a8cb8343892b",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "request_hash": "86d2c7edf4a7cfd811662a00a78c34faaa53b4e24e1af4f5732c48f49695e9e3",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    },
+    {
+      "case_id": "retro-institutions",
+      "request_hash": "8107c272901d7570e4aaa23380c6d1661b2cb65c93e4a738554a141209d691fa",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    },
+    {
+      "case_id": "retro-rainfall",
+      "request_hash": "1a8640eef98e05c617f89a8ffcf2ca9c2f08582f88cef930468d946c8795e712",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    },
+    {
+      "case_id": "retro-abortion",
+      "request_hash": "3124b9a6ba7c35bd5bf9214cbff324ec94cdfe7a87af156dc6456a2ebef56a99",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    },
+    {
+      "case_id": "retro-police",
+      "request_hash": "487e1bcf83f5d4876fd653b0df7b03f3dfa23650a024825d902c308240352fc4",
+      "model": "gpt-6.1-sol",
+      "attempt": 1
+    }
+  ],
+  "pytest": {
+    "tests": 515,
+    "failures": 0,
+    "skipped": 0,
+    "junit_suite_seconds": 179.52,
+    "junit_path": "cache/T12_formal/pytest_final.xml"
+  },
+  "validation_scope": "Outer SkillResult/QuerySpec validated by Pydantic; inner candidate JSON parsed and scored separately, with noncanonical field names reported.",
+  "cli_version": "codex-cli 0.167.0-alpha.4.1",
+  "all_six_verified_no_leakage": true,
+  "all_new_ledgers_parseable": true,
+  "all_new_ledger_card_ids_returned": true,
+  "all_retro_skip_confirmation_zero": true,
+  "scoring_version": "T12_trace_v3_explicit_aliases_and_assertions"
+}

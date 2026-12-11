@@ -1,0 +1,30 @@
+{
+  "pytest": {
+    "summary": "329 passed",
+    "seconds": 21.54
+  },
+  "logical_requests": 48,
+  "zero_call_resume": {
+    "all_skipped": true,
+    "usage_lines_before": 138,
+    "usage_lines_after": 138,
+    "parquet_hashes_unchanged": true,
+    "parquet_mtimes_unchanged": true
+  },
+  "hard_gates_passed": true,
+  "accepted": 155,
+  "lowconf": 102,
+  "gen_other_accepted_share": 0.03870967741935484,
+  "selected_quotes_passed": 612,
+  "selected_quotes_total": 614,
+  "min_per_source_evidence_ratio": 0.9642857142857143,
+  "all_gen_other_nearest_motif_id_present": true,
+  "replacement_characters_in_cards": 0,
+  "initial_batch_wall_seconds": 2871.927,
+  "first_complete_processing_seconds": 2970.072,
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  }
+}

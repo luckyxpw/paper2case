@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "registrations": [
+    {
+      "target": "claude",
+      "scope": "user",
+      "config_path": "${HOME}/.claude.json",
+      "version": "2.1.209 (Claude Code)",
+      "command": [
+        "${APPDATA}/npm/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+        "mcp",
+        "add",
+        "--scope",
+        "user",
+        "--transport",
+        "stdio",
+        "paper2case",
+        "--",
+        ".tools/bin/uv.exe",
+        "run",
+        "--project",
+        ".",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ],
+      "status": "unchanged",
+      "skill": {
+        "path": "${HOME}/.claude/skills/paper2case/SKILL.md",
+        "sha256": "3ad47cf0c559202a93b612d65ac96db9605b06b166c1e195ac9ed3ba0af3c19a",
+        "status": "would_add"
+      }
+    },
+    {
+      "target": "codex",
+      "scope": "user",
+      "config_path": "${HOME}/.codex/config.toml",
+      "version": "codex-cli 0.167.0-alpha.4.1",
+      "command": [
+        "${LOCALAPPDATA}/OpenAI/Codex/bin/9e1da79431da526b/codex.exe",
+        "mcp",
+        "add",
+        "paper2case",
+        "--",
+        ".tools/bin/uv.exe",
+        "run",
+        "--project",
+        ".",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ],
+      "status": "unchanged",
+      "skill": {
+        "path": "${HOME}/.agents/skills/paper2case/SKILL.md",
+        "sha256": "3ad47cf0c559202a93b612d65ac96db9605b06b166c1e195ac9ed3ba0af3c19a",
+        "status": "would_add"
+      }
+    }
+  ]
+}

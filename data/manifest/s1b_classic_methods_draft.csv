@@ -1,0 +1,9 @@
+paper_id,role,design,priority,title,authors,year,venue,motifs,where_to_find,pdf_path,notes
+ashenfelter1985training,method,DID,core,Using the Longitudinal Structure of Earnings to Estimate the Effect of Training Programs,"Ashenfelter, Card",1985,REStat,DID-SELECTION-TIMING; DID-PT-TREND,JSTOR / NBER WP,data/raw/pdfs/ashenfelter1985training.pdf,Ashenfelter dip；回溯评测需要 2000 年前的 DID 方法卡
+meyer1995natural,method,DID,core,Natural and Quasi-Experiments in Economics,Meyer,1995,JBES,DID-PT-TREND; DID-CONTROL-CHOICE; DID-CONCURRENT,JSTOR / NBER technical WP,data/raw/pdfs/meyer1995natural.pdf,经典 DID 威胁清单
+besley2000unnatural,method,DID,core,Unnatural Experiments? Estimating the Incidence of Endogenous Policies,"Besley, Case",2000,Economic Journal,DID-SELECTION-TIMING; DID-CONCURRENT,JSTOR / NBER WP,data/raw/pdfs/besley2000unnatural.pdf,政策内生性
+heckman1989choosing,method,DID,optional,Choosing Among Alternative Nonexperimental Methods for Estimating the Impact of Social Programs,"Heckman, Hotz",1989,JASA,DID-PT-TREND; DID-CONTROL-CHOICE,JSTOR,data/raw/pdfs/heckman1989choosing.pdf,
+staiger1997weak,method,IV,core,Instrumental Variables Regression with Weak Instruments,"Staiger, Stock",1997,Econometrica,IV-WEAK,NBER technical WP,data/raw/pdfs/staiger1997weak.pdf,
+angrist2001search,method,IV,core,Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments,"Angrist, Krueger",2001,JEP,IV-EXCLUSION; IV-WEAK; IV-LATE-INTERPRETATION,AEA（JEP 免费）/ NBER WP,data/raw/pdfs/angrist2001search.pdf,JEP 免费；WP 版 2001 年初
+moulton1990aggregate,method,DID,core,An Illustration of a Pitfall in Estimating the Effects of Aggregate Variables on Micro Units,Moulton,1990,REStat,DID-INFERENCE; IV-INFERENCE-LEVERAGE,JSTOR,data/raw/pdfs/moulton1990aggregate.pdf,聚类推断的源头
+nickell1981dynamic,method,DID,optional,Biases in Dynamic Models with Fixed Effects,Nickell,1981,Econometrica,ANY-DYNAMICS,JSTOR,data/raw/pdfs/nickell1981dynamic.pdf,

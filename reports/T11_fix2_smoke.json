@@ -1,0 +1,262 @@
+{
+  "commands": [
+    {
+      "label": "local clone",
+      "command": [
+        "git",
+        "clone",
+        "--local",
+        "--no-hardlinks",
+        "--no-checkout",
+        "${PROJECT_ROOT}",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 94.06,
+      "offline": false,
+      "log": "command_01.log"
+    },
+    {
+      "label": "remove origin",
+      "command": [
+        "git",
+        "remote",
+        "remove",
+        "origin"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.94,
+      "offline": false,
+      "log": "command_02.log"
+    },
+    {
+      "label": "checkout",
+      "command": [
+        "git",
+        "checkout",
+        "--quiet",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 34.11,
+      "offline": false,
+      "log": "command_03.log"
+    },
+    {
+      "label": "README B line 1",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $python311='${PROJECT_ROOT}\\.tools\\python\\cpython-3.11-windows-x86_64-none\\python.exe'; New-Item -ItemType Directory -Path cache -Force | Out-Null"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.12,
+      "offline": false,
+      "log": "command_04.log"
+    },
+    {
+      "label": "README B line 2",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $python311='${PROJECT_ROOT}\\.tools\\python\\cpython-3.11-windows-x86_64-none\\python.exe'; uv export --frozen --no-emit-project --output-file cache/install-requirements.txt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.83,
+      "offline": false,
+      "log": "command_05.log"
+    },
+    {
+      "label": "README B line 3",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $python311='${PROJECT_ROOT}\\.tools\\python\\cpython-3.11-windows-x86_64-none\\python.exe'; uv venv --python \"$python311\" --no-python-downloads"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 19.91,
+      "offline": false,
+      "log": "command_06.log"
+    },
+    {
+      "label": "README B line 4",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $python311='${PROJECT_ROOT}\\.tools\\python\\cpython-3.11-windows-x86_64-none\\python.exe'; uv pip install --python .venv/Scripts/python.exe --require-hashes -r cache/install-requirements.txt --index-url https://pypi.tuna.tsinghua.edu.cn/simple"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 185.48,
+      "offline": false,
+      "log": "command_07.log"
+    },
+    {
+      "label": "README B line 5",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $python311='${PROJECT_ROOT}\\.tools\\python\\cpython-3.11-windows-x86_64-none\\python.exe'; uv pip install --python .venv/Scripts/python.exe -e . --no-deps --index-url https://pypi.tuna.tsinghua.edu.cn/simple"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 147.41,
+      "offline": false,
+      "log": "command_08.log"
+    },
+    {
+      "label": "offline default uv run doctor",
+      "command": [
+        "${PROJECT_ROOT}\\.tools\\bin\\uv.exe",
+        "run",
+        "--project",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone",
+        "python",
+        "-m",
+        "p2c",
+        "doctor"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 177.03,
+      "offline": true,
+      "log": "command_09.log"
+    },
+    {
+      "label": "offline install dry-run",
+      "command": [
+        "${PROJECT_ROOT}\\.tools\\bin\\uv.exe",
+        "run",
+        "--project",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone",
+        "python",
+        "-m",
+        "p2c",
+        "install",
+        "--target",
+        "codex",
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 45.39,
+      "offline": true,
+      "log": "command_10.log"
+    },
+    {
+      "label": "offline registered serve stdio",
+      "command": [
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone\\cache\\stdio_probe.py"
+      ],
+      "exit_code": 124,
+      "elapsed_seconds": 196.62,
+      "offline": true,
+      "log": "command_11.log"
+    },
+    {
+      "label": "offline registered serve stdio",
+      "command": [
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone\\cache\\stdio_probe.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 277.81,
+      "offline": true,
+      "log": "command_12.log"
+    }
+  ],
+  "isolated_cache_started_empty": true,
+  "readme_sha256": "d099ca380c411e864b6cde055328915eaeb5cdb16124560528cc55bc9173c200",
+  "lock_before": "f70154a3a73abcdaf606aaf954347fb4694394b550c1ecb6e00593990cd045ed",
+  "lock_after_install": "f70154a3a73abcdaf606aaf954347fb4694394b550c1ecb6e00593990cd045ed",
+  "lock_after_offline": "f70154a3a73abcdaf606aaf954347fb4694394b550c1ecb6e00593990cd045ed",
+  "status": "passed",
+  "doctor_summary": {
+    "ok": false,
+    "cli": [
+      {
+        "target": "claude",
+        "available": false,
+        "error_type": "TimeoutExpired"
+      },
+      {
+        "target": "codex",
+        "available": true,
+        "version": "codex-cli 0.167.0-alpha.4.1"
+      }
+    ],
+    "registrations_point_to_clone": false,
+    "kb_exists_before_first_serve": false,
+    "stata_status": "timeout"
+  },
+  "serve_probe": {
+    "launcher": {
+      "command": "${PROJECT_ROOT}\\.tools\\bin\\uv.exe",
+      "args": [
+        "run",
+        "--project",
+        "${PROJECT_ROOT}\\cache\\T11_fix2\\clone",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ]
+    },
+    "tools": [
+      "search_same_question",
+      "search_isomorphic_threats",
+      "get_base_rates",
+      "grep_kb",
+      "list_taxonomy",
+      "get_card",
+      "list_diagnostics",
+      "render_do_files",
+      "run_stata",
+      "check_results"
+    ],
+    "rows": 3,
+    "module": "${PROJECT_ROOT}\\cache\\T11_fix2\\clone\\src\\p2c\\__init__.py"
+  },
+  "verification_date": "2026-11-18",
+  "protected_workspace_files_and_installed_skills_unchanged": true,
+  "user_config_unchanged_during_2026_11_18_smoke": true,
+  "post_interruption_user_config_changes_2026_11_20": [
+    ".codex/config.toml",
+    ".claude.json"
+  ],
+  "prior_attempts": [
+    {
+      "step": "offline default uv run doctor",
+      "timeout_seconds": 120,
+      "note": "First wrapper timeout; retry with longer observation completed with normal doctor JSON."
+    }
+  ],
+  "readme_route_b_commands_match": true,
+  "default_dev_group_included": true,
+  "exported_pinned_requirements": 60,
+  "installed_dependency_packages": 60,
+  "final_pytest": {
+    "date": "2026-11-20",
+    "passed": 442,
+    "exit_code": 0,
+    "pytest_seconds": 74.4,
+    "wrapper_seconds": 77.08,
+    "first_full": {
+      "passed": 441,
+      "failed": 1,
+      "reason": "Stata 180-second timeout",
+      "seconds": 1820.34
+    },
+    "failed_test_retry": {
+      "passed": 1,
+      "seconds": 273.68
+    },
+    "private_log": "cache/T11_fix2/final_pytest.log"
+  }
+}

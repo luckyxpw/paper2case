@@ -1,0 +1,24 @@
+{
+  "source": "reports/T03_threat_cards.json",
+  "source_sha256": "b81fde147739d87d38dbae3fa59cca75d1b0d65951fd54ef5610be381cb9eb81",
+  "audit_sha256": "f9e7da7b7693625ae7ceaf8131f2a3fe7d9ddce86ebc28e21e4066f5efb7d0b1",
+  "counts": {
+    "2": 63,
+    "3": 81,
+    "1": 111
+  },
+  "cards": 255,
+  "subset_limit": null,
+  "unit": "ThreatCard within a motif; statement-cluster supporting runs / 3 independent requests",
+  "uncertainty": "No error bars: observed discrete counts, not population inference",
+  "size_inches": [
+    6.4,
+    4.4
+  ],
+  "png_dpi": 600,
+  "matplotlib": "3.11.2",
+  "chinese_font": "${LOCALAPPDATA}/Microsoft/Windows/Fonts/宋体.ttc",
+  "latin_font": "${LOCALAPPDATA}\\Microsoft\\Windows\\Fonts\\Times New Roman.ttf",
+  "svg_text": true,
+  "pdf_fonttype": 42
+}

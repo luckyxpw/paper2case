@@ -1,0 +1,77 @@
+{
+  "task": "T15",
+  "model_calls": 0,
+  "usage_sha256_unchanged": true,
+  "protected_files_unchanged": true,
+  "rescore": {
+    "design_suggestion": {
+      "identical_to_T13_fix": true,
+      "sha256": "7355fb52d0a514019ca7ef169e624b42d02b1c2b9f2e9fae6fcaf7e393be1013",
+      "summary": {
+        "attempted": 2,
+        "completed": 2,
+        "design_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "primary_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "recommended_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "recommended_primary": {
+          "passed": 2,
+          "total": 2
+        },
+        "citation_compliance": {
+          "passed": 1,
+          "total": 2
+        },
+        "citation_compliance_strict": {
+          "passed": 0,
+          "total": 2
+        }
+      }
+    },
+    "design_suggestion_validation": {
+      "identical_to_T13_fix": true,
+      "sha256": "19d83484162397da656de7101e8ebdec648d3eaa23c7003ff733abdbb93046dc",
+      "summary": {
+        "attempted": 2,
+        "completed": 2,
+        "design_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "primary_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "recommended_hit": {
+          "passed": 2,
+          "total": 2
+        },
+        "recommended_primary": {
+          "passed": 2,
+          "total": 2
+        },
+        "citation_compliance": {
+          "passed": 2,
+          "total": 2
+        },
+        "citation_compliance_strict": {
+          "passed": 2,
+          "total": 2
+        }
+      }
+    }
+  },
+  "skill_sha256": "9aeac1392fe75ef0253932e164cd94f0c6e0f49aa77faa9619c877c53baa8423",
+  "pytest": {
+    "passed": 567,
+    "seconds": 265.213
+  }
+}

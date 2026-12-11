@@ -1,0 +1,120 @@
+{
+  "ok": true,
+  "dry_run": false,
+  "cli": [
+    {
+      "target": "claude",
+      "available": true,
+      "version": "2.1.209 (Claude Code)",
+      "mcp": [
+        {
+          "scope": "user",
+          "path": "${HOME}/.claude.json",
+          "registered": true,
+          "matches_current_repo": true
+        },
+        {
+          "scope": "project",
+          "path": ".mcp.json",
+          "registered": false,
+          "matches_current_repo": false
+        }
+      ]
+    },
+    {
+      "target": "codex",
+      "available": true,
+      "version": "codex-cli 0.167.0-alpha.4.1",
+      "mcp": [
+        {
+          "scope": "user",
+          "path": "${HOME}/.codex/config.toml",
+          "registered": true,
+          "matches_current_repo": true
+        },
+        {
+          "scope": "project",
+          "path": ".codex/config.toml",
+          "registered": false,
+          "matches_current_repo": false
+        }
+      ]
+    }
+  ],
+  "kb": {
+    "exists": true,
+    "path": "kb/kb.duckdb",
+    "indexes_present": true
+  },
+  "skill": {
+    "source_exists": true,
+    "targets": {
+      "codex": {
+        "installed": true,
+        "matches_source": true,
+        "paths": [
+          {
+            "path": "${HOME}/.agents/skills/paper2case/SKILL.md",
+            "exists": true,
+            "matches_source": true
+          },
+          {
+            "path": ".agents/skills/paper2case/SKILL.md",
+            "exists": false,
+            "matches_source": false
+          },
+          {
+            "path": "${HOME}/.codex/skills/paper2case/SKILL.md",
+            "exists": false,
+            "matches_source": false
+          }
+        ]
+      },
+      "claude": {
+        "installed": true,
+        "matches_source": true,
+        "paths": [
+          {
+            "path": "${HOME}/.claude/skills/paper2case/SKILL.md",
+            "exists": true,
+            "matches_source": true
+          },
+          {
+            "path": ".claude/skills/paper2case/SKILL.md",
+            "exists": false,
+            "matches_source": false
+          }
+        ]
+      }
+    }
+  },
+  "stata": {
+    "status": "passed",
+    "executable": "${STATA_EXE}",
+    "version": "18",
+    "elapsed_seconds": 1.148,
+    "source": "common_directory"
+  },
+  "codex_binaries": {
+    "binaries": [
+      {
+        "source": "desktop",
+        "path": "${LOCALAPPDATA}/OpenAI/Codex/bin/9e1da79431da526b/codex.exe",
+        "selected": true,
+        "binary": "${LOCALAPPDATA}/OpenAI/Codex/bin/9e1da79431da526b/codex.exe",
+        "version": "codex-cli 0.167.0-alpha.4.1"
+      },
+      {
+        "source": "PATH",
+        "path": "${APPDATA}/npm/codex.CMD",
+        "selected": false,
+        "binary": "${APPDATA}/npm/node_modules/@openai/codex/node_modules/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/bin/codex.exe",
+        "version": "codex-cli 0.142.4"
+      }
+    ],
+    "warnings": [
+      "PATH 上的 codex 过旧，建议 npm i -g @openai/codex@latest"
+    ],
+    "resolution_error": null
+  }
+}

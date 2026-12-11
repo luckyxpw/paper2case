@@ -1,0 +1,858 @@
+{
+  "mode": "e2e",
+  "runtime": "codex",
+  "phase": "incremental",
+  "fingerprint": "b9428c6a12a4b7357686add0d5fc0643e4c0d709fc326f5a56fa197b494fb4f8",
+  "results": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8333333333333334
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.8
+        },
+        "retrieved_threat_cards": {
+          "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:staiger1997weak:IV-WEAK:1": "IV-WEAK",
+          "T:staiger1997weak:IV-WEAK:3": "IV-WEAK",
+          "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+          "T:staiger1997weak:IV-WEAK:2": "IV-WEAK",
+          "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1998kids:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+          "T:angrist1998kids:ANY-DATA-ERROR:3": "ANY-DATA-ERROR",
+          "T:angrist1998kids:ANY-SAMPLE-SELECTION:2": "ANY-SAMPLE-SELECTION",
+          "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+          "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+          "T:levitt1997police:GEN-OTHER:1": "GEN-OTHER",
+          "T:levitt1997police:IV-MANY": "IV-MANY",
+          "T:levitt1997police:GEN-OTHER:3": "GEN-OTHER",
+          "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+          "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:levitt1997police:ANY-SPILLOVER": "ANY-SPILLOVER",
+          "T:levitt1997police:GEN-OTHER:5": "GEN-OTHER",
+          "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:imbens1994late:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:imbens1994late:IV-MONOTONICITY": "IV-MONOTONICITY",
+          "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT"
+        },
+        "predicted_without_tool_support": [
+          "IV-INFERENCE-LEVERAGE",
+          "IV-SPATIAL"
+        ]
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 223.468,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-vsoe2sca",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-vsoe2sca/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "search_isomorphic_threats",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "25161ea3fd46a84d6142a44625fc6061d4df4b99b111da902b7b86c4410faf70",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-institutions"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 301451,
+          "output_tokens": 7735,
+          "cache_read_input_tokens": 239488,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/9590a24e9813f6d4"
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "retrieved_threat_cards": {
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:heckman1989choosing:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+          "T:acemoglu2004women:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+          "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+          "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:levitt1997police:IV-WEAK:2": "IV-WEAK",
+          "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:acemoglu2004women:IV-WEAK": "IV-WEAK",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+          "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+          "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+          "T:acemoglu2004women:IV-INDEPENDENCE:4": "IV-INDEPENDENCE",
+          "T:acemoglu2004women:IV-LATE-INTERPRETATION:1": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+          "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:levitt1997police:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+          "T:angrist2001search:GEN-OTHER:2": "GEN-OTHER",
+          "T:angrist2001search:IV-WEAK": "IV-WEAK",
+          "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+          "T:imbens1994late:IV-INSTRUMENT-SPEC": "IV-INSTRUMENT-SPEC",
+          "T:imbens1994late:IV-MONOTONICITY": "IV-MONOTONICITY",
+          "T:levitt1997police:GEN-OTHER:3": "GEN-OTHER",
+          "T:staiger1997weak:IV-MANY": "IV-MANY",
+          "T:staiger1997weak:IV-WEAK:3": "IV-WEAK"
+        },
+        "predicted_without_tool_support": [
+          "IV-SPATIAL"
+        ]
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 209.984,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-f31wuya_",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-f31wuya_/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "search_isomorphic_threats",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_base_rates",
+          "get_base_rates"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "57ebbe9c431e7b85fb218d0aafae537363eae29641ed112be7495455a7ce4617",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-rainfall"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 301959,
+          "output_tokens": 7805,
+          "cache_read_input_tokens": 238720,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/a92edf6896e46423"
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.75
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "hits": [
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "hits": [
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.75
+        },
+        "retrieved_threat_cards": {
+          "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:besley2000unnatural:DID-COMPOSITION": "DID-COMPOSITION",
+          "T:meyer1995natural:DID-INFERENCE:1": "DID-INFERENCE",
+          "T:besley2000unnatural:DID-PT-TREND": "DID-PT-TREND",
+          "T:meyer1995natural:DID-COMPOSITION": "DID-COMPOSITION",
+          "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT",
+          "T:besley2000unnatural:DID-CONTROL-CHOICE": "DID-CONTROL-CHOICE",
+          "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+          "T:ashenfelter1985training:DID-MEASUREMENT": "DID-MEASUREMENT",
+          "T:besley2000unnatural:DID-INFERENCE": "DID-INFERENCE",
+          "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+          "T:heckman1989choosing:DID-MEASUREMENT": "DID-MEASUREMENT",
+          "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+          "T:meyer1995natural:ANY-SPILLOVER": "ANY-SPILLOVER",
+          "T:meyer1995natural:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+          "T:meyer1995natural:DID-MEASUREMENT:1": "DID-MEASUREMENT",
+          "T:meyer1995natural:DID-PT-TREND:2": "DID-PT-TREND",
+          "T:moulton1990aggregate:DID-INFERENCE": "DID-INFERENCE",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:staiger1997weak:IV-EXCLUSION": "IV-EXCLUSION"
+        },
+        "predicted_without_tool_support": [
+          "ANY-MISSING-INTERCEPT",
+          "DID-CONTINUOUS",
+          "DID-TWFE-STAGGERED"
+        ]
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 210.531,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-axp4bjbp",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-axp4bjbp/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "25bea10c699806c9c28865b93407067d18a40857df6cba415592817c4f79899c",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-abortion"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 303662,
+          "output_tokens": 7312,
+          "cache_read_input_tokens": 241152,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/6bbd92fdfb4f87ea"
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "retrieved_threat_cards": {
+          "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+          "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:meyer1995natural:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:imbens1994late:IV-INSTRUMENT-SPEC": "IV-INSTRUMENT-SPEC",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:heckman1989choosing:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+          "T:nickell1981dynamic:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:imbens1994late:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+          "T:ashenfelter1985training:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+          "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+          "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+          "T:heckman1989choosing:GEN-OTHER:2": "GEN-OTHER",
+          "T:heckman1989choosing:GEN-OTHER:3": "GEN-OTHER",
+          "T:meyer1995natural:ANY-SAMPLE-SELECTION": "ANY-SAMPLE-SELECTION",
+          "T:meyer1995natural:DID-SELECTION-TIMING": "DID-SELECTION-TIMING"
+        },
+        "predicted_without_tool_support": [
+          "ANY-BAD-CONTROLS",
+          "IV-INFERENCE-LEVERAGE"
+        ]
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 245.734,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-6xn02y10",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-6xn02y10/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "search_isomorphic_threats",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "0e0e45fe50f3ea7515d610dd08f5648226189f7bc951cb90dfa24fa9d848d318",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-police"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 263018,
+          "output_tokens": 7777,
+          "cache_read_input_tokens": 215936,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/e08ee72043eef647"
+      }
+    }
+  ],
+  "summary": {
+    "e2e": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_motif_recall_medium_plus": 0.875,
+        "completed_only_motif_recall_medium_plus": 0.875,
+        "any_hit_cases": 4,
+        "all_hit_cases": 2
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_motif_recall_medium_plus": 0.9375,
+        "completed_only_motif_recall_medium_plus": 0.9375,
+        "any_hit_cases": 4,
+        "all_hit_cases": 3
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.7499999999999999,
+          "completed_only_tool_evidence_hit_rate": 0.7499999999999999,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.8875,
+          "completed_only_tool_evidence_hit_rate": 0.8875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 2
+        }
+      }
+    }
+  },
+  "context_fingerprint": "6ba70db67f4c02fcc5ed6fa51997a598047b04fa3f1cc9dee06ffc4ebaab1eb2",
+  "case_fingerprints": {
+    "retro-institutions": "6eaa230bc476c8119aa0e6dbe9f61062397af781254b53c7e7e14d824bd46b43",
+    "retro-rainfall": "d8f6dcf147c438c9c64566d8dfc4556fba748621031a5d89a10143986cc77b90",
+    "retro-abortion": "f9dcce692d721185ae87af667f0e88b0fe8b553739cad1cf3f7f005f53338a52",
+    "retro-police": "df9be73f7b5a4483c50d1f7bbe95562e7eaf5cd3da42d1608df4606c8edfaaba"
+  },
+  "primary_metric": "tool_evidence_hit_rate",
+  "auxiliary_metric": "raw_label_coverage",
+  "ledger_parser_version": 2,
+  "artifact_writes": {
+    "native_model": 0,
+    "adapter": 4,
+    "not_written": 0
+  }
+}

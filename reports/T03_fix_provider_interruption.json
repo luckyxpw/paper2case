@@ -1,0 +1,20 @@
+{
+  "reason": "Two concurrent Claude CLI requests exceeded the 300-second limit without output; unresponsive retries cancelled before Codex auto fallback.",
+  "confirmed_attempts": [
+    {
+      "created_at": "2026-11-12T12:28:15.184369+00:00",
+      "request_hash": "47f1074667435f052021af7362253265856efcef681797781c5a1f28f3b86a70",
+      "attempt": 1,
+      "error_type": "CLITimeout"
+    },
+    {
+      "created_at": "2026-11-12T12:28:15.194368+00:00",
+      "request_hash": "a9a26295378fc0a68dbaac3db2f364c2fc25fd4ab2dd9b5a710c50f6c3e8d6fa",
+      "attempt": 1,
+      "error_type": "CLITimeout"
+    }
+  ],
+  "interrupted_retries_usage": "unknown; no successful response received",
+  "created_at": "2026-11-12T12:29:37.768924+00:00",
+  "cancelled_attempts_recorded": 2
+}

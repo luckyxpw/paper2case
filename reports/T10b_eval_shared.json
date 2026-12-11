@@ -1,0 +1,209 @@
+{
+  "cohort": "shared_three",
+  "started_at": "2026-11-18T05:06:48.967675+00:00",
+  "usage_offset": 373,
+  "claude": "not_tested_user_decision",
+  "retrieval": {
+    "wall_seconds": 4.512,
+    "summary": {
+      "reviewed_as_is": {
+        "union": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.4444444444444444,
+          "completed_only_recall_at_10": 0.4444444444444444,
+          "any_hit_cases": 3,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.6166666666666667,
+          "completed_only_recall_at_10": 0.6166666666666667,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        },
+        "tool_supported": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.4444444444444444,
+            "completed_only_tool_evidence_hit_rate": 0.4444444444444444,
+            "any_hit_cases": 3,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.6166666666666667,
+            "completed_only_tool_evidence_hit_rate": 0.6166666666666667,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          }
+        }
+      },
+      "reviewed_no_motifs": {
+        "union": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.16666666666666666,
+          "completed_only_recall_at_10": 0.16666666666666666,
+          "any_hit_cases": 1,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.19999999999999998,
+          "completed_only_recall_at_10": 0.19999999999999998,
+          "any_hit_cases": 1,
+          "all_hit_cases": 0
+        },
+        "tool_supported": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.16666666666666666,
+            "completed_only_tool_evidence_hit_rate": 0.16666666666666666,
+            "any_hit_cases": 1,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.19999999999999998,
+            "completed_only_tool_evidence_hit_rate": 0.19999999999999998,
+            "any_hit_cases": 1,
+            "all_hit_cases": 0
+          }
+        }
+      },
+      "automatic_as_is": {
+        "union": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.3333333333333333,
+          "completed_only_recall_at_10": 0.3333333333333333,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.43333333333333335,
+          "completed_only_recall_at_10": 0.43333333333333335,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "tool_supported": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.3333333333333333,
+            "completed_only_tool_evidence_hit_rate": 0.3333333333333333,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.43333333333333335,
+            "completed_only_tool_evidence_hit_rate": 0.43333333333333335,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          }
+        }
+      },
+      "automatic_no_motifs": {
+        "union": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.16666666666666666,
+          "completed_only_recall_at_10": 0.16666666666666666,
+          "any_hit_cases": 1,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_recall_at_10": 0.19999999999999998,
+          "completed_only_recall_at_10": 0.19999999999999998,
+          "any_hit_cases": 1,
+          "all_hit_cases": 0
+        },
+        "tool_supported": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.16666666666666666,
+            "completed_only_tool_evidence_hit_rate": 0.16666666666666666,
+            "any_hit_cases": 1,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.19999999999999998,
+            "completed_only_tool_evidence_hit_rate": 0.19999999999999998,
+            "any_hit_cases": 1,
+            "all_hit_cases": 0
+          }
+        }
+      }
+    },
+    "statuses": {
+      "retro-institutions": "completed",
+      "retro-rainfall": "completed",
+      "retro-abortion": "completed"
+    }
+  },
+  "e2e": {
+    "wall_seconds": 646.06,
+    "summary": {
+      "e2e": {
+        "union": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_motif_recall_medium_plus": 0.8333333333333334,
+          "completed_only_motif_recall_medium_plus": 0.8333333333333334,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        },
+        "primary": {
+          "completed": 3,
+          "total_cases": 3,
+          "macro_motif_recall_medium_plus": 0.9166666666666666,
+          "completed_only_motif_recall_medium_plus": 0.9166666666666666,
+          "any_hit_cases": 3,
+          "all_hit_cases": 2
+        },
+        "tool_supported": {
+          "union": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.7777777777777777,
+            "completed_only_tool_evidence_hit_rate": 0.7777777777777777,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "primary": {
+            "completed": 3,
+            "total_cases": 3,
+            "macro_tool_evidence_hit_rate": 0.85,
+            "completed_only_tool_evidence_hit_rate": 0.85,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          }
+        }
+      }
+    },
+    "statuses": {
+      "retro-institutions": "completed",
+      "retro-rainfall": "completed",
+      "retro-abortion": "completed"
+    }
+  },
+  "wall_seconds": 650.608,
+  "completed_at": "2026-11-18T05:17:39.580473+00:00",
+  "usage_end": 376
+}

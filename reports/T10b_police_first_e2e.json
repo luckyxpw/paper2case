@@ -1,0 +1,90 @@
+{
+  "case_id": "retro-police",
+  "status": "incomplete",
+  "e2e": {
+    "union": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [],
+      "hits": [],
+      "any_hit": false,
+      "all_hit": false,
+      "motif_recall_medium_plus": 0.0
+    },
+    "primary": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [],
+      "hits": [],
+      "any_hit": false,
+      "all_hit": false,
+      "motif_recall_medium_plus": 0.0
+    }
+  },
+  "tool_supported": {
+    "union": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [],
+      "hits": [],
+      "any_hit": false,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.0
+    },
+    "primary": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [],
+      "hits": [],
+      "any_hit": false,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.0
+    },
+    "retrieved_threat_cards": {},
+    "predicted_without_tool_support": []
+  },
+  "outcome": {
+    "status": "incomplete",
+    "runtime": "codex",
+    "elapsed_seconds": 112.359,
+    "workspace": "${LOCALAPPDATA}/Temp/p2c-query-kvifvlve",
+    "e2e_timeout_seconds": 1200.0,
+    "ledger_created_by_runtime": false,
+    "artifact_writer": "runner_structured_output",
+    "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-kvifvlve/paper2case_outputs/study/ledger.md",
+    "cached": false,
+    "filter_match": true,
+    "required_mcp_calls_observed": false,
+    "tool_names": [],
+    "filter_violations": [],
+    "jel_violations": [],
+    "request_hash": "e13d9eea4503aee72d4138c2cb5872c1a8d0a67f10d9d8a49d776f7d0cf6423f",
+    "provenance": {
+      "provider": "codex_cli",
+      "model_selector": null,
+      "run_id": "T06_runtime_v1:codex:eval:retro-police"
+    },
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "usage": {
+      "input_tokens": 78309,
+      "output_tokens": 2696,
+      "cache_read_input_tokens": 57856,
+      "cache_creation_input_tokens": null
+    },
+    "ledger_matches_response": true,
+    "trace_dir": "cache/eval_runtime/e08ee72043eef647"
+  }
+}

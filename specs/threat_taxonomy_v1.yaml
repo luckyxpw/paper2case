@@ -1,0 +1,429 @@
+# Paper2Case 威胁母题分类体系 v1（DID / IV / SSIV）
+# 由人类维护；Codex 只读。参考文献为提示用，抽取时以论文原文为准。
+# layer：estimation=换估计量/设定即可修复；inference=换标准误/推断方法即可修复；identification=估计量救不了，需换设计、敏感性界定或部分识别；unknown 仅用于 GEN-OTHER
+# v3（2026-11-12）：DID-SPILLOVER→ANY-SPILLOVER，DID-BAD-CONTROLS→ANY-BAD-CONTROLS，IV-DATA-ERROR→ANY-DATA-ERROR；新增 IV-INSTRUMENT-SPEC、IV-MECHANICAL、ANY-MISSING-INTERCEPT、ANY-SAMPLE-SELECTION、ANY-DYNAMICS
+# 字段：id, design, layer, name_zh, name_en, mechanism, diagnostics, responses, refs
+version: 3
+
+motifs:
+  # ---------------- DID ----------------
+  - id: DID-PT-TREND
+    design: DID
+    layer: identification
+    name_zh: 平行趋势违背
+    name_en: Violation of parallel trends
+    mechanism: 处理组与对照组在无处理时本就存在不同趋势，DID 把趋势差异误归为处理效应。
+    diagnostics: [事件研究前期系数, 组别特定趋势, 安慰剂处理时点]
+    responses: [组别线性趋势, HonestDiD 敏感性界定, 重新选择对照组, 合成控制/SDID]
+    refs: [Rambachan & Roth 2023, Roth Sant'Anna Bilinski & Poe 2023]
+
+  - id: DID-PT-PRETEST
+    design: DID
+    layer: inference
+    name_zh: 预趋势检验功效不足/预检验偏误
+    name_en: Low power of pre-trend tests and pretest bias
+    mechanism: 预趋势检验不显著不等于平行趋势成立；以通过预检验为条件还会扭曲估计与推断。
+    diagnostics: [可检测趋势幅度与功效计算]
+    responses: [报告最小可检测趋势, HonestDiD]
+    refs: [Roth 2022]
+
+  - id: DID-CONCURRENT
+    design: DID
+    layer: identification
+    name_zh: 同期冲击/混杂政策
+    name_en: Concurrent shocks or confounding policies
+    mechanism: 处理时点附近还有其他只作用于处理组的冲击或政策。
+    diagnostics: [政策时间线梳理, 对不应受影响的结果做安慰剂检验]
+    responses: [三重差分, 控制共时政策, 剔除受污染单元或时期]
+    refs: []
+
+  - id: DID-ANTICIPATION
+    design: DID
+    layer: identification
+    name_zh: 预期效应
+    name_en: Anticipation effects
+    mechanism: 个体在正式处理前已因预期而调整行为，污染处理前基期。
+    diagnostics: [区分公告日与实施日, 前导期系数]
+    responses: [以公告日重定义处理, 剔除预期窗口, 允许有限预期的估计量]
+    refs: [Malani & Reif 2015, Callaway & Sant'Anna 2021]
+
+  - id: DID-SELECTION-TIMING
+    design: DID
+    layer: identification
+    name_zh: 处理时点内生/基于结果选择与均值回归
+    name_en: Endogenous treatment timing, Ashenfelter dip, mean reversion
+    mechanism: 单位因前期结果异常而进入处理（或被选为处理组），之后的回归均值被误读为效应。
+    diagnostics: [前期结果是否预测处理时点, 处理前 dip]
+    responses: [利用外生决定时点的子样本, 按前期结果匹配, 为处理时点寻找工具变量]
+    refs: [Ashenfelter 1978, Ashenfelter & Card 1985]
+
+  - id: DID-TWFE-STAGGERED
+    design: DID
+    layer: estimation
+    name_zh: 交错处理下 TWFE 偏误
+    name_en: TWFE bias under staggered adoption and heterogeneous effects
+    mechanism: 处理效应随组别或时间异质时，TWFE 用已处理组作对照，产生负权重乃至符号反转。
+    diagnostics: [Goodman-Bacon 分解, 负权重诊断]
+    responses: [Callaway-Sant'Anna, Sun-Abraham, Borusyak-Jaravel-Spiess 插补估计量, de Chaisemartin-D'Haultfoeuille, stacked DID]
+    refs: [Goodman-Bacon 2021, de Chaisemartin & D'Haultfoeuille 2020, Callaway & Sant'Anna 2021, Borusyak Jaravel & Spiess 2024]
+
+  - id: DID-ES-CONTAMINATION
+    design: DID
+    layer: estimation
+    name_zh: 事件研究系数污染
+    name_en: Contamination of event-study coefficients
+    mechanism: 动态 TWFE 中某期系数混入其他期的效应；期数分箱和基期选择会改变解读。
+    diagnostics: [Sun-Abraham 权重诊断]
+    responses: [交互加权估计量, 报告完整事件窗口]
+    refs: [Sun & Abraham 2021]
+
+  - id: ANY-SPILLOVER
+    design: ANY
+    layer: identification
+    name_zh: 溢出、流动与一般均衡（SUTVA 违背）
+    name_en: Spillovers, mobility, diffusion and general-equilibrium effects
+    mechanism: 处理通过邻近单元、人口或要素流动、价格或一般均衡渠道影响对照单元或其他群体，使比较组被污染，或使局部估计不能代表总体效应。
+    diagnostics: [按距离或关联强度分组的对照效应, 检验流入/流出等调整渠道]
+    responses: [剔除邻近或高关联对照, 显式建模溢出, 在更高聚合层级重估]
+    refs: [Butts 2023]
+  - id: DID-COMPOSITION
+    design: DID
+    layer: identification
+    name_zh: 样本构成变化
+    name_en: Compositional changes and selective migration
+    mechanism: 处理改变了重复截面中的样本构成（如迁移、存活），结果变化来自构成变化而非处理本身。
+    diagnostics: [处理对样本规模和协变量的影响]
+    responses: [面板子样本, 按处理前居住地定义处理, 界限分析]
+    refs: []
+
+  - id: DID-FUNCTIONAL-FORM
+    design: DID
+    layer: identification
+    name_zh: 平行趋势依赖函数形式
+    name_en: Parallel trends sensitive to functional form
+    mechanism: 平行趋势在水平值和对数值下不能同时成立，结论可能随变量变换而变。
+    diagnostics: [不同变换下的结果比较]
+    responses: [论证尺度选择, 报告多种变换的结果]
+    refs: [Roth & Sant'Anna 2023]
+
+  - id: DID-CONTINUOUS
+    design: DID
+    layer: identification
+    name_zh: 连续或多值处理强度
+    name_en: Continuous or multivalued treatment intensity
+    mechanism: 用处理强度做 DID 需要比二值处理更强的平行趋势假设，系数也未必是有意义的平均效应。
+    diagnostics: [二值化后结果对比]
+    responses: [Callaway-Goodman-Bacon-Sant'Anna 估计量, 按剂量分组]
+    refs: [Callaway Goodman-Bacon & Sant'Anna 2024]
+
+  - id: DID-INFERENCE
+    design: DID
+    layer: inference
+    name_zh: 序列相关与少簇推断
+    name_en: Serial correlation and few-cluster inference
+    mechanism: 未在处理层级聚类，或簇（处理组）很少，导致标准误被低估。
+    diagnostics: [簇数统计, 安慰剂分布]
+    responses: [在处理层级聚类, wild cluster bootstrap, 随机化推断, Conley-Taber]
+    refs: [Bertrand Duflo & Mullainathan 2004, Cameron Gelbach & Miller 2008, Conley & Taber 2011]
+
+  - id: DID-CONTROL-CHOICE
+    design: DID
+    layer: identification
+    name_zh: 对照组可比性/选择
+    name_en: Choice and comparability of control group
+    mechanism: 对照组在可观测或不可观测特征上与处理组不可比，结论对对照组的选择敏感。
+    diagnostics: [协变量平衡, 更换对照组后的稳健性]
+    responses: [相邻边界对, 匹配, 合成控制/SDID]
+    refs: [Dube Lester & Reich 2010, Arkhangelsky et al. 2021]
+
+  - id: DID-MEASUREMENT
+    design: DID
+    layer: identification
+    name_zh: 处理或结果的测量与编码误差
+    name_en: Measurement or coding error in treatment/outcome
+    mechanism: 调查数据误差、处理时点错配或编码错误驱动了结果。
+    diagnostics: [与其他数据源（如行政数据）交叉核对]
+    responses: [改用行政数据, 衰减偏误界限]
+    refs: []
+
+  - id: ANY-BAD-CONTROLS
+    design: ANY
+    layer: estimation
+    name_zh: 坏控制/受处理影响的控制变量
+    name_en: Bad controls (post-treatment or endogenous covariates)
+    mechanism: 控制了受处理（或工具）影响的变量，或本身内生的稳健性控制，阻断部分效应或引入选择偏误。
+    diagnostics: [检验控制变量是否受处理或工具影响]
+    responses: [只用处理前/预定变量, 双重稳健 DID, 报告加入与不加入控制的结果]
+    refs: [Sant'Anna & Zhao 2020, Angrist & Pischke 2009]
+  # ---------------- IV ----------------
+  - id: IV-EXCLUSION
+    design: IV
+    layer: identification
+    name_zh: 排他性约束违背
+    name_en: Exclusion restriction violation
+    mechanism: 工具变量通过处理以外的渠道影响结果。
+    diagnostics: [零第一阶段子样本的简化式检验, 安慰剂结果, 过度识别检验（有局限）]
+    responses: [控制替代渠道, plausibly exogenous 界限, 部分识别]
+    refs: [Conley Hansen & Rossi 2012, van Kippersluis & Rietveld 2018]
+
+  - id: IV-INDEPENDENCE
+    design: IV
+    layer: identification
+    name_zh: 工具非随机/与混杂相关
+    name_en: Instrument not as-good-as-random
+    mechanism: 工具与决定结果的混杂因素相关。
+    diagnostics: [工具对处理前协变量的平衡检验]
+    responses: [增加控制并论证条件独立, 界限分析]
+    refs: []
+
+  - id: IV-REUSED
+    design: IV
+    layer: identification
+    name_zh: 同一工具被反复使用
+    name_en: Reused instrument (e.g., rainfall, distance, settler mortality)
+    mechanism: 同一工具在文献中被用来识别多个不同的处理，说明它影响多个渠道，排他性系统性不成立。
+    diagnostics: [检索该工具在文献中的其他用途]
+    responses: [控制已知的其他渠道, 敏感性分析]
+    refs: [Mellon 2024]
+
+  - id: IV-WEAK
+    design: IV
+    layer: inference
+    name_zh: 弱工具变量
+    name_en: Weak instruments
+    mechanism: 第一阶段弱时 2SLS 偏向 OLS，t 检验的显著性水平失真。
+    diagnostics: [有效 F（Montiel Olea-Pflueger）, tF 调整]
+    responses: [Anderson-Rubin 置信区间, LIML, tF 临界值]
+    refs: [Staiger & Stock 1997, Stock & Yogo 2005, Montiel Olea & Pflueger 2013, Andrews Stock & Sun 2019, Lee McCrary Moreira & Porter 2022]
+
+  - id: IV-MANY
+    design: IV
+    layer: estimation
+    name_zh: 多工具偏误
+    name_en: Many-instruments bias
+    mechanism: 工具数量过多导致 2SLS 有限样本偏误向 OLS 靠拢。
+    diagnostics: [工具数与第一阶段强度]
+    responses: [LIML, JIVE, 减少工具数量]
+    refs: [Bound Jaeger & Baker 1995, Angrist Imbens & Krueger 1999]
+
+  - id: IV-MONOTONICITY
+    design: IV
+    layer: identification
+    name_zh: 单调性违背
+    name_en: Monotonicity violation (defiers)
+    mechanism: 存在 defiers 时，2SLS 估计量不再是 LATE。
+    diagnostics: [各子群第一阶段符号是否一致, 法官设计的单调性检验]
+    responses: [放松单调性的方法]
+    refs: [Imbens & Angrist 1994, de Chaisemartin 2017, Frandsen Lefgren & Leslie 2023]
+
+  - id: IV-LATE-INTERPRETATION
+    design: IV
+    layer: identification
+    name_zh: LATE 解读与外推
+    name_en: LATE interpretation and external validity
+    mechanism: complier 的效应不等于政策关心的参数，外推需要额外假设。
+    diagnostics: [complier 特征刻画]
+    responses: [MTE, 比较多个工具, 外推界限]
+    refs: [Imbens & Angrist 1994, Heckman & Vytlacil 2005]
+
+  - id: IV-COVARIATE-WEIGHTING
+    design: IV
+    layer: estimation
+    name_zh: 含协变量 2SLS 的权重问题
+    name_en: 2SLS with covariates may not be a convex LATE average
+    mechanism: 协变量设定不饱和时，2SLS 可能对某些 complier 子群赋予负权重。
+    diagnostics: [饱和设定对比]
+    responses: [饱和控制或交互项, kappa 加权]
+    refs: [Blandhol Bonney Mogstad & Torgovitsky 2022]
+
+  - id: IV-INFERENCE-LEVERAGE
+    design: IV
+    layer: inference
+    name_zh: IV 推断问题：聚类层级、共享误差、少数观测或簇主导
+    name_en: IV inference problems (clustering level, shared errors, leverage)
+    mechanism: 常规标准误偏乐观：误差在更高层级相关（如多个单位共享同一工具数据）却未聚类，或结果由少数高杠杆观测或簇驱动。
+    diagnostics: [逐个剔除簇, jackknife 或 bootstrap]
+    responses: [随机化推断, 稳健推断]
+    refs: [Young 2022]
+
+  - id: IV-OLS-GAP
+    design: IV
+    layer: identification
+    name_zh: IV 远大于 OLS 的解读
+    name_en: Implausibly large IV relative to OLS
+    mechanism: 常被解释为测量误差或 LATE，但也可能是排他性违背或弱工具的信号。
+    diagnostics: [比较测量误差能解释的幅度, complier 刻画]
+    responses: [论证差距来源, 换用其他工具交叉验证]
+    refs: [Jiang 2017]
+
+  - id: IV-FORBIDDEN
+    design: IV
+    layer: estimation
+    name_zh: 非线性第一阶段/禁止回归
+    name_en: Forbidden regression and nonlinear endogenous terms
+    mechanism: 把非线性第一阶段的拟合值代入第二阶段，或对内生交互项处理不当，会导致不一致。
+    diagnostics: [检查估计步骤]
+    responses: [控制函数法, 用工具的交互项作为工具]
+    refs: [Wooldridge 2010, Angrist & Pischke 2009]
+
+  - id: ANY-DATA-ERROR
+    design: ANY
+    layer: estimation
+    name_zh: 数据构造、编码或代码错误
+    name_en: Data construction, coding or code errors
+    mechanism: 处理、工具或结果变量的构造与来源有误（如数据来源不一致、遗漏成分、加权或代码错误、遗漏应有的固定效应），导致结果不可复现或反转。
+    diagnostics: [复现, 核对原始数据来源, 检查代码中的设定是否与文中一致]
+    responses: [公开数据与代码, 修正后重估, 用替代数据源交叉验证]
+    refs: [McCrary 2002, Albouy 2012, Foote & Goetz 2008]
+  - id: IV-INSTRUMENT-SPEC
+    design: IV
+    layer: identification
+    name_zh: 工具变量的函数形式与时序设定
+    name_en: Functional form and timing of the instrument
+    mechanism: 工具用水平值、增长率、滞后项还是冲击来构造，会改变它实际捕捉到的变异；例如增长率会因均值回归而与滞后水平相关，使排他性或解释发生变化。
+    diagnostics: [比较水平/增长/滞后等不同构造, 检查工具与其滞后值的相关性]
+    responses: [从理论出发确定工具构造, 同时报告多种构造, 控制工具的滞后项]
+    refs: [Ciccone 2011]
+
+  - id: IV-MECHANICAL
+    design: IV
+    layer: estimation
+    name_zh: 工具与本观测结果机械相关
+    name_en: Mechanical correlation of the instrument with own outcome
+    mechanism: 工具由包含本观测的数据构造（如法官或同伴的平均处理率），与本观测的误差机械相关，产生有限样本偏误。
+    diagnostics: [比较含本观测与留一法构造的结果]
+    responses: [留一法（leave-out/jackknife）构造工具, 交叉拟合]
+    refs: [Dobbie Goldin & Yang 2018, Angrist Imbens & Krueger 1999]
+
+  - id: IV-SPATIAL
+    design: IV
+    layer: inference
+    name_zh: 空间自相关导致虚假显著
+    name_en: Spatial autocorrelation / spurious significance
+    mechanism: 地理或历史工具与结果都存在空间相关，导致标准误被严重低估。
+    diagnostics: [Moran's I, 空间噪声安慰剂检验]
+    responses: [Conley 空间标准误, 空间噪声安慰剂]
+    refs: [Conley 1999, Kelly 2019]
+
+  - id: IV-SPECIFICATION-SEARCH
+    design: IV
+    layer: inference
+    name_zh: 规范搜索/研究者自由度
+    name_en: Specification search and researcher degrees of freedom
+    mechanism: 工具、样本和控制变量的选择留有自由度，显著结果可能是挑选出来的。
+    diagnostics: [规范曲线, 检查 p 值是否在阈值附近聚集]
+    responses: [预注册, 报告全部规范]
+    refs: [Brodeur Cook & Heyes 2020]
+
+  # ---------------- SSIV（shift-share；检索时与 IV 合并） ----------------
+  - id: SSIV-SHARES
+    design: SSIV
+    layer: identification
+    name_zh: 份额外生性
+    name_en: Exogeneity of shares
+    mechanism: 以份额为识别来源时，高权重份额与基期特征或预趋势相关。
+    diagnostics: [Rotemberg 权重, 高权重份额与基期特征/预趋势的相关性]
+    responses: [报告 Rotemberg 权重, 对高权重行业逐一检验]
+    refs: [Goldsmith-Pinkham Sorkin & Swift 2020]
+
+  - id: SSIV-SHOCKS
+    design: SSIV
+    layer: identification
+    name_zh: 冲击外生性与有效冲击数
+    name_en: Exogeneity and effective number of shocks
+    mechanism: 以冲击为识别来源时，需要冲击近似随机且数量足够多。
+    diagnostics: [冲击层面平衡检验, 有效冲击数（HHI 倒数）]
+    responses: [冲击层面回归（ssaggregate）, 控制份额和]
+    refs: [Borusyak Hull & Jaravel 2022]
+
+  - id: SSIV-INFERENCE
+    design: SSIV
+    layer: inference
+    name_zh: 份额结构相似导致残差相关
+    name_en: Correlated residuals across units with similar shares
+    mechanism: 份额结构相似的单位残差相关，常规聚类标准误被低估。
+    diagnostics: []
+    responses: [AKM 标准误, 冲击层面推断]
+    refs: [Adao Kolesar & Morales 2019]
+
+  - id: SSIV-INCOMPLETE-SHARES
+    design: SSIV
+    layer: estimation
+    name_zh: 份额和不为 1
+    name_en: Incomplete shares
+    mechanism: 份额和不为 1 时，未控制份额和会引入偏误。
+    diagnostics: [份额和的分布]
+    responses: [控制份额和]
+    refs: [Borusyak Hull & Jaravel 2022]
+
+  - id: SSIV-MECHANICAL
+    design: SSIV
+    layer: estimation
+    name_zh: 自身贡献导致机械相关
+    name_en: Mechanical correlation via own contribution to aggregate shocks
+    mechanism: 地区自身对全国冲击有贡献，造成机械相关。
+    diagnostics: []
+    responses: [留一法（leave-one-out）构造冲击]
+    refs: [Borusyak Hull & Jaravel 2022, Goldsmith-Pinkham Sorkin & Swift 2020]
+
+  - id: SSIV-DYNAMICS
+    design: SSIV
+    layer: identification
+    name_zh: 冲击序列相关混淆短期与长期效应
+    name_en: Serially correlated shocks conflate short- and long-run effects
+    mechanism: 移民 enclave 等工具的冲击高度序列相关，短期效应与长期调整混在一起。
+    diagnostics: [冲击序列相关性]
+    responses: [用多个工具分离短期与长期效应]
+    refs: [Jaeger Ruist & Stuhler 2018]
+
+  - id: SSIV-NONRANDOM-EXPOSURE
+    design: SSIV
+    layer: estimation
+    name_zh: 外生冲击下的非随机暴露
+    name_en: Nonrandom exposure to exogenous shocks
+    mechanism: 冲击外生但暴露程度非随机，需要对工具重新中心化。
+    diagnostics: [模拟冲击下的期望暴露]
+    responses: [重新中心化工具（recentering）]
+    refs: [Borusyak & Hull 2023]
+
+  # ---------------- 跨设计通用（design: ANY） ----------------
+  - id: ANY-MISSING-INTERCEPT
+    design: ANY
+    layer: identification
+    name_zh: 相对效应不等于总体效应（缺失截距）
+    name_en: Relative effects do not identify aggregate/national effects (missing intercept)
+    mechanism: 跨地区或跨组比较只识别相对效应；所有单位共同承受的总体效应（及一般均衡调整）被时间固定效应或比较吸收，不能把相对效应外推为全国或总体效应。
+    diagnostics: [明确估计量是相对效应还是总体效应]
+    responses: [在结论中限定为相对效应, 借助模型或宏观证据推算总体效应]
+    refs: [Wolf 2023]
+
+  - id: ANY-SAMPLE-SELECTION
+    design: ANY
+    layer: identification
+    name_zh: 结果只在选择样本中可观测
+    name_en: Outcome observed only for a selected sample
+    mechanism: 结果只对部分个体可见（如只有就业者有工资、只有匹配成功的记录有税务数据），而处理影响了谁进入样本，导致比较组不可比。
+    diagnostics: [处理对进入样本概率的影响, 匹配率按处理组分解]
+    responses: [Lee 界限, 选择模型, 用不受选择影响的结果]
+    refs: [Lee 2009]
+
+  - id: ANY-DYNAMICS
+    design: ANY
+    layer: estimation
+    name_zh: 动态与持续性设定错误
+    name_en: Dynamic misspecification and persistence
+    mechanism: 结果有持续性（如冲突持续、状态依赖）或效应有滞后结构，而设定忽略、错误处理了动态（如在固定效应面板中直接加滞后因变量），或把起始与持续混在一起。
+    diagnostics: [检查结果的自相关, 区分起始与持续]
+    responses: [正确的动态面板估计, 分别估计起始与持续, 报告滞后结构]
+    refs: [Nickell 1981, Ciccone 2011]
+
+  # ---------------- 兜底 ----------------
+  - id: GEN-OTHER
+    design: ANY
+    layer: unknown
+    name_zh: 其他（需填写 motif_other_label）
+    name_en: Other
+    mechanism: 不属于以上任何母题。
+    diagnostics: []
+    responses: []
+    refs: []

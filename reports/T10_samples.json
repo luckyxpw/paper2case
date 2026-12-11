@@ -1,0 +1,367 @@
+[
+  {
+    "motif_id": "DID-CONTROL-CHOICE",
+    "motif_other_label": null,
+    "threat_statement": "Nonexperimental comparison groups can differ systematically from trainees in observed characteristics affecting earnings. Unadjusted comparisons or inadequate adjustment can therefore attribute preexisting earnings differences to training.",
+    "mechanism": "Selection into training depends on characteristics that also determine earnings. Controlling for observed selection variables removes this bias only when those variables account for the relevant dependence and the adjustment function is correctly specified.",
+    "bias_direction": "ambiguous",
+    "response_type": "diagnostic_test",
+    "response_detail": "Recommend testing whether adjusted preprogram earnings equations agree for future participants and comparison members, testing additional model restrictions, and, when experimental controls exist, comparing their adjusted postprogram earnings with comparison members. For AFDC women, model-restriction tests rejected fixed-effect and random-growth estimators; linear control function estimators survived by default. Their postprogram-selected weighted estimates were 374 for 1978 and 238 for 1979, compared with experimental estimates of 440 and 267.",
+    "response_outcome": "mixed",
+    "severity": "medium",
+    "severity_rationale": "Specification tests identify consequential adjustment failures in the application, but the surviving models are not established as the true selection models.",
+    "data_requirements": "Observed earnings determinants and selection variables for participants and comparison members, preprogram earnings, and experimental controls for the postprogram validation test.",
+    "evidence": [
+      {
+        "quote": "Different nonexperimental estimators make different assumptions about the distribution of these differences.",
+        "page": 3,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "In contrast, the means of most of the variables differ substantially between the CPS comparison group and the NSW participant groups (trainees and controls) for youths.",
+        "page": 7,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "For both the preprogram and postprogram versions of these tests, the fixed-effect and random-growth models are decisively rejected.",
+        "page": 13,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "DID",
+    "card_kind": "generic",
+    "raised_by": "method_paper",
+    "card_id": "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+    "paper_id": "heckman1989choosing",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "heckman1989choosing",
+    "available_year": 1989,
+    "fields": [],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 1,
+      "statement_support_runs": [
+        0,
+        1
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "heckman1989choosing",
+      "source_role": "method",
+      "source_year": "1989",
+      "pdf_sha256": "a1a7b76bd61fb4f1604be6be4bf8d3cbbbabf5d585b92063a328d8ef72b7915a",
+      "request_hash": "88a7667406122f5e63435f596827aeb9f20c083fe5c0900e5b0745cec3b7b222",
+      "card_id": "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:1",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "SSIV-SHARES",
+    "motif_other_label": null,
+    "threat_statement": "Identification based on exogenous shares can fail when initial sectoral employment allocations correlate with regional exposure to labor supply shocks.",
+    "mechanism": "Shares are endogenous equilibrium allocations and can covary with structural residuals; their common sectoral determinants also make regional independence assumptions problematic.",
+    "bias_direction": "ambiguous",
+    "response_type": "alternative_design",
+    "response_detail": "Choose the identification approach according to the application. The paper develops conditional shock-exogeneity identification and inference allowing arbitrary dependence in shares and residuals, while acknowledging that a shares-based approach may be preferable when shares are exogenous within the relevant economic framework.",
+    "response_outcome": "na",
+    "severity": "medium",
+    "severity_rationale": "The mechanism invalidates shares-based identification in the model, while the alternative requires a distinct application-specific shock-exogeneity assumption.",
+    "data_requirements": "Initial shares, supply-shock exposures, sectoral shifters, controls, and substantive evidence supporting the chosen exogeneity assumption.",
+    "evidence": [
+      {
+        "quote": "This assumption is violated if regions more exposed to labor demand shocks in a sector s (e.g. to changes in tariffs in the food sector) are also more exposed to labor supply shocks affecting workers of a group g (e.g. currency crisis in Mexico affecting the number of Mexican migrants; see Monras, 2018).",
+        "page": 25,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Which identiﬁcation and inference approach is more attractive depends on the context of each particular empirical application.",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "SSIV",
+    "card_kind": "generic",
+    "raised_by": "method_paper",
+    "card_id": "T:adao2019shiftshare:SSIV-SHARES",
+    "paper_id": "adao2019shiftshare",
+    "agreement": 0.6666666666666666,
+    "layer": "identification",
+    "source_paper_id": "adao2019shiftshare",
+    "available_year": 2019,
+    "fields": [],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 1,
+      "statement_support_runs": [
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        1,
+        2
+      ],
+      "motif_agreement": 0.6666666666666666,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "adao2019shiftshare",
+      "source_role": "method",
+      "source_year": "2019",
+      "pdf_sha256": "623f3134e23412e7201337cb46c4741492224a3ad0ff27c61c035406a5891bb5",
+      "request_hash": "c4f72055ea3e2cadc162dd795efa41601ca9587b7fa5b14b4d9cfc3394dde8e6",
+      "card_id": "T:adao2019shiftshare:SSIV-SHARES",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:1",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "IV-INFERENCE-LEVERAGE",
+    "motif_other_label": null,
+    "threat_statement": "The estimated institutional effect could be driven by the Neo-Europes or African observations.",
+    "mechanism": "Extreme regional observations may dominate the cross-country mortality-institutions-income relationship.",
+    "bias_direction": "ambiguous",
+    "response_type": "robustness_check",
+    "response_detail": "Dropping the United States, Canada, Australia, and New Zealand gives coefficients of 1.29 (s.e. 0.37) without latitude and 1.20 (s.e. 0.35) with latitude. Dropping Africa gives 0.61 (s.e. 0.11) and 0.59 (s.e. 0.12). All remain significant.",
+    "response_outcome": "passed",
+    "severity": "medium",
+    "severity_rationale": "The effect survives both exclusions, but its magnitude varies materially across samples.",
+    "data_requirements": "Country-level mortality, institutions, income, latitude, and regional identifiers.",
+    "evidence": [
+      {
+        "quote": "We document that this relationship is not driven by outliers. For example, excluding Australia, New Zealand, Canada, and the United States does not change the results, nor does excluding Africa.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The estimates without Africa are somewhat smaller, but also more precise.",
+        "page": 24,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "IV",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+    "paper_id": "acemoglu2001institutions",
+    "agreement": 1.0,
+    "layer": "inference",
+    "source_paper_id": "acemoglu2001institutions",
+    "available_year": 2000,
+    "fields": [
+      "H",
+      "O",
+      "P"
+    ],
+    "linked_critique_ids": [
+      "C:albouy2012institutions"
+    ],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "acemoglu2001institutions",
+      "source_role": "original",
+      "source_year": "2000",
+      "pdf_sha256": "4bfc8b943a19aa8295aa52764bb1c1221ce91de42a2b35e97c467a10a38d1280",
+      "request_hash": "e8a9dd9ac21416b2ff813f778f2826b5e312fcfd4e237f2c4f5e7e578e7b5929",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1",
+      "actual_model": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "card_id": "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2"
+    }
+  },
+  {
+    "motif_id": "ANY-SAMPLE-SELECTION",
+    "motif_other_label": null,
+    "threat_statement": "The city panel expands substantially over time, with many cities observed only in 1900, so estimates could depend on which cities enter the observed sample.",
+    "mechanism": "Comparing changing sets of cities can mix population changes within existing cities with the appearance of new cities; restricting to pre-existing cities can also omit potato-induced city formation.",
+    "bias_direction": "ambiguous",
+    "response_type": "robustness_check",
+    "response_detail": "The main city check restricts the sample to 186 cities observed in at least one pre-adoption and one post-adoption period. Including all 1,143 cities yields similar results. The authors acknowledge that excluding new-city formation may explain slightly smaller city-level estimates.",
+    "response_outcome": "passed",
+    "severity": "medium",
+    "severity_rationale": "Sample restrictions produce similar estimates, but the restricted city analysis omits the potential effect on the rise of new cities.",
+    "data_requirements": "City population observations and observation dates, city-level suitability, and pre/post availability indicators.",
+    "evidence": [
+      {
+        "quote": "To be as conservative as possible, we restrict our sample to locations that existed as cities (i.e., a population of more than 20,000) in at least one pre-adoption time period and at least one post-adoption period.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The results are similar if we include all cities in the sample, even if they do not appear in a pre-adoption time period.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The magnitude of the estimates are slightly larger at the country level, which could potentially be explained by the fact that the city-level estimates do not include the impact of potatoes on the rise of new cities.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "DID",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:nunn2011potato:ANY-SAMPLE-SELECTION:1",
+    "paper_id": "nunn2011potato",
+    "agreement": 0.6666666666666666,
+    "layer": "identification",
+    "source_paper_id": "nunn2011potato",
+    "available_year": 2009,
+    "fields": [
+      "O",
+      "Q"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0
+      ],
+      "motif_support_runs": [
+        0,
+        1
+      ],
+      "motif_agreement": 0.6666666666666666,
+      "retained": true,
+      "selection_reason": "best_evidenced_singleton_fallback",
+      "source_paper_id": "nunn2011potato",
+      "source_role": "applied",
+      "source_year": "2011",
+      "pdf_sha256": "0eb8ec1ad01a7cba87724451aaa8b859fa2d9afaed465d9c2f6b61e0bcef8217",
+      "request_hash": "e71837060648d8161823b438b08baea7150a60b7c9fcc81336bd90fc5571c3f7",
+      "card_id": "T:nunn2011potato:ANY-SAMPLE-SELECTION:1",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "DID-INFERENCE",
+    "motif_other_label": null,
+    "threat_statement": "Individual-level DID regressions can understate uncertainty when individuals share state-year shocks and treatment varies at an aggregate level.",
+    "mechanism": "Treating individuals within a state-year as independent overstates the effective information available about an aggregate intervention. This contemporaneous grouping problem is distinct from serial dependence across years.",
+    "bias_direction": "inference_only",
+    "response_type": "alternative_estimator",
+    "response_detail": "Allow arbitrary correlation within state-year cells using the White correction, or residualize individual outcomes on demographic controls and aggregate to state-year means. Placebo rejection falls from 67.5% without a grouped-error correction to roughly 44% with either approach; the remaining over-rejection requires a serial-correlation correction.",
+    "response_outcome": "mixed",
+    "severity": "medium",
+    "severity_rationale": "Accounting for grouped shocks substantially reduces false significance but leaves a large serial-correlation problem.",
+    "data_requirements": "Individual outcomes and controls, state-year identifiers, and aggregate treatment indicators.",
+    "evidence": [
+      {
+        "quote": "The estimation above does not account for correlation within state-year cell; it does not allow for aggregate year-to-year shocks that aﬀect all the observations within a state.",
+        "page": 10,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We aggregate the data into state-year cells to construct a panel of states over time.",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "In about 44% of the simulations, we reject the null hypothesis of no eﬀect.",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "DID",
+    "card_kind": "generic",
+    "raised_by": "method_paper",
+    "card_id": "T:bertrand2004trustdid:DID-INFERENCE:5",
+    "paper_id": "bertrand2004trustdid",
+    "agreement": 1.0,
+    "layer": "inference",
+    "source_paper_id": "bertrand2004trustdid",
+    "available_year": 2004,
+    "fields": [],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 1,
+      "statement_support_runs": [
+        0,
+        1
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "bertrand2004trustdid",
+      "source_role": "method",
+      "source_year": "2004",
+      "pdf_sha256": "053f82b5a8cfb7340eaab139091f1301d4d021ad4a2c35dd6761794233c8b0b6",
+      "request_hash": "7e5fe6b4acd4b8129e3cfa0141e5403b6345379d92c2de2022a53bfa4908d550",
+      "card_id": "T:bertrand2004trustdid:DID-INFERENCE:5",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:1",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  }
+]

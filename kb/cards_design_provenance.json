@@ -1,0 +1,610 @@
+[
+  {
+    "card_id": "D:acemoglu2001institutions",
+    "request_hash": "7990b598804ce66d71a726f7d43248d8e7246c1ae58c0481797b9116e2a8411f",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:53:00.144036Z",
+      "manifest_year": 2000
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:angrist1991qob",
+    "request_hash": "5caf684a65689f95b9debb2db9b3633e1270cd0c44a00e86391de88b3243234e",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:03.862074Z",
+      "manifest_year": 1991
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:autor2013china",
+    "request_hash": "2ba86a8d08f4518fa9b169f652fb719f9bec7e1d927bcb015f2422ec28b9c50c",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:55.929639Z",
+      "manifest_year": 2013
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:card2001immigrant",
+    "request_hash": "7a3d4cd8ae7bbb53871b05b356dd8d6b4d37dbcd53279aacab36b6ad6e490f00",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:37:54.427358Z",
+      "manifest_year": 2001
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:dobbie2018bail",
+    "request_hash": "0f708d28ed47b5d8db0a3094699d0547778a6a47833f22279f700e40f7f753ab",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:01.796606Z",
+      "manifest_year": 2018
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:donohue2001crime",
+    "request_hash": "57e98fc0eed1db5b17f99abc2579a26e60e44d4e37abadc0a4000909072ccfe2",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:54:47.192209Z",
+      "manifest_year": 2000
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:gentzkow2011newspapers",
+    "request_hash": "5f1bb7dab1875e91821ddcd27ddb104fcf381885ff2483d069b6c2b993e4d2f0",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:34:36.279040Z",
+      "manifest_year": 2011
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:miguel2004conflict",
+    "request_hash": "739729f5e45bd4e7c250ae41edb220cc3ca56c01ab0e15dd402b588fb7d0c676",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:53:05.388903Z",
+      "manifest_year": 2004
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:stevenson2006divorce",
+    "request_hash": "db6b75f342994222cea90ae0fce6b3eaf932fca451672370ec79de3724f092d5",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "actual_model": "claude-sonnet-5",
+    "cli_version": "2.1.209 (Claude Code)",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:34:24.156142Z",
+      "manifest_year": 2006
+    },
+    "default_model_selector": null,
+    "effective_model_selector": null,
+    "selection_mode": "cli_default"
+  },
+  {
+    "card_id": "D:acemoglu2004women",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:28:11.216263Z",
+      "manifest_year": 2004
+    },
+    "request_hash": "c732d34a25fa014e13349b657d8acb023409ec7422713aa1a7a4ee994e9bbae5",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:acemoglu2008medicare",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:48:36.830378Z",
+      "manifest_year": 2008
+    },
+    "request_hash": "53accd4bb3d9ba9b60a93a92d7551c21015dbb55f45923bd0ab6034618497214",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:acemoglu2020robots",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:51:48.301908Z",
+      "manifest_year": 2020
+    },
+    "request_hash": "77c1d35e3bb1ea6291c8e973e3e7a4f187f509bda0e79239c3d0435e1fb4a57b",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:autor2020politics",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:52:57.629130Z",
+      "manifest_year": 2020
+    },
+    "request_hash": "0dfe17e6fe93150b60bbdd2ed5bffeda207046678f6c6e052500d62220150da6",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:bailey2015chc",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:45:10.457808Z",
+      "manifest_year": 2015
+    },
+    "request_hash": "1f0132fc5578936fe18d231b65b84207ffbb2321eb3331bbe54600c30375ec16",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:benzarti2019vat",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:46:19.387906Z",
+      "manifest_year": 2019
+    },
+    "request_hash": "39ab1df6f17432ae42b839a20872ac942b6c640da4fb2c586f3cd57c5e8ab08c",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:card2009immigration",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:51:06.791342Z",
+      "manifest_year": 2009
+    },
+    "request_hash": "a28a271967b4d0fa6524860f8981cf7032d2e33f5a7e1adf092d27ed00fc7820",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:cengiz2019minwage",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:45:03.790454Z",
+      "manifest_year": 2019
+    },
+    "request_hash": "6ad0c27b7f7909235674a0b91143368b4b7ef1f5e7e3f39723bfad8331a71fa1",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:finkelstein2007medicare",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:47:24.542042Z",
+      "manifest_year": 2007
+    },
+    "request_hash": "2ae9da662f9fcf50dcea525a3c6a818bed1fb482006fb993ce4da981385ef61d",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:galiani2005water",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:47:32.408348Z",
+      "manifest_year": 2005
+    },
+    "request_hash": "69698fac98dea971e176f3df29994edf3a6a89597fb316b49366c3c729be5e80",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:hoynes2009foodstamps",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:46:13.706731Z",
+      "manifest_year": 2009
+    },
+    "request_hash": "e49302a2a075bc944cebc5334dd436b353c40a6441ebfd7e6d2d6a79ac6f66e8",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:nunn2008slavetrades",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:49:48.087639Z",
+      "manifest_year": 2008
+    },
+    "request_hash": "f008abd6bfaa8a77b168b55ff42116c87ea41b0c4ef6e55baa5601f2c47692a4",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:nunn2011potato",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:48:41.293419Z",
+      "manifest_year": 2011
+    },
+    "request_hash": "10c078069b6ac62ddfca093bde20403157ef38f56ed02d1ac0e7be5d44fce27c",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:nunn2014foodaid",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:50:41.636307Z",
+      "manifest_year": 2014
+    },
+    "request_hash": "abf7b905bbdce787d0918843be459901594501f4960d2cfd4c4e3a9bc0b1c6f6",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:topalova2010india",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-16T09:52:19.618194Z",
+      "manifest_year": 2010
+    },
+    "request_hash": "1b175dbdec522a60d57656c3cee633dc993a090845aae05088da7afd2ddb75fc",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:angrist1998kids",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:30:18.948524Z",
+      "manifest_year": 1998
+    },
+    "request_hash": "76ef402290dc3286504abf4a92b1ca8f34dbf5470dd7da508dd715611272938b",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:dixcarneiro2017trade",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:31:34.749759Z",
+      "manifest_year": 2017
+    },
+    "request_hash": "9a696c82a7d11e85da997c7d6ea52c7b92442e466044b9524fa670c9aea35556",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:dobkin2018hospital",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:28:06.745537Z",
+      "manifest_year": 2018
+    },
+    "request_hash": "b4533304d0ced57b53d1dda255b8aaff052e37052b47ead3154dc75c522a82da",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:duflo2001inpres",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:29:19.959546Z",
+      "manifest_year": 2001
+    },
+    "request_hash": "e3386000cf85eb20b2f1d107048553308058cf9ebe81858e0b3ea97bf4d00959",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:kovak2013trade",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:31:29.533034Z",
+      "manifest_year": 2013
+    },
+    "request_hash": "624c6443718ff7af3561dc79d4367056b28169aa65487158d3113aa8ef06172c",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:levitt1997police",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:19:11.266342Z",
+      "manifest_year": 1997
+    },
+    "request_hash": "ca14f40eb7b92ce3275a8a835b81844c67439058da1eae6cf775490dc7e9d31a",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:lovenheim2019bargaining",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:29:09.227890Z",
+      "manifest_year": 2019
+    },
+    "request_hash": "1064983901c610863512d27ac9fa1fb22c0016fc59ecaae39f067a7e4f2ac189",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "card_id": "D:maestas2013disability",
+    "extraction_meta": {
+      "model": "gpt-6.1-sol",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-18T04:30:25.782130Z",
+      "manifest_year": 2013
+    },
+    "request_hash": "42869118b367a9b4a570890722923dea881d3eed77379f340b54650183dbcdd0",
+    "provider": "codex_cli",
+    "model": "gpt-6.1-sol",
+    "run_id": "T02_design_v2",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  }
+]

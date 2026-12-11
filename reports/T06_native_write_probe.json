@@ -1,0 +1,12 @@
+{
+  "request_hash": "ca4b48bdc9148392e42e007bb89090bb262482501b815ba17102c486c1d6ce46",
+  "provider": "codex_cli",
+  "response": {
+    "ok": false,
+    "message": "Write did not succeed. The PowerShell command was rejected before execution: \"blocked by policy\". No filesystem error was reported."
+  },
+  "actual_model": null,
+  "default_model_selector": "gpt-6.1-sol",
+  "artifact_created": false,
+  "permission_context_probe": "debug prompt-input reports workspace-write; native command attempt was blocked before execution"
+}

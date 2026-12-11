@@ -1,0 +1,249 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "verified": {
+          "default": false,
+          "title": "Verified",
+          "type": "boolean"
+        },
+        "origin": {
+          "default": "paper_text",
+          "enum": [
+            "paper_text",
+            "ccie_snippet"
+          ],
+          "title": "Origin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "ExtractedThreat": {
+      "additionalProperties": false,
+      "description": "One run's threat; aggregation computes card_id and agreement later.",
+      "properties": {
+        "motif_id": {
+          "$ref": "#/$defs/MotifId"
+        },
+        "motif_other_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Motif Other Label"
+        },
+        "threat_statement": {
+          "minLength": 1,
+          "title": "Threat Statement",
+          "type": "string"
+        },
+        "mechanism": {
+          "minLength": 1,
+          "title": "Mechanism",
+          "type": "string"
+        },
+        "bias_direction": {
+          "enum": [
+            "upward",
+            "downward",
+            "ambiguous",
+            "inference_only",
+            "unknown"
+          ],
+          "title": "Bias Direction",
+          "type": "string"
+        },
+        "response_type": {
+          "enum": [
+            "diagnostic_test",
+            "robustness_check",
+            "alternative_estimator",
+            "alternative_design",
+            "sensitivity_bound",
+            "argument_only",
+            "acknowledged_not_addressed",
+            "not_addressed"
+          ],
+          "title": "Response Type",
+          "type": "string"
+        },
+        "response_detail": {
+          "title": "Response Detail",
+          "type": "string"
+        },
+        "response_outcome": {
+          "enum": [
+            "passed",
+            "mixed",
+            "failed",
+            "na"
+          ],
+          "title": "Response Outcome",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "severity_rationale": {
+          "minLength": 1,
+          "title": "Severity Rationale",
+          "type": "string"
+        },
+        "data_requirements": {
+          "title": "Data Requirements",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "design": {
+          "enum": [
+            "DID",
+            "IV",
+            "SSIV"
+          ],
+          "title": "Design",
+          "type": "string"
+        },
+        "card_kind": {
+          "enum": [
+            "generic",
+            "instance"
+          ],
+          "title": "Card Kind",
+          "type": "string"
+        },
+        "raised_by": {
+          "enum": [
+            "authors",
+            "comment",
+            "method_paper"
+          ],
+          "title": "Raised By",
+          "type": "string"
+        }
+      },
+      "required": [
+        "motif_id",
+        "threat_statement",
+        "mechanism",
+        "bias_direction",
+        "response_type",
+        "response_detail",
+        "response_outcome",
+        "severity",
+        "severity_rationale",
+        "data_requirements",
+        "evidence",
+        "design",
+        "card_kind",
+        "raised_by"
+      ],
+      "title": "ExtractedThreat",
+      "type": "object"
+    },
+    "MotifId": {
+      "enum": [
+        "DID-PT-TREND",
+        "DID-PT-PRETEST",
+        "DID-CONCURRENT",
+        "DID-ANTICIPATION",
+        "DID-SELECTION-TIMING",
+        "DID-TWFE-STAGGERED",
+        "DID-ES-CONTAMINATION",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-FUNCTIONAL-FORM",
+        "DID-CONTINUOUS",
+        "DID-INFERENCE",
+        "DID-CONTROL-CHOICE",
+        "DID-MEASUREMENT",
+        "ANY-BAD-CONTROLS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-REUSED",
+        "IV-WEAK",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-LATE-INTERPRETATION",
+        "IV-COVARIATE-WEIGHTING",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-OLS-GAP",
+        "IV-FORBIDDEN",
+        "ANY-DATA-ERROR",
+        "IV-INSTRUMENT-SPEC",
+        "IV-MECHANICAL",
+        "IV-SPATIAL",
+        "IV-SPECIFICATION-SEARCH",
+        "SSIV-SHARES",
+        "SSIV-SHOCKS",
+        "SSIV-INFERENCE",
+        "SSIV-INCOMPLETE-SHARES",
+        "SSIV-MECHANICAL",
+        "SSIV-DYNAMICS",
+        "SSIV-NONRANDOM-EXPOSURE",
+        "ANY-MISSING-INTERCEPT",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-DYNAMICS",
+        "GEN-OTHER"
+      ],
+      "title": "MotifId",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "threats": {
+      "items": {
+        "$ref": "#/$defs/ExtractedThreat"
+      },
+      "title": "Threats",
+      "type": "array"
+    }
+  },
+  "required": [
+    "threats"
+  ],
+  "title": "ThreatExtraction",
+  "type": "object"
+}

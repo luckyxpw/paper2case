@@ -1,0 +1,13 @@
+{
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-91b46d51",
+  "files": [
+    {
+      "relative_path": "paper2case_outputs\\study\\query_spec.json",
+      "bytes": 1062
+    },
+    {
+      "relative_path": "paper2case_outputs\\study\\retrieval.json",
+      "bytes": 25808
+    }
+  ]
+}

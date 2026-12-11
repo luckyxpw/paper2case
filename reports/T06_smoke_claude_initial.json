@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "runtime": "claude",
+  "elapsed_seconds": 311.75,
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-91b46d51",
+  "request_hash": "a2ad64ddd8c13c7de19ba78fd3e28852b21fbae1c90f3409fa1b7b78f63f8541",
+  "error": "LLM request failed after 1 attempts (a2ad64ddd8c1): CLITimeout",
+  "trace_dir": "cache/eval_runtime/85664978cfcc34c7",
+  "trace_retention": "Original stdout was overwritten by the second attempt under the old naming scheme; first summary and native workspace artifacts remain. Unique trace filenames are now implemented."
+}

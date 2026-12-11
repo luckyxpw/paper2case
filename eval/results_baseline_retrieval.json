@@ -1,0 +1,1481 @@
+{
+  "mode": "retrieval",
+  "runtime": null,
+  "phase": "baseline",
+  "fingerprint": "a32f01ed7db94176715dcf45abbd2ed92df5a01b84792e160ac96c8a4f8db158",
+  "results": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+          "y_concept": "人均收入水平（经济发展绩效）",
+          "x_jel_guess": [
+            "P14",
+            "O17"
+          ],
+          "y_jel_guess": [
+            "O11",
+            "O47"
+          ],
+          "design": "IV",
+          "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+          "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+          "unit": "国家（原欧洲殖民地）",
+          "sample": "曾被欧洲列强殖民的国家跨国样本",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-DATA-ERROR",
+            "IV-SPATIAL"
+          ],
+          "expansion_terms": [
+            "殖民地起源",
+            "制度经济学",
+            "产权保护",
+            "跨国增长回归",
+            "历史工具变量",
+            "欧洲定居者死亡率",
+            "殖民政策类型"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "acemoglu2001institutions",
+            "acemoglu2012institutions",
+            "albouy2012institutions",
+            "ccie-14130_nber",
+            "ccie-16966_nber",
+            "ccie-7771_nber",
+            "ccie-8460_nber",
+            "ccie-w14130",
+            "ccie-w16966",
+            "ccie-w7771"
+          ]
+        },
+        "automatic": {
+          "x_concept": "制度质量（产权保护与政府征用约束）",
+          "y_concept": "当前人均收入（GDP per capita）",
+          "x_jel_guess": [
+            "P14",
+            "O43",
+            "K11"
+          ],
+          "y_jel_guess": [
+            "O11",
+            "O47",
+            "O40"
+          ],
+          "design": "IV",
+          "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+          "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+          "unit": "国家",
+          "sample": "曾被欧洲国家殖民的经济体",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-WEAK",
+            "IV-OLS-GAP",
+            "IV-SPATIAL",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR"
+          ],
+          "expansion_terms": [
+            "settler mortality",
+            "colonial origins of institutions",
+            "property rights protection",
+            "expropriation risk",
+            "institutions and economic growth",
+            "instrumental variables",
+            "geography and climate controls",
+            "two-stage least squares",
+            "colonization strategy",
+            "historical persistence of institutions"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "acemoglu2001institutions",
+            "acemoglu2012institutions",
+            "albouy2012institutions",
+            "ccie-14130_nber",
+            "ccie-16966_nber",
+            "ccie-7771_nber",
+            "ccie-8460_nber",
+            "ccie-w14130",
+            "ccie-w16966",
+            "ccie-w7771"
+          ]
+        }
+      },
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+            "y_concept": "人均收入水平（经济发展绩效）",
+            "x_jel_guess": [
+              "P14",
+              "O17"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47"
+            ],
+            "design": "IV",
+            "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+            "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+            "unit": "国家（原欧洲殖民地）",
+            "sample": "曾被欧洲列强殖民的国家跨国样本",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-DATA-ERROR",
+              "IV-SPATIAL"
+            ],
+            "expansion_terms": [
+              "殖民地起源",
+              "制度经济学",
+              "产权保护",
+              "跨国增长回归",
+              "历史工具变量",
+              "欧洲定居者死亡率",
+              "殖民政策类型"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+            "y_concept": "人均收入水平（经济发展绩效）",
+            "x_jel_guess": [
+              "P14",
+              "O17"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47"
+            ],
+            "design": "IV",
+            "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+            "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+            "unit": "国家（原欧洲殖民地）",
+            "sample": "曾被欧洲列强殖民的国家跨国样本",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "殖民地起源",
+              "制度经济学",
+              "产权保护",
+              "跨国增长回归",
+              "历史工具变量",
+              "欧洲定居者死亡率",
+              "殖民政策类型"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护与政府征用约束）",
+            "y_concept": "当前人均收入（GDP per capita）",
+            "x_jel_guess": [
+              "P14",
+              "O43",
+              "K11"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47",
+              "O40"
+            ],
+            "design": "IV",
+            "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+            "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+            "unit": "国家",
+            "sample": "曾被欧洲国家殖民的经济体",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-WEAK",
+              "IV-OLS-GAP",
+              "IV-SPATIAL",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR"
+            ],
+            "expansion_terms": [
+              "settler mortality",
+              "colonial origins of institutions",
+              "property rights protection",
+              "expropriation risk",
+              "institutions and economic growth",
+              "instrumental variables",
+              "geography and climate controls",
+              "two-stage least squares",
+              "colonization strategy",
+              "historical persistence of institutions"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "card_ids": [
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护与政府征用约束）",
+            "y_concept": "当前人均收入（GDP per capita）",
+            "x_jel_guess": [
+              "P14",
+              "O43",
+              "K11"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47",
+              "O40"
+            ],
+            "design": "IV",
+            "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+            "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+            "unit": "国家",
+            "sample": "曾被欧洲国家殖民的经济体",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "settler mortality",
+              "colonial origins of institutions",
+              "property rights protection",
+              "expropriation risk",
+              "institutions and economic growth",
+              "instrumental variables",
+              "geography and climate controls",
+              "two-stage least squares",
+              "colonization strategy",
+              "historical persistence of institutions"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "card_ids": [
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "人均GDP增长率（经济增长冲击）",
+          "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+          "x_jel_guess": [
+            "O40",
+            "O55"
+          ],
+          "y_jel_guess": [
+            "D74",
+            "O55"
+          ],
+          "design": "IV",
+          "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+          "variation_source": "国家层面降雨量的年度外生波动",
+          "unit": "国家-年",
+          "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+          "suspected_motifs": [
+            "IV-REUSED",
+            "IV-EXCLUSION",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-SPILLOVER",
+            "IV-SPATIAL"
+          ],
+          "expansion_terms": [
+            "rainfall shocks",
+            "weather instrument",
+            "economic growth",
+            "civil conflict",
+            "sub-Saharan Africa",
+            "income shocks",
+            "agricultural income"
+          ],
+          "as_of_year": 2004,
+          "exclude_paper_ids": [
+            "ccie-dp7081",
+            "ccie-dp7081_cepr",
+            "ciccone2011conflict",
+            "miguel2004conflict",
+            "miguel2011conflict"
+          ]
+        },
+        "automatic": {
+          "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+          "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+          "x_jel_guess": [
+            "O47",
+            "O40"
+          ],
+          "y_jel_guess": [
+            "D74",
+            "H56"
+          ],
+          "design": "IV",
+          "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+          "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+          "unit": "Country-year",
+          "sample": "41 Sub-Saharan African countries, 1981-1999",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-WEAK",
+            "IV-INSTRUMENT-SPEC",
+            "IV-SPATIAL",
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "IV-LATE-INTERPRETATION",
+            "IV-COVARIATE-WEIGHTING"
+          ],
+          "expansion_terms": [
+            "rainfall shocks and civil war",
+            "weather-driven income shocks",
+            "economic conditions and conflict",
+            "instrumental variables conflict economics",
+            "rain-fed agriculture income volatility",
+            "GDP growth and political instability",
+            "country and year fixed effects panel",
+            "two-stage least squares cross-country",
+            "opportunity cost of conflict",
+            "heterogeneous effects of growth on conflict"
+          ],
+          "as_of_year": 2004,
+          "exclude_paper_ids": [
+            "ccie-dp7081",
+            "ccie-dp7081_cepr",
+            "ciccone2011conflict",
+            "miguel2004conflict",
+            "miguel2011conflict"
+          ]
+        }
+      },
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "人均GDP增长率（经济增长冲击）",
+            "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+            "x_jel_guess": [
+              "O40",
+              "O55"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "O55"
+            ],
+            "design": "IV",
+            "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+            "variation_source": "国家层面降雨量的年度外生波动",
+            "unit": "国家-年",
+            "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+            "suspected_motifs": [
+              "IV-REUSED",
+              "IV-EXCLUSION",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-SPILLOVER",
+              "IV-SPATIAL"
+            ],
+            "expansion_terms": [
+              "rainfall shocks",
+              "weather instrument",
+              "economic growth",
+              "civil conflict",
+              "sub-Saharan Africa",
+              "income shocks",
+              "agricultural income"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2001institutions:IV-WEAK:1",
+            "T:angrist1991qob:IV-INDEPENDENCE"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "人均GDP增长率（经济增长冲击）",
+            "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+            "x_jel_guess": [
+              "O40",
+              "O55"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "O55"
+            ],
+            "design": "IV",
+            "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+            "variation_source": "国家层面降雨量的年度外生波动",
+            "unit": "国家-年",
+            "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "rainfall shocks",
+              "weather instrument",
+              "economic growth",
+              "civil conflict",
+              "sub-Saharan Africa",
+              "income shocks",
+              "agricultural income"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2001institutions:IV-WEAK:1",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+            "T:angrist1991qob:IV-EXCLUSION:1"
+          ]
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+            "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+            "x_jel_guess": [
+              "O47",
+              "O40"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "H56"
+            ],
+            "design": "IV",
+            "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+            "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+            "unit": "Country-year",
+            "sample": "41 Sub-Saharan African countries, 1981-1999",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-WEAK",
+              "IV-INSTRUMENT-SPEC",
+              "IV-SPATIAL",
+              "ANY-DYNAMICS",
+              "ANY-SPILLOVER",
+              "IV-LATE-INTERPRETATION",
+              "IV-COVARIATE-WEIGHTING"
+            ],
+            "expansion_terms": [
+              "rainfall shocks and civil war",
+              "weather-driven income shocks",
+              "economic conditions and conflict",
+              "instrumental variables conflict economics",
+              "rain-fed agriculture income volatility",
+              "GDP growth and political instability",
+              "country and year fixed effects panel",
+              "two-stage least squares cross-country",
+              "opportunity cost of conflict",
+              "heterogeneous effects of growth on conflict"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:acemoglu2001institutions:IV-WEAK:1",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:acemoglu2001institutions:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+            "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+            "x_jel_guess": [
+              "O47",
+              "O40"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "H56"
+            ],
+            "design": "IV",
+            "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+            "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+            "unit": "Country-year",
+            "sample": "41 Sub-Saharan African countries, 1981-1999",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "rainfall shocks and civil war",
+              "weather-driven income shocks",
+              "economic conditions and conflict",
+              "instrumental variables conflict economics",
+              "rain-fed agriculture income volatility",
+              "GDP growth and political instability",
+              "country and year fixed effects panel",
+              "two-stage least squares cross-country",
+              "opportunity cost of conflict",
+              "heterogeneous effects of growth on conflict"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:acemoglu2001institutions:IV-WEAK:1",
+            "T:acemoglu2001institutions:ANY-BAD-CONTROLS",
+            "T:angrist1991qob:ANY-DATA-ERROR:2"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+          "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+          "x_jel_guess": [
+            "J13",
+            "K14",
+            "I18"
+          ],
+          "y_jel_guess": [
+            "K42",
+            "J13"
+          ],
+          "design": "DID",
+          "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+          "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+          "unit": "州-年（及出生队列）",
+          "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+          "suspected_motifs": [
+            "DID-TWFE-STAGGERED",
+            "DID-CONCURRENT",
+            "DID-SELECTION-TIMING",
+            "ANY-SPILLOVER",
+            "DID-CONTROL-CHOICE",
+            "DID-CONTINUOUS",
+            "DID-PT-TREND"
+          ],
+          "expansion_terms": [
+            "堕胎合法化",
+            "Roe v. Wade",
+            "出生队列犯罪",
+            "州级犯罪率面板",
+            "堕胎实施率",
+            "犯罪率下降解释",
+            "队列暴露效应",
+            "阶梯式合法化",
+            "跨州流动获取堕胎"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "ccie-11987_nber",
+            "ccie-25863_nber",
+            "ccie-w11987",
+            "donohue2001crime",
+            "donohue2008crime",
+            "foote2008crime"
+          ]
+        },
+        "automatic": {
+          "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+          "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+          "x_jel_guess": [
+            "J13",
+            "K14"
+          ],
+          "y_jel_guess": [
+            "K42",
+            "J13"
+          ],
+          "design": "DID",
+          "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+          "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+          "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+          "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+          "suspected_motifs": [
+            "DID-PT-TREND",
+            "DID-CONCURRENT",
+            "DID-TWFE-STAGGERED",
+            "DID-CONTINUOUS",
+            "DID-COMPOSITION",
+            "DID-CONTROL-CHOICE",
+            "ANY-BAD-CONTROLS",
+            "ANY-SPILLOVER",
+            "ANY-DYNAMICS",
+            "DID-MEASUREMENT"
+          ],
+          "expansion_terms": [
+            "abortion legalization",
+            "Roe v Wade",
+            "unwantedness",
+            "selective fertility",
+            "cohort crime",
+            "teenage birth cohort",
+            "crack cocaine epidemic crime",
+            "criminal justice controls",
+            "youth crime rates",
+            "state abortion rate"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "ccie-11987_nber",
+            "ccie-25863_nber",
+            "ccie-w11987",
+            "donohue2001crime",
+            "donohue2008crime",
+            "foote2008crime"
+          ]
+        }
+      },
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+            "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+            "x_jel_guess": [
+              "J13",
+              "K14",
+              "I18"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+            "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+            "unit": "州-年（及出生队列）",
+            "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+            "suspected_motifs": [
+              "DID-TWFE-STAGGERED",
+              "DID-CONCURRENT",
+              "DID-SELECTION-TIMING",
+              "ANY-SPILLOVER",
+              "DID-CONTROL-CHOICE",
+              "DID-CONTINUOUS",
+              "DID-PT-TREND"
+            ],
+            "expansion_terms": [
+              "堕胎合法化",
+              "Roe v. Wade",
+              "出生队列犯罪",
+              "州级犯罪率面板",
+              "堕胎实施率",
+              "犯罪率下降解释",
+              "队列暴露效应",
+              "阶梯式合法化",
+              "跨州流动获取堕胎"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "card_ids": []
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+            "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+            "x_jel_guess": [
+              "J13",
+              "K14",
+              "I18"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+            "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+            "unit": "州-年（及出生队列）",
+            "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "堕胎合法化",
+              "Roe v. Wade",
+              "出生队列犯罪",
+              "州级犯罪率面板",
+              "堕胎实施率",
+              "犯罪率下降解释",
+              "队列暴露效应",
+              "阶梯式合法化",
+              "跨州流动获取堕胎"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "card_ids": []
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+            "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+            "x_jel_guess": [
+              "J13",
+              "K14"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+            "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+            "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+            "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+            "suspected_motifs": [
+              "DID-PT-TREND",
+              "DID-CONCURRENT",
+              "DID-TWFE-STAGGERED",
+              "DID-CONTINUOUS",
+              "DID-COMPOSITION",
+              "DID-CONTROL-CHOICE",
+              "ANY-BAD-CONTROLS",
+              "ANY-SPILLOVER",
+              "ANY-DYNAMICS",
+              "DID-MEASUREMENT"
+            ],
+            "expansion_terms": [
+              "abortion legalization",
+              "Roe v Wade",
+              "unwantedness",
+              "selective fertility",
+              "cohort crime",
+              "teenage birth cohort",
+              "crack cocaine epidemic crime",
+              "criminal justice controls",
+              "youth crime rates",
+              "state abortion rate"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "card_ids": []
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+            "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+            "x_jel_guess": [
+              "J13",
+              "K14"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+            "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+            "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+            "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "abortion legalization",
+              "Roe v Wade",
+              "unwantedness",
+              "selective fertility",
+              "cohort crime",
+              "teenage birth cohort",
+              "crack cocaine epidemic crime",
+              "criminal justice controls",
+              "youth crime rates",
+              "state abortion rate"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "card_ids": []
+        }
+      }
+    }
+  ],
+  "summary": {
+    "reviewed_as_is": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.5333333333333333,
+        "completed_only_recall_at_10": 0.5333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 1
+      }
+    },
+    "reviewed_no_motifs": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.5333333333333333,
+        "completed_only_recall_at_10": 0.5333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 1
+      }
+    },
+    "automatic_as_is": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.5333333333333333,
+        "completed_only_recall_at_10": 0.5333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 1
+      }
+    },
+    "automatic_no_motifs": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_recall_at_10": 0.5333333333333333,
+        "completed_only_recall_at_10": 0.5333333333333333,
+        "any_hit_cases": 2,
+        "all_hit_cases": 1
+      }
+    }
+  },
+  "artifact_writes": null
+}

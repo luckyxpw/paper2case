@@ -1,0 +1,6 @@
+{
+  "external_cwd": "${LOCALAPPDATA}/Temp/p2c-claude-catalog-jyscdoin",
+  "exit_code": 0,
+  "stdout": "paper2case:\n  Scope: User config (available in all your projects)\n  Status: √ Connected\n  Type: stdio\n  Command: .\\.tools\\bin\\uv.exe\n  Args: run --project . python -m p2c serve\n  Environment:\n\nTo remove this server, run: claude mcp remove paper2case -s user\n",
+  "stderr": ""
+}

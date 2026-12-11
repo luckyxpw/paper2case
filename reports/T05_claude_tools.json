@@ -1,0 +1,67 @@
+{
+  "external_cwd": "${LOCALAPPDATA}/Temp/p2c-claude-tools-6ximrb0k/work",
+  "inference_turns": 0,
+  "user_messages_sent": 0,
+  "method": "SDK control_request mcp_status",
+  "server": {
+    "name": "paper2case",
+    "status": "connected",
+    "serverInfo": {
+      "name": "paper2case",
+      "version": "1.30.0"
+    },
+    "config": {
+      "type": "stdio",
+      "command": ".tools/bin/uv.exe",
+      "args": [
+        "run",
+        "--project",
+        ".",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ]
+    },
+    "scope": "dynamic",
+    "tools": [
+      {
+        "name": "search_same_question",
+        "annotations": {
+          "readOnly": true
+        }
+      },
+      {
+        "name": "search_isomorphic_threats",
+        "annotations": {
+          "readOnly": true
+        }
+      },
+      {
+        "name": "get_base_rates",
+        "annotations": {
+          "readOnly": true
+        }
+      },
+      {
+        "name": "grep_kb",
+        "annotations": {
+          "readOnly": true
+        }
+      },
+      {
+        "name": "list_taxonomy",
+        "annotations": {
+          "readOnly": true
+        }
+      },
+      {
+        "name": "get_card",
+        "annotations": {
+          "readOnly": true
+        }
+      }
+    ]
+  },
+  "control_error": null
+}

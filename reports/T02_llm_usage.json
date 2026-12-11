@@ -1,0 +1,182 @@
+[
+  {
+    "created_at": "2026-11-07T14:08:13.878318+00:00",
+    "request_hash": "caad43a43fbb00d01a628ce6e399a370270372b1d0e76aba4d8d4c4eedfcd3d7",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 3,
+    "output_tokens": 6748,
+    "cache_read_input_tokens": 31845,
+    "cache_creation_input_tokens": 35989,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  },
+  {
+    "created_at": "2026-11-07T14:09:18.126906+00:00",
+    "request_hash": "3f89594c2554e6f1b43b03d617e3e0a2d52cb2df75a61d3b53e336ac3807f3b3",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 5,
+    "output_tokens": 14350,
+    "cache_read_input_tokens": 97773,
+    "cache_creation_input_tokens": 56240,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  },
+  {
+    "created_at": "2026-11-07T14:09:32.409938+00:00",
+    "request_hash": "fc0f5710aa248ed3427f54f1e7db2bb447b62cc0f35d028019cdd397d681ae11",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 6,
+    "output_tokens": 8244,
+    "cache_read_input_tokens": 139072,
+    "cache_creation_input_tokens": 70163,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  },
+  {
+    "created_at": "2026-11-07T14:10:13.563117+00:00",
+    "request_hash": "3e5288164817ce3dd7ccdff1c90ea21ab898c51dc9738a64d96477a93ac27c44",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 2,
+    "output_tokens": 3336,
+    "cache_read_input_tokens": 2434,
+    "cache_creation_input_tokens": 35931,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  },
+  {
+    "created_at": "2026-11-07T14:10:42.471469+00:00",
+    "request_hash": "ce45c0d1899fa3d703dd7f3b949fc5655d5ebb081f980be3dcaf3e130abdabd3",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 3,
+    "output_tokens": 8026,
+    "cache_read_input_tokens": 65339,
+    "cache_creation_input_tokens": 65458,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  },
+  {
+    "created_at": "2026-11-07T14:12:29.142688+00:00",
+    "request_hash": "32c6c06eb5619a4fc6f49a0d21d3fa6dc63b6f9f84f8d11f43436a9635ee7fd2",
+    "provider": "claude_cli",
+    "model": "claude-sonnet-5",
+    "model_selector": null,
+    "run_id": "T02_design_v1",
+    "stage": "design",
+    "attempt": 1,
+    "success": true,
+    "error_type": null,
+    "input_tokens": 4,
+    "output_tokens": 7202,
+    "cache_read_input_tokens": 31322,
+    "cache_creation_input_tokens": 30784,
+    "cli_version": "2.1.209 (Claude Code)",
+    "cli_metadata": {
+      "cli_version": "2.1.209 (Claude Code)",
+      "cli_provider": "claude_cli",
+      "actual_model": "claude-sonnet-5",
+      "selected_default_model": null,
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 0
+    },
+    "ignored_sampling_parameters": [
+      "temperature",
+      "max_tokens"
+    ]
+  }
+]

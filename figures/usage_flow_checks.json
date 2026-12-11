@@ -1,0 +1,55 @@
+{
+  "task": "T12_gate_draft",
+  "date": "2026-11-20",
+  "svg": {
+    "text_elements": 38,
+    "bold_lines": [
+      "Paper2Case：从研究想法到分析报告",
+      "你",
+      "1　描述研究想法",
+      "只审查 → 结束",
+      "3　按清单提供数据",
+      "AI",
+      "⓪　按需提供设计建议",
+      "design_options.md · design_options.json",
+      "2　设计审查",
+      "query_spec.json · retrieval.json · ledger.md",
+      "阶段 3 准备：AI 先给出方案",
+      "plan.json · data_request.md",
+      "4　自动运行 Stata",
+      "report.md · results/ · logs/",
+      "4 个阶段 · 确认点 ⓪–⑤（⓪ 仅在需要设计建议时出现）",
+      "诊断通过 ≠ 识别成立"
+    ],
+    "native_text_only": true,
+    "copies_identical": true,
+    "width": "1136px",
+    "height": "1260px",
+    "optional_branch_and_bypass": true,
+    "editable_xml_embedded": true
+  },
+  "renderers": {
+    "mupdf": "1.28.2",
+    "drawio": "32.6.10",
+    "drawio_flags": [
+      "--disable-gpu"
+    ]
+  },
+  "visual_check": {
+    "mupdf": "Chinese, checkpoints, filenames and arrows visible; built-in Chinese fallback does not show a distinct bold weight.",
+    "drawio": "Chinese and Latin bold headings visible; optional branch and bypass legible; no clipping or text overlaps."
+  },
+  "pngs": [
+    "figures/usage_flow_mupdf.png",
+    "figures/usage_flow_drawio.png"
+  ],
+  "source_sha256": "9069b741ee69b3f812384019d029d7e08a8474f0504a917a06a282b0eeda8665",
+  "svg_sha256": "0eed632aba4c5f5fb9e391e621a9cb003578b088caadd5cbcc4f653ef755021f",
+  "pytest": {
+    "tests": 442,
+    "failures": 0,
+    "seconds": 101.19,
+    "junit_suite_seconds": 99.48,
+    "junit_path": "cache/T12/pytest.xml"
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "usage_events_before": 26,
+  "usage_events_after": 26,
+  "papers": [
+    {
+      "paper_id": "acemoglu2001institutions",
+      "status": "skipped",
+      "design": "IV",
+      "input_characters": 300000,
+      "available_characters": 458297,
+      "included_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "truncated": true,
+      "truncated_pages": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "excluded_pages": [
+        1,
+        2
+      ],
+      "request_hash": "7990b598804ce66d71a726f7d43248d8e7246c1ae58c0481797b9116e2a8411f",
+      "cache_hit": false,
+      "llm_seconds": 54.31,
+      "elapsed_seconds": 54.482,
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 5296,
+        "cache_read_input_tokens": 5280,
+        "cache_creation_input_tokens": 56925
+      },
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5",
+      "cli_metadata": {
+        "cli_version": "2.1.209 (Claude Code)",
+        "cli_provider": "claude_cli",
+        "actual_model": "claude-sonnet-5",
+        "selected_default_model": null,
+        "tools_used": false,
+        "item_types": [],
+        "exit_code": 0
+      },
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "We use data on the mortality rates of soldiers, bishops, and sailors stationed in the colonies between the 17th and 19th centuries, largely based on the work of the historian Philip Curtin.",
+          "cited_page": 4,
+          "matched_page": 4,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Our most parsimonious speciﬁcation is to regress current performance on current in-stitutions, and instrument the latter by settler mortality rates.",
+          "cited_page": 5,
+          "matched_page": 5,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The ﬁrst-stage relationship between this measure of institutions and settler mortality is strong.",
+          "cited_page": 5,
+          "matched_page": 5,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Using this speciﬁcation, we ﬁnd that institutions are a major determinant of per capita income.",
+          "cited_page": 5,
+          "matched_page": 5,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The ﬁrst column is for the whole sample, and column 2 is for our base sample, limited to the 64 countries that were ex-colonies and for which we have settler mortality, institutions and GDP data.",
+          "cited_page": 15,
+          "matched_page": 15,
+          "score": 100.0,
+          "verified": true,
+          "relocated": true,
+          "original_cited_page": 13,
+          "relocation_policy": "unique_normalized_exact_match",
+          "original_check": {
+            "included": true,
+            "quote": "The ﬁrst column is for the whole sample, and column 2 is for our base sample, limited to the 64 countries that were ex-colonies and for which we have settler mortality, institutions and GDP data.",
+            "cited_page": 13,
+            "matched_page": 12,
+            "score": 50.256,
+            "verified": false
+          },
+          "exact_match_pages": [
+            15
+          ]
+        },
+        {
+          "included": true,
+          "quote": "We use a variety of variables to capture institutional diﬀerences. Our main variable, reported in the second row,  is an index of protection against expropriation.",
+          "cited_page": 16,
+          "matched_page": 16,
+          "score": 100.0,
+          "verified": true,
+          "relocated": true,
+          "original_cited_page": 14,
+          "relocation_policy": "unique_normalized_exact_match",
+          "original_check": {
+            "included": true,
+            "quote": "We use a variety of variables to capture institutional diﬀerences. Our main variable, reported in the second row,  is an index of protection against expropriation.",
+            "cited_page": 14,
+            "matched_page": 14,
+            "score": 50.307,
+            "verified": false
+          },
+          "exact_match_pages": [
+            16
+          ]
+        },
+        {
+          "included": true,
+          "quote": "Column 1 displays the strong ﬁrst-stage relationship between (log) settler mortality and current institutions in our base sample, also shown in Table 3.",
+          "cited_page": 23,
+          "matched_page": 23,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "This estimate is highly signiﬁcant with a standard error of 0.16, and in fact larger than the OLS estimates reported in Table 2.",
+          "cited_page": 23,
+          "matched_page": 23,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Therefore, these estimates suggest that over three-quarters of the income per capita diﬀerences across countries is due to diﬀerences in institutions.",
+          "cited_page": 23,
+          "matched_page": 23,
+          "score": 100.0,
+          "verified": true
+        }
+      ],
+      "evidence_passed": 9,
+      "evidence_total": 9,
+      "ccie_match": {
+        "matches": [
+          {
+            "ccie_paper_id": "w7771",
+            "score": 100.0,
+            "year_difference": 0
+          }
+        ],
+        "ambiguous": false,
+        "selected": "w7771"
+      },
+      "manifest_title_score": 100.0,
+      "warnings": [],
+      "evidence_reverified": true,
+      "resume_seconds": 0.298
+    },
+    {
+      "paper_id": "donohue2001crime",
+      "status": "skipped",
+      "design": "DID",
+      "input_characters": 107392,
+      "available_characters": 107392,
+      "included_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        67
+      ],
+      "truncated": false,
+      "truncated_pages": [],
+      "excluded_pages": [
+        1,
+        2
+      ],
+      "request_hash": "57e98fc0eed1db5b17f99abc2579a26e60e44d4e37abadc0a4000909072ccfe2",
+      "cache_hit": false,
+      "llm_seconds": 106.704,
+      "elapsed_seconds": 106.899,
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 9834,
+        "cache_read_input_tokens": 43512,
+        "cache_creation_input_tokens": 40183
+      },
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5",
+      "cli_metadata": {
+        "cli_version": "2.1.209 (Claude Code)",
+        "cli_provider": "claude_cli",
+        "actual_model": "claude-sonnet-5",
+        "selected_default_model": null,
+        "tools_used": false,
+        "item_types": [],
+        "exit_code": 0
+      },
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "Third, our more formal analysis shows that higher rates of abortion in a state in the 1970s and early 1980s are strongly linked to lower crime over the period from 1985 to 1997.",
+          "cited_page": 6,
+          "matched_page": 6,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "According to our estimates, as shown on Table II, states with high rates of abortion have experienced a roughly 30 percent drop in crime relative to low-abortion regions since 1985.",
+          "cited_page": 6,
+          "matched_page": 6,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "First, there is no relationship between abortion rates in the mid-1970s and crime changes between 1972 and 1985 (prior to the point when the abortion-affected cohorts have reached the age of significant criminal involvement).",
+          "cited_page": 6,
+          "matched_page": 6,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "As noted earlier in the paper, five states (Alaska, California, Hawaii, New York, and Washington) legalized or quasi-legalized abortion around 1970; in the remaining states, abortion did not become legal until 1973.",
+          "cited_page": 21,
+          "matched_page": 21,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "In what follows, we explore this relationship more systematically by using a panel data analysis to relate state abortion rates after Roe v. Wade to state-level changes in crime over the period from 1985 through 1997.",
+          "cited_page": 24,
+          "matched_page": 24,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "All regressions are weighted least squares with weights based on state populations.",
+          "cited_page": 26,
+          "matched_page": 26,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "An increase in the effective abortion rate of 100 per 1000 live births (the mean effective abortion rate in 1997 for violent crime is 180 with a standard deviation of 96 across states) is associated with a reduction of 12 percent in murder, 13 percent in violent crime, and 9 percent in property crime.",
+          "cited_page": 27,
+          "matched_page": 27,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The basic specification used to explain state arrest rates by age category are identical to the crime regressions in the preceding section, except that the dependent variable is the (natural log of the) arrest rate per capita for those under age 25 rather than the overall crime rate for all ages, and 1997 is excluded from the sample because the necessary arrest data is not yet available.",
+          "cited_page": 31,
+          "matched_page": 31,
+          "score": 100.0,
+          "verified": true
+        }
+      ],
+      "evidence_passed": 8,
+      "evidence_total": 8,
+      "ccie_match": {
+        "matches": [],
+        "ambiguous": false,
+        "selected": null
+      },
+      "manifest_title_score": 100.0,
+      "warnings": [],
+      "evidence_reverified": true,
+      "resume_seconds": 0.231
+    },
+    {
+      "paper_id": "miguel2004conflict",
+      "status": "skipped",
+      "design": "IV",
+      "input_characters": 79738,
+      "available_characters": 79738,
+      "included_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "truncated": false,
+      "truncated_pages": [],
+      "excluded_pages": [],
+      "request_hash": "739729f5e45bd4e7c250ae41edb220cc3ca56c01ab0e15dd402b588fb7d0c676",
+      "cache_hit": false,
+      "llm_seconds": 59.554,
+      "elapsed_seconds": 59.936,
+      "usage": {
+        "input_tokens": 1,
+        "output_tokens": 6267,
+        "cache_read_input_tokens": 5280,
+        "cache_creation_input_tokens": 27135
+      },
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5",
+      "cli_metadata": {
+        "cli_version": "2.1.209 (Claude Code)",
+        "cli_provider": "claude_cli",
+        "actual_model": "claude-sonnet-5",
+        "selected_default_model": null,
+        "tools_used": false,
+        "item_types": [],
+        "exit_code": 0
+      },
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "We use rainfall variation as an instrumental variable for economic\ngrowth in 41 African countries during 1981–99.",
+          "cited_page": 1,
+          "matched_page": 1,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Weather shocks are plausible instruments for growth in gross domestic product in economies that largely rely on rain-fed agriculture, that is, neither have extensive irrigation systems nor are heavily industrialized.",
+          "cited_page": 2,
+          "matched_page": 2,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Using the comprehensive new database of conﬂicts developed by the International Peace Research Institute of Oslo, Norway, and the University of Uppsala, Sweden, we ﬁnd that GDP growth is signiﬁcantly negatively related to the incidence of civil conﬂict in sub-Saharan Africa during the period 1981–99 across a range of regression speciﬁcations, including some with country ﬁxed effects.",
+          "cited_page": 3,
+          "matched_page": 3,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The relationship between GDP growth and the incidence of civil wars is extremely strong: a ﬁve-percentage-point drop in annual eco-\nnomic growth increases the likelihood of a civil conﬂict (at least 25 deaths per year) in the following year by over 12 percentage points—which amounts to an increase of more than one-half in the likelihood of civil war.",
+          "cited_page": 3,
+          "matched_page": 3,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The ﬁrst-stage relationship between rainfall and income growth is strongly positive: current and lagged rainfall growth are both signiﬁ-\ncantly related to income growth at over 95 percent conﬁdence (re-\ngression 1 in table 2), and this relationship is robust to the inclusion of country controls (regression 2) and ﬁxed effects (regression 3).",
+          "cited_page": 11,
+          "matched_page": 11,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "An instrumental variable estimate including country controls yields point estimates of  2.25 (standard error 1.07) on lagged growth, which is signiﬁcant at 95 percent conﬁdence, and  0.41 (standard error 1.48) on current growth (regression 5 of table 4).",
+          "cited_page": 15,
+          "matched_page": 15,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "The size of the estimated impact of lagged economic growth on con-\nﬂict is huge: when we focus on the IV-2SLS ﬁxed-effects speciﬁcation as our benchmark, the point estimate indicates that a one-percentage-\npoint decline in GDP increases the likelihood of civil conﬂict by over two percentage points.",
+          "cited_page": 16,
+          "matched_page": 16,
+          "score": 100.0,
+          "verified": true
+        },
+        {
+          "included": true,
+          "quote": "Thus a ﬁve-percentage-point decline in lagged growth—which is somewhat less than one standard deviation in annual per capita growth (table 1)—leads to a greater than 12-percentage-point increase in the incidence of civil war, an increase of nearly one-half of the average likelihood of conﬂict.",
+          "cited_page": 16,
+          "matched_page": 16,
+          "score": 100.0,
+          "verified": true
+        }
+      ],
+      "evidence_passed": 8,
+      "evidence_total": 8,
+      "ccie_match": {
+        "matches": [],
+        "ambiguous": false,
+        "selected": null
+      },
+      "manifest_title_score": 100.0,
+      "warnings": [],
+      "evidence_reverified": true,
+      "resume_seconds": 0.236
+    }
+  ],
+  "quality_failed": []
+}

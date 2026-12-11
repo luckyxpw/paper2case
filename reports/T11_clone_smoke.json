@@ -1,0 +1,226 @@
+{
+  "status": "passed_with_bootstrap_network_limitations",
+  "setup": {
+    "local_clone": true,
+    "candidate_patch_sha256": "fd902cec89ec5ad0bda38ab5aae5433f040122290373072bb87e25136d888560",
+    "candidate_overlay_note": "Cloned committed HEAD, then overlaid tracked git diff plus the listed new files; no original venv, raw data, CCIE, index or database copied.",
+    "new_files": {
+      "docs/USAGE.md": "7e238afc9d8b51bcc08cdc8b3f5ff33ad14df9f8708ab286313732b6ce4ae6c7",
+      "docs/figures/generate_usage_flow.py": "262b7cbf7268204b08c169f4f7066b3ecb8ec51d3e3e48fd671bef3c119fe247",
+      "docs/figures/usage_flow.svg": "35cf08029a16688cbf96a3eba5b0db95bd1f5fd2bcff11005ac451fa0f692192",
+      "figures/usage_flow.drawio": "80e9ec468451f5ceca2c3e06f2ea455f0d15cac5101339872496a9cb8fb223dd",
+      "figures/usage_flow.svg": "35cf08029a16688cbf96a3eba5b0db95bd1f5fd2bcff11005ac451fa0f692192",
+      "tests/test_distribution.py": "fef01ad3d11e9f3efe67527ce3f0e66e25937985887ec5df0a9059397a8ab106"
+    },
+    "global_uv_on_path": false,
+    "existing_uv_supplied_to_test_process": true,
+    "python_download_attempt": {
+      "command": "uv sync --python 3.11",
+      "exit_code": 2,
+      "error": "Python archive download timed out after retries (249.5s); invalid/incomplete tar stream."
+    },
+    "package_download_attempt": {
+      "command": "uv sync --python ${PYTHON_311}",
+      "exit_code": 2,
+      "error": "PyPI httpx-sse wheel download timed out after retries (127.7s)."
+    },
+    "successful_bootstrap": "Existing Python 3.11 plus existing uv package cache; uv sync --offline built a new clone-local virtualenv."
+  },
+  "commands": [
+    {
+      "label": "uv sync offline with existing Python 3.11 and package cache",
+      "command": [
+        "${PROJECT_ROOT}/.tools/bin/uv.exe",
+        "sync",
+        "--python",
+        "${PROJECT_ROOT}/.tools/python/cpython-3.11-windows-x86_64-none/python.exe",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 153.08,
+      "log": "smoke_6.log"
+    },
+    {
+      "label": "install dry-run",
+      "command": [
+        "${PROJECT_ROOT}/.tools/bin/uv.exe",
+        "run",
+        "python",
+        "-m",
+        "p2c",
+        "install",
+        "--target",
+        "codex",
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 16.09,
+      "log": "smoke_7.log"
+    },
+    {
+      "label": "doctor before MCP",
+      "command": [
+        "${PROJECT_ROOT}/.tools/bin/uv.exe",
+        "run",
+        "python",
+        "-m",
+        "p2c",
+        "doctor"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 30.17,
+      "log": "smoke_8.log"
+    },
+    {
+      "label": "direct MCP A B D auto-build",
+      "command": [
+        "${SMOKE_ROOT}/.venv/Scripts/python.exe",
+        "-X",
+        "utf8",
+        "${SMOKE_ROOT}/cache/T11_probe.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 48.03,
+      "log": "smoke_9.log"
+    },
+    {
+      "label": "doctor after MCP",
+      "command": [
+        "${PROJECT_ROOT}/.tools/bin/uv.exe",
+        "run",
+        "python",
+        "-m",
+        "p2c",
+        "doctor"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 12.52,
+      "log": "smoke_10.log"
+    }
+  ],
+  "module": "${SMOKE_ROOT}/src/p2c/__init__.py",
+  "mcp_tool_count": 10,
+  "counts": {
+    "design_cards": 32,
+    "threat_cards": 582,
+    "critique_cards": 4,
+    "papers": 74,
+    "base_rates_threat": 9856,
+    "base_rates_method": 0
+  },
+  "queries": {
+    "search_same_question": {
+      "rows": 5,
+      "sample_card_ids": [
+        "D:angrist1991qob",
+        "D:duflo2001inpres",
+        "D:card2009immigration",
+        "D:acemoglu2004women",
+        "D:lovenheim2019bargaining"
+      ]
+    },
+    "search_isomorphic_threats": {
+      "rows": 5,
+      "sample_card_ids": [
+        "T:miguel2004conflict:IV-WEAK:1",
+        "T:nunn2008slavetrades:IV-WEAK:2",
+        "T:nunn2014foodaid:IV-WEAK",
+        "T:adao2019shiftshare:IV-WEAK",
+        "T:jaeger2018immigration:IV-WEAK"
+      ]
+    },
+    "get_base_rates": {
+      "rows": 1,
+      "threat_rates": [
+        {
+          "design": "IV",
+          "motif_id": "IV-WEAK",
+          "field": null,
+          "as_of_year": 2019,
+          "n_papers_design": 10,
+          "n_papers_with_motif": 8,
+          "share": 0.8,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 4,
+            "medium": 2,
+            "low": 2
+          },
+          "n_critiques": 2,
+          "source": "self_instance_cards",
+          "n": 10,
+          "small_sample": false,
+          "available_year": 2019
+        }
+      ],
+      "method_usage_rows": 0,
+      "warnings": []
+    }
+  },
+  "doctor_before": {
+    "ok": false,
+    "kb": {
+      "exists": false,
+      "path": "${SMOKE_ROOT}/kb/index/generation-1794991457654458700/kb.duckdb",
+      "indexes_present": false
+    },
+    "clients": [
+      {
+        "target": "claude",
+        "available": true,
+        "matches_current_clone": false
+      },
+      {
+        "target": "codex",
+        "available": true,
+        "matches_current_clone": false
+      }
+    ],
+    "skill": {
+      "codex": {
+        "installed": true,
+        "matches_source": false
+      },
+      "claude": {
+        "installed": true,
+        "matches_source": false
+      }
+    }
+  },
+  "doctor_after": {
+    "ok": false,
+    "kb": {
+      "exists": true,
+      "path": "${SMOKE_ROOT}/kb/index/generation-1794992327398076100/kb.duckdb",
+      "indexes_present": true
+    },
+    "clients": [
+      {
+        "target": "claude",
+        "available": true,
+        "matches_current_clone": false
+      },
+      {
+        "target": "codex",
+        "available": true,
+        "matches_current_clone": false
+      }
+    ],
+    "skill": {
+      "codex": {
+        "installed": true,
+        "matches_source": false
+      },
+      "claude": {
+        "installed": true,
+        "matches_source": false
+      }
+    }
+  },
+  "doctor_exit_explanation": "Expected exit 1: clone was never installed; user MCP registration still points at the original project and installed Skill differs from the T11 source. Before first MCP startup the clone also lacks a database/index.",
+  "user_configuration_unchanged": true,
+  "ccie_absent": true,
+  "remotes": "",
+  "local_trace_directory": "cache/T11/",
+  "placeholders": "${PROJECT_ROOT}, ${SMOKE_ROOT}, ${HOME}, ${PYTHON_311} are redacted log locations, not application configuration."
+}

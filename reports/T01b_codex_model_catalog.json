@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gpt-5.5",
+    "model": "gpt-5.5",
+    "displayName": "GPT-5.5",
+    "isDefault": true
+  },
+  {
+    "id": "gpt-5.4",
+    "model": "gpt-5.4",
+    "displayName": "gpt-5.4",
+    "isDefault": false
+  },
+  {
+    "id": "gpt-5.4-mini",
+    "model": "gpt-5.4-mini",
+    "displayName": "GPT-5.4-Mini",
+    "isDefault": false
+  },
+  {
+    "id": "gpt-5.3-codex",
+    "model": "gpt-5.3-codex",
+    "displayName": "gpt-5.3-codex",
+    "isDefault": false
+  },
+  {
+    "id": "gpt-5.2",
+    "model": "gpt-5.2",
+    "displayName": "gpt-5.2",
+    "isDefault": false
+  }
+]

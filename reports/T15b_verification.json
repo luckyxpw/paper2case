@@ -1,0 +1,205 @@
+{
+  "task": "T15b",
+  "model_calls": 0,
+  "knowledge_base_and_taxonomy_unchanged": true,
+  "queryspec_schema_generated": true,
+  "scorer_unchanged": true,
+  "skill_sha256": "aff3b9122f393ec07390a1dbba74c1555c79927e486d2c1a999a70ed864c0fb7",
+  "comparison": {
+    "zh": {
+      "ranking_and_scores_unchanged": true,
+      "warnings": [
+        "query contains CJK text; keyword matching (BM25) uses English card fields; translate the query to English",
+        "all returned BM25 components are 0; ranking uses non-keyword signals or tie-breaking"
+      ],
+      "top10": [
+        {
+          "card_id": "D:ccie-dp12504",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-w26540",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-w28962",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp12069",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp12568",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp13877",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp14026",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp14155",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp14893",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "D:ccie-dp15517",
+          "bm25": 0.0
+        }
+      ]
+    },
+    "en": {
+      "ranking_and_scores_unchanged": true,
+      "warnings": [],
+      "top10": [
+        {
+          "card_id": "D:ccie-w26540",
+          "bm25": 0.8409319160252896
+        },
+        {
+          "card_id": "D:ccie-dp16987",
+          "bm25": 1.0
+        },
+        {
+          "card_id": "D:ccie-w22636",
+          "bm25": 0.6673064485831514
+        },
+        {
+          "card_id": "D:ccie-w18337",
+          "bm25": 0.6543599730687991
+        },
+        {
+          "card_id": "D:ccie-w30494",
+          "bm25": 0.5535364811598996
+        },
+        {
+          "card_id": "D:ccie-dp12069",
+          "bm25": 0.5361995843937877
+        },
+        {
+          "card_id": "D:ccie-w27790",
+          "bm25": 0.6820786665686608
+        },
+        {
+          "card_id": "D:ccie-w17210",
+          "bm25": 0.4980019496535594
+        },
+        {
+          "card_id": "D:ccie-dp15622",
+          "bm25": 0.6345122497149152
+        },
+        {
+          "card_id": "D:ccie-dp16780",
+          "bm25": 0.5729242914735899
+        }
+      ]
+    },
+    "b_zh": {
+      "ranking_and_scores_unchanged": true,
+      "warnings": [
+        "query contains CJK text; keyword matching (BM25) uses English card fields; translate the query to English",
+        "all returned BM25 components are 0; ranking uses non-keyword signals or tie-breaking"
+      ],
+      "top10": [
+        {
+          "card_id": "T:acemoglu2008medicare:DID-PT-TREND:1",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:acemoglu2008medicare:DID-PT-TREND:3",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:arkhangelsky2021sdid:DID-PT-TREND",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:ashenfelter1985training:DID-PT-TREND",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:bailey2015chc:DID-PT-TREND:2",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:benzarti2019vat:DID-PT-TREND:1",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:benzarti2019vat:DID-PT-TREND:2",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:cengiz2019minwage:DID-PT-TREND:2",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:dobkin2018hospital:DID-PT-TREND",
+          "bm25": 0.0
+        },
+        {
+          "card_id": "T:donohue2001crime:DID-PT-TREND:1",
+          "bm25": 0.0
+        }
+      ]
+    },
+    "b_en": {
+      "ranking_and_scores_unchanged": true,
+      "warnings": [],
+      "top10": [
+        {
+          "card_id": "T:roth2023trending:DID-PT-TREND:2",
+          "bm25": 1.0
+        },
+        {
+          "card_id": "T:santanna2020drdid:DID-PT-TREND:2",
+          "bm25": 0.97706571281773
+        },
+        {
+          "card_id": "T:lovenheim2019bargaining:DID-PT-TREND:2",
+          "bm25": 0.8985409465354657
+        },
+        {
+          "card_id": "T:lovenheim2019bargaining:DID-PT-TREND:1",
+          "bm25": 0.7512342817345531
+        },
+        {
+          "card_id": "T:finkelstein2007medicare:DID-PT-TREND:2",
+          "bm25": 0.6748573579427712
+        },
+        {
+          "card_id": "T:donohue2001crime:DID-PT-TREND:1",
+          "bm25": 0.6712561233405827
+        },
+        {
+          "card_id": "T:stevenson2006divorce:DID-PT-TREND:2",
+          "bm25": 0.6418712319958298
+        },
+        {
+          "card_id": "T:acemoglu2008medicare:DID-PT-TREND:1",
+          "bm25": 0.614690529624898
+        },
+        {
+          "card_id": "T:acemoglu2008medicare:DID-PT-TREND:3",
+          "bm25": 0.5043815399306965
+        },
+        {
+          "card_id": "T:galiani2005water:DID-PT-TREND",
+          "bm25": 0.48028076704921746
+        }
+      ]
+    }
+  },
+  "pytest": {
+    "passed": 572,
+    "seconds": 205.386
+  },
+  "old_v1_2_1": "77d4838bad06e95f2815bd59a89e7b6f447e4214"
+}

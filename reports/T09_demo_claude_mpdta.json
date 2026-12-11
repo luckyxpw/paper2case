@@ -1,0 +1,149 @@
+{
+  "runtime": "claude",
+  "scenario": "mpdta",
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-execution-3ek_59ub",
+  "status": "completed",
+  "resumed": false,
+  "elapsed_seconds": 1192.798,
+  "failed_attempts": [
+    {
+      "error": "LLM request failed after 1 attempts (f219a359e514): CLIRateLimit",
+      "elapsed_seconds": 118.515,
+      "last_request_hash": "f219a359e514daddd5e5f76ec34108d6ebee604f4258e5a731c57a1739853b3d"
+    }
+  ],
+  "draft": {
+    "elapsed_seconds": 906.282,
+    "request_hash": "963b408aea90bc8e4f5ab09535cecca3d510912656e54e47457bbfa52ca91087",
+    "recovered_rejected_plan": false,
+    "cached": false,
+    "artifact_writer": "runtime",
+    "native_plan_existed": true,
+    "confirmation_choices": [
+      "确认①（检索）：按草稿检索（推荐）—— 以 QuerySpec 草稿（X=J38/J31、Y=J21/J13，8 个 suspected_motifs，as_of_year=null、exclude_paper_ids=[]）直接执行 A/B/D 检索。",
+      "确认②（修正方案）：保留用户设定的三估计量方案（did_cs 主结果 + did_bjs 对比估计 + did_honest 事件时间0敏感性），并在台账标注未解决识别威胁（内生时点、同期政策、跨县溢出、预期效应）需补充数据（推荐）。",
+      "确认③（台账）：按当前台账定稿（推荐）。",
+      "确认④（研究方案）：按方案接入数据（推荐）；进入确认⑤前暂停，本轮不执行数据分析。"
+    ],
+    "tool_names": [
+      "Skill",
+      "Read",
+      "mcp__paper2case__list_taxonomy",
+      "Write",
+      "mcp__paper2case__search_same_question",
+      "mcp__paper2case__search_isomorphic_threats",
+      "mcp__paper2case__get_base_rates",
+      "mcp__paper2case__get_base_rates",
+      "Read",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "Write",
+      "Write",
+      "mcp__paper2case__list_diagnostics",
+      "Write",
+      "Write",
+      "Write",
+      "StructuredOutput"
+    ],
+    "actual_model": "claude-opus-4-8",
+    "default_model_selector": null
+  },
+  "plan_path": "${LOCALAPPDATA}/Temp/p2c-execution-3ek_59ub/paper2case_outputs/study/plan.json",
+  "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-3ek_59ub/paper2case_outputs/study/report.md",
+  "cumulative_elapsed_seconds": 1785.813,
+  "execution_elapsed_seconds": 286.516,
+  "execution_cached": false,
+  "execution_request_hash": "74289f0af2b2dbf1c072b427dddd058ff41f3dac4f4c6ace16c952bf4f86a0be",
+  "confirmation_choice_5": "确认映射并运行（推荐项，评测模式自动选定）",
+  "conclusion": "步骤8–9真实执行完成，无编造数值。此前 render_do_files 的确定性崩溃本轮已不复现；01_datacheck/00_setup/10_main/21_diag_did_bjs/22_diag_did_honest 全部 passed，check_results 回填 ledger.md §4 并生成 report.md。数据核对：500 县×5 年平衡面板，缺失率全0，isid 成立，never-treated 对照 309 县。主结果 did_cs 总体 ATT=−0.0400(SE 0.0120, p=0.0009)，事件时间0=−0.0199(p=0.092)；did_bjs ATT=−0.0278(p=0.0023)。did_honest 敏感性 breakdown Mbar=0（<1，failed），Mbar=1 CI[−0.072,0.038] 含0。母题回填：DID-TWFE-STAGGERED=已处理（估计量）；DID-PT-TREND、DID-PT-PRETEST=未通过（did_honest failed）；DID-ANTICIPATION=通过（仅搭载 did_cs 预趋势规则）；DID-SELECTION-TIMING/DID-CONCURRENT/DID-INFERENCE/ANY-SPILLOVER=待定（需补数据）。限制：诊断通过≠识别成立；主 ATT 显著为负但事件时间0效应对平行趋势偏离极不稳健（Mbar=0）；预趋势未拒绝不证明平行趋势成立；内生时点、同期政策、跨县溢出、预期效应等识别威胁在现数据下仍开放；总体 ATT 与事件时间0 为不同 estimand 须分别解读。所有自动规则判定由 check_results 生成，未被改动。",
+  "execution_tools": [
+    "Skill",
+    "Read",
+    "Read",
+    "Read",
+    "Read",
+    "mcp__paper2case__render_do_files",
+    "mcp__paper2case__run_stata",
+    "Read",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__check_results",
+    "Read",
+    "Read",
+    "Edit",
+    "Edit",
+    "Write",
+    "Read",
+    "Edit",
+    "Read",
+    "Edit",
+    "StructuredOutput"
+  ],
+  "actual_execution_model": "claude-opus-4-8",
+  "process_summaries": [
+    {
+      "key": "setup",
+      "status": "passed",
+      "elapsed_seconds": 0.985,
+      "resumed": false
+    },
+    {
+      "key": "datacheck",
+      "status": "passed",
+      "elapsed_seconds": 0.888,
+      "resumed": false
+    },
+    {
+      "key": "did_cs",
+      "status": "passed",
+      "elapsed_seconds": 3.517,
+      "resumed": false
+    },
+    {
+      "key": "did_bjs",
+      "status": "passed",
+      "elapsed_seconds": 2.631,
+      "resumed": false
+    },
+    {
+      "key": "did_honest",
+      "status": "passed",
+      "elapsed_seconds": 24.917,
+      "resumed": false
+    }
+  ],
+  "statuses": {
+    "ANY-SPILLOVER": "待定；无可自动判定的模板结果",
+    "DID-CONCURRENT": "待定；无可自动判定的模板结果",
+    "DID-PT-PRETEST": "未通过；did_bjs[lemp] passed att=-0.027767359, att_se=0.0090891451, pretrend_joint_p=0.27401839; did_honest[lemp] failed breakdown_mbar=0, ci_lo_mbar1=-0.072442519, ci_hi_mbar1=0.038326325",
+    "DID-TWFE-STAGGERED": "已处理（估计量或设定）；did_cs：用 csdid 分组—时期 ATT 替代交错处理 TWFE 的比较与加权；不以 pass_rule 判定，不证明识别假设",
+    "DID-ANTICIPATION": "通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na",
+    "DID-INFERENCE": "待定；无可自动判定的模板结果",
+    "DID-PT-TREND": "未通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na; did_honest[lemp] failed breakdown_mbar=0, ci_lo_mbar1=-0.072442519, ci_hi_mbar1=0.038326325",
+    "DID-SELECTION-TIMING": "待定；无可自动判定的模板结果"
+  },
+  "required_execution_calls_observed": true,
+  "all_stata_jobs_passed": true,
+  "exceeds_1200_seconds": true,
+  "report_sha256": "8c0976f37c60acbce43799582895e52e5dee3bc0d08f74184683846e47536c80",
+  "execution_attempts": [
+    {
+      "request_hash": "32d4ff1bd88965058d774e8b1c98673ed80190a043c389bf769d613239635672",
+      "status": "incomplete",
+      "elapsed_seconds": 593.015
+    }
+  ],
+  "plan_repair": {
+    "request_hash": "470d6638ed45cb968a515c5982cfbe4c9cc386dd19031350f0a3505656f7bd77",
+    "cached": false,
+    "elapsed_seconds": 189.829,
+    "reason": "Invalid nested plan schema; retained original query/ledger and repaired plan only"
+  }
+}

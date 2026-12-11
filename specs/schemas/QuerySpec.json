@@ -1,0 +1,176 @@
+{
+  "$defs": {
+    "MotifId": {
+      "enum": [
+        "DID-PT-TREND",
+        "DID-PT-PRETEST",
+        "DID-CONCURRENT",
+        "DID-ANTICIPATION",
+        "DID-SELECTION-TIMING",
+        "DID-TWFE-STAGGERED",
+        "DID-ES-CONTAMINATION",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-FUNCTIONAL-FORM",
+        "DID-CONTINUOUS",
+        "DID-INFERENCE",
+        "DID-CONTROL-CHOICE",
+        "DID-MEASUREMENT",
+        "ANY-BAD-CONTROLS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-REUSED",
+        "IV-WEAK",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-LATE-INTERPRETATION",
+        "IV-COVARIATE-WEIGHTING",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-OLS-GAP",
+        "IV-FORBIDDEN",
+        "ANY-DATA-ERROR",
+        "IV-INSTRUMENT-SPEC",
+        "IV-MECHANICAL",
+        "IV-SPATIAL",
+        "IV-SPECIFICATION-SEARCH",
+        "SSIV-SHARES",
+        "SSIV-SHOCKS",
+        "SSIV-INFERENCE",
+        "SSIV-INCOMPLETE-SHARES",
+        "SSIV-MECHANICAL",
+        "SSIV-DYNAMICS",
+        "SSIV-NONRANDOM-EXPOSURE",
+        "ANY-MISSING-INTERCEPT",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-DYNAMICS",
+        "GEN-OTHER"
+      ],
+      "title": "MotifId",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "x_concept": {
+      "minLength": 1,
+      "title": "X Concept",
+      "type": "string"
+    },
+    "y_concept": {
+      "minLength": 1,
+      "title": "Y Concept",
+      "type": "string"
+    },
+    "x_query_en": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "X Query En"
+    },
+    "y_query_en": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Y Query En"
+    },
+    "x_jel_guess": {
+      "items": {
+        "type": "string"
+      },
+      "title": "X Jel Guess",
+      "type": "array"
+    },
+    "y_jel_guess": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Y Jel Guess",
+      "type": "array"
+    },
+    "design": {
+      "enum": [
+        "DID",
+        "IV",
+        "SSIV"
+      ],
+      "title": "Design",
+      "type": "string"
+    },
+    "design_subtype": {
+      "title": "Design Subtype",
+      "type": "string"
+    },
+    "variation_source": {
+      "title": "Variation Source",
+      "type": "string"
+    },
+    "unit": {
+      "title": "Unit",
+      "type": "string"
+    },
+    "sample": {
+      "title": "Sample",
+      "type": "string"
+    },
+    "suspected_motifs": {
+      "items": {
+        "$ref": "#/$defs/MotifId"
+      },
+      "title": "Suspected Motifs",
+      "type": "array"
+    },
+    "expansion_terms": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Expansion Terms",
+      "type": "array"
+    },
+    "as_of_year": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "As Of Year"
+    },
+    "exclude_paper_ids": {
+      "items": {
+        "pattern": "^[a-z0-9][a-z0-9_-]*$",
+        "type": "string"
+      },
+      "title": "Exclude Paper Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "x_concept",
+    "y_concept",
+    "design",
+    "design_subtype",
+    "variation_source",
+    "unit",
+    "sample"
+  ],
+  "title": "QuerySpec",
+  "type": "object"
+}

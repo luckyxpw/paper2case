@@ -1,0 +1,24 @@
+{
+  "source": "reports/T03_threat_cards.json",
+  "source_sha256": "96dfa4f1e05eb86a604ca31bc68a5682ecd1080e3e9bf28981759e19e836db5c",
+  "audit_sha256": "78ee53d72ffa24a9e9eddc27c0bef04cbc03cbc630bb81cb954a6ee980a33231",
+  "counts": {
+    "3": 217,
+    "2": 26,
+    "1": 14
+  },
+  "cards": 257,
+  "subset_limit": null,
+  "unit": "ThreatCard by motif supporting runs / 3; stacks use actual hybrid retention",
+  "uncertainty": "No error bars: observed discrete counts, not population inference",
+  "size_inches": [
+    6.4,
+    4.4
+  ],
+  "png_dpi": 600,
+  "matplotlib": "3.11.2",
+  "chinese_font": "${LOCALAPPDATA}/Microsoft/Windows/Fonts/宋体.ttc",
+  "latin_font": "${LOCALAPPDATA}\\Microsoft\\Windows\\Fonts\\Times New Roman.ttf",
+  "svg_text": true,
+  "pdf_fonttype": 42
+}

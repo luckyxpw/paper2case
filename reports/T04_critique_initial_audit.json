@@ -1,0 +1,936 @@
+{
+  "provider_resolution": {
+    "requested_provider": "auto",
+    "runtime_provider": "codex_cli",
+    "reason": "reuse_successful_current_corpus_backend"
+  },
+  "pairs": [
+    {
+      "pair_id": "institutions",
+      "status": "extracted",
+      "fingerprint": "aaa98eedf9cfd4c6b0d16f454d649c43e081223c70830e13aaf75559dab413aa",
+      "evidence_policy": {
+        "version": 2,
+        "min_ratio": 90.0
+      },
+      "card": {
+        "critique_type": "comment",
+        "venue": "UC Berkeley CIDER Working Paper",
+        "year": 2006,
+        "authors": [
+          "David Albouy"
+        ],
+        "motif_ids": [
+          "ANY-DATA-ERROR",
+          "IV-INDEPENDENCE",
+          "IV-EXCLUSION",
+          "IV-WEAK",
+          "IV-INFERENCE-LEVERAGE"
+        ],
+        "critique_summary": "Albouy challenges inconsistent mortality-rate selection, incomparable soldier and laborer conditions, and questionable geographic assignments; his revisions, source controls, and sample restrictions weaken the first stage and often produce unbounded IV confidence regions. He also argues that prior settlement and development can affect measured mortality, compromising instrument independence, and questions whether settlement affects income exclusively through property-rights institutions. AJR defend the historical assignments, dispute campaign classifications, and report that alternative mortality sources, capping extreme rates, and excluding Gambia generally restore precision and positive institutional effects. The supplied accounts remain divided over defensible data construction and robustness checks, and the 2012 reply explicitly addresses a later comment version rather than all concerns in the supplied 2006 comment.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "When various methods are used to deal with these issues, the first-stage relationship between mortality and expropriation risk is no longer robust and typically insignificant.",
+            "page": 2,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "If measured mortality rates are negatively related to economic development in the nineteenth century, and early development is positively related to current development, then this creates a bias in favor of AJR’s hypothesis.",
+            "page": 9,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "Particularly difficult to accept  is the assumption that European settlement affected property rights institutions and nothing else which affected later output.",
+            "page": 19,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "This analysis does not disprove AJR’s  theoretical hypotheses  that  potential\n\nEuropean settler mortality rates had a strong effect on property rights institutions, or that\n\nthese rights in turn had a large impact on economic performance.",
+            "page": 20,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "His results depend on this inconsistent and inaccurate coding.",
+            "page": 3,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "Different sources of data for Latin America and different benchmarking\nprocedures lead to very similar and robust results.",
+            "page": 16,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "In Albouy’s preferred sample, our first stage is weakened as soon as covariates are\nadded.",
+            "page": 18,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "These results are not specific to capping\nthe potential settler mortality rate at 250—they apply with a range of reasonable\ncaps as we show next.",
+            "page": 13,
+            "verified": true,
+            "origin": "paper_text"
+          }
+        ],
+        "card_id": "C:albouy2012institutions",
+        "target_paper_id": "acemoglu2001institutions",
+        "critique_paper_id": "albouy2012institutions",
+        "reply_paper_id": "acemoglu2012institutions"
+      },
+      "raw_response": {
+        "critique_type": "comment",
+        "venue": "UC Berkeley CIDER Working Paper",
+        "year": 2006,
+        "authors": [
+          "David Albouy"
+        ],
+        "motif_ids": [
+          "ANY-DATA-ERROR",
+          "IV-INDEPENDENCE",
+          "IV-EXCLUSION",
+          "IV-WEAK",
+          "IV-INFERENCE-LEVERAGE"
+        ],
+        "critique_summary": "Albouy challenges inconsistent mortality-rate selection, incomparable soldier and laborer conditions, and questionable geographic assignments; his revisions, source controls, and sample restrictions weaken the first stage and often produce unbounded IV confidence regions. He also argues that prior settlement and development can affect measured mortality, compromising instrument independence, and questions whether settlement affects income exclusively through property-rights institutions. AJR defend the historical assignments, dispute campaign classifications, and report that alternative mortality sources, capping extreme rates, and excluding Gambia generally restore precision and positive institutional effects. The supplied accounts remain divided over defensible data construction and robustness checks, and the 2012 reply explicitly addresses a later comment version rather than all concerns in the supplied 2006 comment.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "When various methods are used to deal with these issues, the first-stage relationship between mortality and expropriation risk is no longer robust and typically insignificant.",
+            "page": 2,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "albouy2012institutions"
+          },
+          {
+            "quote": "If measured mortality rates are negatively related to economic development in the nineteenth century, and early development is positively related to current development, then this creates a bias in favor of AJR’s hypothesis.",
+            "page": 9,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "albouy2012institutions"
+          },
+          {
+            "quote": "Particularly difficult to accept  is the assumption that European settlement affected property rights institutions and nothing else which affected later output.",
+            "page": 19,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "albouy2012institutions"
+          },
+          {
+            "quote": "This analysis does not disprove AJR’s  theoretical hypotheses  that  potential\n\nEuropean settler mortality rates had a strong effect on property rights institutions, or that\n\nthese rights in turn had a large impact on economic performance.",
+            "page": 20,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "albouy2012institutions"
+          },
+          {
+            "quote": "His results depend on this inconsistent and inaccurate coding.",
+            "page": 3,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "acemoglu2012institutions"
+          },
+          {
+            "quote": "Different sources of data for Latin America and different benchmarking\nprocedures lead to very similar and robust results.",
+            "page": 16,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "acemoglu2012institutions"
+          },
+          {
+            "quote": "In Albouy’s preferred sample, our first stage is weakened as soon as covariates are\nadded.",
+            "page": 18,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "acemoglu2012institutions"
+          },
+          {
+            "quote": "These results are not specific to capping\nthe potential settler mortality rate at 250—they apply with a range of reasonable\ncaps as we show next.",
+            "page": 13,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "acemoglu2012institutions"
+          }
+        ]
+      },
+      "evidence_sources": [
+        "albouy2012institutions",
+        "albouy2012institutions",
+        "albouy2012institutions",
+        "albouy2012institutions",
+        "acemoglu2012institutions",
+        "acemoglu2012institutions",
+        "acemoglu2012institutions",
+        "acemoglu2012institutions"
+      ],
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "When various methods are used to deal with these issues, the first-stage relationship between mortality and expropriation risk is no longer robust and typically insignificant.",
+          "cited_page": 2,
+          "matched_page": 2,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "albouy2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "If measured mortality rates are negatively related to economic development in the nineteenth century, and early development is positively related to current development, then this creates a bias in favor of AJR’s hypothesis.",
+          "cited_page": 9,
+          "matched_page": 9,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "albouy2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "Particularly difficult to accept  is the assumption that European settlement affected property rights institutions and nothing else which affected later output.",
+          "cited_page": 19,
+          "matched_page": 19,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "albouy2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "This analysis does not disprove AJR’s  theoretical hypotheses  that  potential\n\nEuropean settler mortality rates had a strong effect on property rights institutions, or that\n\nthese rights in turn had a large impact on economic performance.",
+          "cited_page": 20,
+          "matched_page": 20,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "albouy2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "His results depend on this inconsistent and inaccurate coding.",
+          "cited_page": 3,
+          "matched_page": 3,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "acemoglu2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "Different sources of data for Latin America and different benchmarking\nprocedures lead to very similar and robust results.",
+          "cited_page": 16,
+          "matched_page": 16,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "acemoglu2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "In Albouy’s preferred sample, our first stage is weakened as soon as covariates are\nadded.",
+          "cited_page": 18,
+          "matched_page": 18,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "acemoglu2012institutions"
+        },
+        {
+          "included": true,
+          "quote": "These results are not specific to capping\nthe potential settler mortality rate at 250—they apply with a range of reasonable\ncaps as we show next.",
+          "cited_page": 13,
+          "matched_page": 13,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "acemoglu2012institutions"
+        }
+      ],
+      "evidence_passed": 8,
+      "evidence_total": 8,
+      "quality_passed": true,
+      "available_year": 2012,
+      "source_years": {
+        "albouy2012institutions": 2006,
+        "acemoglu2012institutions": 2012
+      },
+      "input_stats": {
+        "albouy2012institutions": {
+          "input_characters": 143874,
+          "available_characters": 143874,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "truncated": false,
+          "truncated_pages": [],
+          "excluded_pages": []
+        },
+        "acemoglu2012institutions": {
+          "input_characters": 156126,
+          "available_characters": 160080,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "truncated": true,
+          "truncated_pages": [
+            30,
+            31
+          ],
+          "excluded_pages": []
+        }
+      },
+      "model_metadata_before_manifest": {
+        "year": 2006,
+        "venue": "UC Berkeley CIDER Working Paper",
+        "authors": [
+          "David Albouy"
+        ]
+      },
+      "request_hash": "be533221ebeb7bd0dfce2864ac713448e46602381d79809688177be22e4ccb4e",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 86949,
+        "output_tokens": 918,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": null
+      },
+      "cli_metadata": {
+        "cli_version": "codex-cli 0.167.0-alpha.4.1",
+        "cli_provider": "codex_cli",
+        "actual_model": null,
+        "selected_default_model": "gpt-6.1-sol",
+        "tools_used": false,
+        "item_types": [
+          "agent_message"
+        ],
+        "exit_code": 0
+      },
+      "cache_hit": false,
+      "elapsed_seconds": 42.586,
+      "completed_at": "2026-11-12T13:23:45.532934+00:00"
+    },
+    {
+      "pair_id": "rainfall",
+      "status": "extracted",
+      "fingerprint": "c11485eec3ea929419324604044e5632dc2ef94a1715b149b0602925d08f8fba",
+      "evidence_policy": {
+        "version": 2,
+        "min_ratio": 90.0
+      },
+      "card": {
+        "critique_type": "comment",
+        "venue": "American Economic Journal: Applied Economics",
+        "year": 2011,
+        "authors": [
+          "Antonio Ciccone"
+        ],
+        "motif_ids": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "critique_summary": "Ciccone argues that mean reversion makes rainfall growth an ambiguous measure of rainfall shocks: the original negative association with conflict is driven by high rainfall two years earlier, rather than low rainfall one year earlier. He also finds no robust rainfall–conflict relationship in updated data through 2009. Miguel and Satyanath respond that using rainfall levels as instruments preserves the negative economic growth–conflict relationship in the original sample, with an Anderson–Rubin p-value of about 0.053, and that rainfall no longer predicts economic growth after 1999. The documents leave substantive disagreement over the rainfall specification and its interpretation, while limiting what the updated reduced-form results establish about economic shocks.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "When the question is about the effect of rainfall levels, the rainfall-level approach is\npreferable to the rainfall-growth approach.",
+            "page": 2,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "Table 1, columns 3 and 4 show that according to the latest data there is no sig-\nnificant link between civil conflict onset and rainfall levels or rainfall growth.",
+            "page": 7,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "To check if Ciccone’s preferred functional form for rainfall makes any difference\nto our results on the impact of economic shocks, it is a simple matter of replacing\nyear-to-year changes in rainfall with rainfall levels as instrumental variables.",
+            "page": 2,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "For instance, we find that the first-stage relationship\nbetween rainfall shocks and economic growth loses statistical significance in the\npost-1999 period.",
+            "page": 4,
+            "verified": true,
+            "origin": "paper_text"
+          }
+        ],
+        "card_id": "C:ciccone2011conflict",
+        "target_paper_id": "miguel2004conflict",
+        "critique_paper_id": "ciccone2011conflict",
+        "reply_paper_id": "miguel2011conflict"
+      },
+      "raw_response": {
+        "critique_type": "comment",
+        "venue": "American Economic Journal: Applied Economics",
+        "year": 2011,
+        "authors": [
+          "Antonio Ciccone"
+        ],
+        "motif_ids": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "critique_summary": "Ciccone argues that mean reversion makes rainfall growth an ambiguous measure of rainfall shocks: the original negative association with conflict is driven by high rainfall two years earlier, rather than low rainfall one year earlier. He also finds no robust rainfall–conflict relationship in updated data through 2009. Miguel and Satyanath respond that using rainfall levels as instruments preserves the negative economic growth–conflict relationship in the original sample, with an Anderson–Rubin p-value of about 0.053, and that rainfall no longer predicts economic growth after 1999. The documents leave substantive disagreement over the rainfall specification and its interpretation, while limiting what the updated reduced-form results establish about economic shocks.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "When the question is about the effect of rainfall levels, the rainfall-level approach is\npreferable to the rainfall-growth approach.",
+            "page": 2,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "ciccone2011conflict"
+          },
+          {
+            "quote": "Table 1, columns 3 and 4 show that according to the latest data there is no sig-\nnificant link between civil conflict onset and rainfall levels or rainfall growth.",
+            "page": 7,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "ciccone2011conflict"
+          },
+          {
+            "quote": "To check if Ciccone’s preferred functional form for rainfall makes any difference\nto our results on the impact of economic shocks, it is a simple matter of replacing\nyear-to-year changes in rainfall with rainfall levels as instrumental variables.",
+            "page": 2,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "miguel2011conflict"
+          },
+          {
+            "quote": "For instance, we find that the first-stage relationship\nbetween rainfall shocks and economic growth loses statistical significance in the\npost-1999 period.",
+            "page": 4,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "miguel2011conflict"
+          }
+        ]
+      },
+      "evidence_sources": [
+        "ciccone2011conflict",
+        "ciccone2011conflict",
+        "miguel2011conflict",
+        "miguel2011conflict"
+      ],
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "When the question is about the effect of rainfall levels, the rainfall-level approach is\npreferable to the rainfall-growth approach.",
+          "cited_page": 2,
+          "matched_page": 2,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "ciccone2011conflict"
+        },
+        {
+          "included": true,
+          "quote": "Table 1, columns 3 and 4 show that according to the latest data there is no sig-\nnificant link between civil conflict onset and rainfall levels or rainfall growth.",
+          "cited_page": 7,
+          "matched_page": 7,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "ciccone2011conflict"
+        },
+        {
+          "included": true,
+          "quote": "To check if Ciccone’s preferred functional form for rainfall makes any difference\nto our results on the impact of economic shocks, it is a simple matter of replacing\nyear-to-year changes in rainfall with rainfall levels as instrumental variables.",
+          "cited_page": 2,
+          "matched_page": 2,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "miguel2011conflict"
+        },
+        {
+          "included": true,
+          "quote": "For instance, we find that the first-stage relationship\nbetween rainfall shocks and economic growth loses statistical significance in the\npost-1999 period.",
+          "cited_page": 4,
+          "matched_page": 4,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "miguel2011conflict"
+        }
+      ],
+      "evidence_passed": 4,
+      "evidence_total": 4,
+      "quality_passed": true,
+      "available_year": 2011,
+      "source_years": {
+        "ciccone2011conflict": 2011,
+        "miguel2011conflict": 2011
+      },
+      "input_stats": {
+        "ciccone2011conflict": {
+          "input_characters": 52368,
+          "available_characters": 52368,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "truncated": false,
+          "truncated_pages": [],
+          "excluded_pages": []
+        },
+        "miguel2011conflict": {
+          "input_characters": 20139,
+          "available_characters": 20139,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "truncated": false,
+          "truncated_pages": [],
+          "excluded_pages": []
+        }
+      },
+      "model_metadata_before_manifest": {
+        "year": 2011,
+        "venue": "American Economic Journal: Applied Economics",
+        "authors": [
+          "Antonio Ciccone"
+        ]
+      },
+      "request_hash": "32fb50fd04a2f1bfd53ec00e2bfee6d08531e010d0403727fe9290564b25a40f",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 29105,
+        "output_tokens": 977,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": null
+      },
+      "cli_metadata": {
+        "cli_version": "codex-cli 0.167.0-alpha.4.1",
+        "cli_provider": "codex_cli",
+        "actual_model": null,
+        "selected_default_model": "gpt-6.1-sol",
+        "tools_used": false,
+        "item_types": [
+          "agent_message"
+        ],
+        "exit_code": 0
+      },
+      "cache_hit": false,
+      "elapsed_seconds": 38.264,
+      "completed_at": "2026-11-12T13:23:41.211201+00:00"
+    },
+    {
+      "pair_id": "abortion",
+      "status": "extracted",
+      "fingerprint": "fd09deeb1ab08aa1a168f5a6c99d1cea412678e7c6db46eca704662366e86f36",
+      "evidence_policy": {
+        "version": 2,
+        "min_ratio": 90.0
+      },
+      "card": {
+        "critique_type": "comment",
+        "venue": "Federal Reserve Bank of Boston Working Paper 05-15",
+        "year": 2008,
+        "authors": [
+          "Christopher L. Foote",
+          "Christopher F. Goetz"
+        ],
+        "motif_ids": [
+          "ANY-DATA-ERROR",
+          "DID-PT-TREND",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT"
+        ],
+        "critique_summary": "Foote and Goetz identify omitted state-year fixed effects and argue that total arrests regressed on abortions per birth can produce a mechanical negative relationship; correcting the code and using arrests per capita substantially weakens evidence for a selection effect. They also find that cross-state estimates weaken under trends tied to preexisting crime levels, and that clustering by state removes the significance of the updated violent-crime estimate. Donohue and Levitt acknowledge the coding error but argue that improved abortion exposure measures addressing residence, migration, and timing restore evidence, particularly for violent crime, while acknowledging weaker property-crime results. The supplied accounts remain divided over measurement error, appropriate inference, and whether cross-state changes identify abortion’s causal effect.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "DL’s coding error was to omit the state-year interactions (θst) from these regressions.",
+            "page": 4,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "It would not regress total arrest counts on abortions divided by births.",
+            "page": 5,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "Accordingly, in column 5, we enter an interaction between the mean of the state’s log per capita crime rate from 1970-84 and a linear trend.",
+            "page": 11,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "As we note in Section 2, the violent crime coeﬃcient is no longer signiﬁcantly diﬀerent from zero when state-clustered errors are used.",
+            "page": 15,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "The shrinkage of the abortion coefficient, in this scenario, is due to attenuation bias.",
+            "page": 7,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "The better abortion proxy by itself does not yield statistically significant estimates once population controls are included.",
+            "page": 15,
+            "verified": true,
+            "origin": "paper_text"
+          },
+          {
+            "quote": "A more thoughtfully constructed proxy yields results that are in many cases stronger than those reported in our initial paper, even after addressing the issues raised by Foote and Goetz (2005).",
+            "page": 15,
+            "verified": true,
+            "origin": "paper_text"
+          }
+        ],
+        "card_id": "C:foote2008crime",
+        "target_paper_id": "donohue2001crime",
+        "critique_paper_id": "foote2008crime",
+        "reply_paper_id": "donohue2008crime"
+      },
+      "raw_response": {
+        "critique_type": "comment",
+        "venue": "Federal Reserve Bank of Boston Working Paper 05-15",
+        "year": 2008,
+        "authors": [
+          "Christopher L. Foote",
+          "Christopher F. Goetz"
+        ],
+        "motif_ids": [
+          "ANY-DATA-ERROR",
+          "DID-PT-TREND",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT"
+        ],
+        "critique_summary": "Foote and Goetz identify omitted state-year fixed effects and argue that total arrests regressed on abortions per birth can produce a mechanical negative relationship; correcting the code and using arrests per capita substantially weakens evidence for a selection effect. They also find that cross-state estimates weaken under trends tied to preexisting crime levels, and that clustering by state removes the significance of the updated violent-crime estimate. Donohue and Levitt acknowledge the coding error but argue that improved abortion exposure measures addressing residence, migration, and timing restore evidence, particularly for violent crime, while acknowledging weaker property-crime results. The supplied accounts remain divided over measurement error, appropriate inference, and whether cross-state changes identify abortion’s causal effect.",
+        "verdict": "disputed",
+        "evidence": [
+          {
+            "quote": "DL’s coding error was to omit the state-year interactions (θst) from these regressions.",
+            "page": 4,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "foote2008crime"
+          },
+          {
+            "quote": "It would not regress total arrest counts on abortions divided by births.",
+            "page": 5,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "foote2008crime"
+          },
+          {
+            "quote": "Accordingly, in column 5, we enter an interaction between the mean of the state’s log per capita crime rate from 1970-84 and a linear trend.",
+            "page": 11,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "foote2008crime"
+          },
+          {
+            "quote": "As we note in Section 2, the violent crime coeﬃcient is no longer signiﬁcantly diﬀerent from zero when state-clustered errors are used.",
+            "page": 15,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "foote2008crime"
+          },
+          {
+            "quote": "The shrinkage of the abortion coefficient, in this scenario, is due to attenuation bias.",
+            "page": 7,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "donohue2008crime"
+          },
+          {
+            "quote": "The better abortion proxy by itself does not yield statistically significant estimates once population controls are included.",
+            "page": 15,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "donohue2008crime"
+          },
+          {
+            "quote": "A more thoughtfully constructed proxy yields results that are in many cases stronger than those reported in our initial paper, even after addressing the issues raised by Foote and Goetz (2005).",
+            "page": 15,
+            "verified": false,
+            "origin": "paper_text",
+            "source_paper_id": "donohue2008crime"
+          }
+        ]
+      },
+      "evidence_sources": [
+        "foote2008crime",
+        "foote2008crime",
+        "foote2008crime",
+        "foote2008crime",
+        "donohue2008crime",
+        "donohue2008crime",
+        "donohue2008crime"
+      ],
+      "evidence_checks": [
+        {
+          "included": true,
+          "quote": "DL’s coding error was to omit the state-year interactions (θst) from these regressions.",
+          "cited_page": 4,
+          "matched_page": 4,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "foote2008crime"
+        },
+        {
+          "included": true,
+          "quote": "It would not regress total arrest counts on abortions divided by births.",
+          "cited_page": 5,
+          "matched_page": 5,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "foote2008crime"
+        },
+        {
+          "included": true,
+          "quote": "Accordingly, in column 5, we enter an interaction between the mean of the state’s log per capita crime rate from 1970-84 and a linear trend.",
+          "cited_page": 11,
+          "matched_page": 11,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "foote2008crime"
+        },
+        {
+          "included": true,
+          "quote": "As we note in Section 2, the violent crime coeﬃcient is no longer signiﬁcantly diﬀerent from zero when state-clustered errors are used.",
+          "cited_page": 15,
+          "matched_page": 15,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "foote2008crime"
+        },
+        {
+          "included": true,
+          "quote": "The shrinkage of the abortion coefficient, in this scenario, is due to attenuation bias.",
+          "cited_page": 7,
+          "matched_page": 7,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "donohue2008crime"
+        },
+        {
+          "included": true,
+          "quote": "The better abortion proxy by itself does not yield statistically significant estimates once population controls are included.",
+          "cited_page": 15,
+          "matched_page": 15,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "donohue2008crime"
+        },
+        {
+          "included": true,
+          "quote": "A more thoughtfully constructed proxy yields results that are in many cases stronger than those reported in our initial paper, even after addressing the issues raised by Foote and Goetz (2005).",
+          "cited_page": 15,
+          "matched_page": 15,
+          "score": 100.0,
+          "verified": true,
+          "source_paper_id": "donohue2008crime"
+        }
+      ],
+      "evidence_passed": 7,
+      "evidence_total": 7,
+      "quality_passed": true,
+      "available_year": 2008,
+      "source_years": {
+        "foote2008crime": 2008,
+        "donohue2008crime": 2006
+      },
+      "input_stats": {
+        "foote2008crime": {
+          "input_characters": 88434,
+          "available_characters": 88434,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "truncated": false,
+          "truncated_pages": [],
+          "excluded_pages": []
+        },
+        "donohue2008crime": {
+          "input_characters": 65324,
+          "available_characters": 65324,
+          "included_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21
+          ],
+          "truncated": false,
+          "truncated_pages": [],
+          "excluded_pages": []
+        }
+      },
+      "model_metadata_before_manifest": {
+        "year": 2008,
+        "venue": "Federal Reserve Bank of Boston Working Paper 05-15",
+        "authors": [
+          "Christopher L. Foote",
+          "Christopher F. Goetz"
+        ]
+      },
+      "request_hash": "667062dc21d18e86632f00e8fb1076ffe78319d9cca522d1aac92faf56124472",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "input_tokens": 43662,
+        "output_tokens": 940,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": null
+      },
+      "cli_metadata": {
+        "cli_version": "codex-cli 0.167.0-alpha.4.1",
+        "cli_provider": "codex_cli",
+        "actual_model": null,
+        "selected_default_model": "gpt-6.1-sol",
+        "tools_used": false,
+        "item_types": [
+          "agent_message"
+        ],
+        "exit_code": 0
+      },
+      "cache_hit": false,
+      "elapsed_seconds": 38.542,
+      "completed_at": "2026-11-12T13:24:19.755576+00:00"
+    }
+  ],
+  "cards": 3,
+  "failed": [],
+  "quality_failed": [],
+  "last_run_seconds": 76.825
+}

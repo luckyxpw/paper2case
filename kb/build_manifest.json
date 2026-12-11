@@ -1,0 +1,44 @@
+{
+  "status": "built",
+  "inputs": {
+    "version": 5,
+    "limit": null,
+    "files": {
+      "kb/cards_design_self.parquet": "77ebc9c2dcbdfa5314b97f13be4adc2edcdf3411d65473c8612c74f0b2ca3916",
+      "kb/cards_design_ccie.parquet": "1ce1792925ad6ace4b879ef08366d7d3e48e718381f1e36af0404179f819ed1d",
+      "kb/cards_threat.parquet": "3ac2eda260ec0b2bdf3b932a070775731f807066901e4bbe289eb61ee1def232",
+      "kb/cards_threat_provenance.json": "fc2914bc97cde665c338a9b20a44f319409d7f5a7ac4644f5bd0b0cbbf2b7162",
+      "kb/cards_critique.parquet": "2570242370dc1f1be66deb4137a7b25981a934bbdb1799d8c06051a3508d3ec1",
+      "kb/cards_critique_provenance.json": "3a4ed892c744f085cc18da735c7dd5af71ce4d14a7f20dfba29737cb291b92a2",
+      "kb/base_rates_method.parquet": "774cfae2c9fc411f6cb377ddae2d57cb901ca2ccd0e4eef3859992f704f86aef",
+      "data/manifest/papers_v1.csv": "8e72d8a23573db7171013d488b61815f0e0996b082293e3a62a224c5b919dc0a",
+      "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+      "kb/cards_design_provenance.json": "3b208f48d73031d30b2ab0b802311b2b0ea2e3442315e0aecaaf60c3ec789233",
+      "kb/admission.json": "22698b607c900c972b3cf24a0c9ce156e9b8da727c2a0af1d9eae10e73673885",
+      "data/raw/ccie/stage1_paper_metadata.parquet": "8b769bdf56f076f4f485e8d6b0cd6426d19a273a456c5de72c583a9415757ec9",
+      "data/raw/ccie/claim_graph_edge_metadata_part01.parquet": "562f7d351f73f3dd4b990e0723839245d412378cfd5609972f749906383eb02d",
+      "data/raw/ccie/claim_graph_edge_metadata_part02.parquet": "bae7a1c02ba6f88e352d9df2743c030dc18aa54d18151bf8f4ae554f8f59c6ce",
+      "data/raw/ccie/claim_graph_edge_metadata_part03.parquet": "ad8f9007f9874838ff65eecc4f9a1851387c98f464520a265864cca35db2cd30"
+    }
+  },
+  "counts": {
+    "design_cards": 9732,
+    "threat_cards": 624,
+    "critique_cards": 4,
+    "papers": 81,
+    "base_rates_threat": 9856,
+    "base_rates_method": 465
+  },
+  "ccie_duplicates_removed": 17,
+  "ccie_quarantined": 0,
+  "snapshot": {
+    "directory": "generation-1795260289188580400",
+    "database": "kb.duckdb"
+  },
+  "legacy_database_updated": true,
+  "indexes": {
+    "a": 9732,
+    "b": 624
+  },
+  "limited": false
+}

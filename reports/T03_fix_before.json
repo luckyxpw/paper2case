@@ -1,0 +1,238 @@
+{
+  "accepted": {
+    "count": 144,
+    "gen_other_count": 31,
+    "by_source": {
+      "acemoglu2001institutions": {
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 2,
+        "IV-INDEPENDENCE": 2,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "IV-WEAK": 1
+      },
+      "albouy2012institutions": {
+        "GEN-OTHER": 1,
+        "IV-DATA-ERROR": 2,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 2,
+        "IV-WEAK": 1
+      },
+      "andrews2019weakiv": {
+        "GEN-OTHER": 3,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-SPECIFICATION-SEARCH": 1,
+        "IV-WEAK": 5
+      },
+      "angrist1991qob": {
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 3,
+        "IV-INDEPENDENCE": 1,
+        "IV-LATE-INTERPRETATION": 1
+      },
+      "autor2013china": {
+        "GEN-OTHER": 4,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "IV-SPATIAL": 1,
+        "SSIV-SHARES": 2,
+        "SSIV-SHOCKS": 3
+      },
+      "borusyak2025ssguide": {
+        "IV-EXCLUSION": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-MANY": 1,
+        "IV-WEAK": 1,
+        "SSIV-DYNAMICS": 1,
+        "SSIV-INCOMPLETE-SHARES": 1,
+        "SSIV-INFERENCE": 1,
+        "SSIV-MECHANICAL": 1,
+        "SSIV-SHARES": 1,
+        "SSIV-SHOCKS": 2
+      },
+      "card2001immigrant": {
+        "GEN-OTHER": 7,
+        "IV-INDEPENDENCE": 1,
+        "SSIV-SHARES": 1
+      },
+      "ciccone2011conflict": {
+        "GEN-OTHER": 3
+      },
+      "dobbie2018bail": {
+        "GEN-OTHER": 3,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-MONOTONICITY": 1,
+        "IV-WEAK": 1
+      },
+      "donohue2001crime": {
+        "DID-CONCURRENT": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 4,
+        "DID-PT-TREND": 1,
+        "DID-SPILLOVER": 2,
+        "GEN-OTHER": 2
+      },
+      "foote2008crime": {
+        "DID-CONCURRENT": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 3,
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 1
+      },
+      "gentzkow2011newspapers": {
+        "DID-CONCURRENT": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-FUNCTIONAL-FORM": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 2,
+        "DID-PT-TREND": 2,
+        "DID-SELECTION-TIMING": 1,
+        "DID-SPILLOVER": 1
+      },
+      "goodmanbacon2021timing": {
+        "DID-CONTROL-CHOICE": 1,
+        "DID-PT-TREND": 2,
+        "DID-TWFE-STAGGERED": 1,
+        "GEN-OTHER": 2
+      },
+      "miguel2004conflict": {
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 4,
+        "IV-OLS-GAP": 1,
+        "IV-WEAK": 1
+      },
+      "roth2023trending": {
+        "DID-ANTICIPATION": 1,
+        "DID-BAD-CONTROLS": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-ES-CONTAMINATION": 1,
+        "DID-FUNCTIONAL-FORM": 1,
+        "DID-INFERENCE": 4,
+        "DID-PT-PRETEST": 2,
+        "DID-PT-TREND": 2,
+        "DID-SELECTION-TIMING": 1,
+        "DID-SPILLOVER": 1,
+        "DID-TWFE-STAGGERED": 1,
+        "GEN-OTHER": 2
+      },
+      "stevenson2006divorce": {
+        "DID-COMPOSITION": 1,
+        "DID-CONCURRENT": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-MEASUREMENT": 2,
+        "DID-PT-TREND": 2
+      }
+    }
+  },
+  "lowconf": {
+    "count": 111,
+    "gen_other_count": 28,
+    "by_source": {
+      "acemoglu2001institutions": {
+        "GEN-OTHER": 1,
+        "IV-DATA-ERROR": 4,
+        "IV-EXCLUSION": 3,
+        "IV-INDEPENDENCE": 2,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "IV-SPATIAL": 1
+      },
+      "albouy2012institutions": {
+        "GEN-OTHER": 2,
+        "IV-DATA-ERROR": 5,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-WEAK": 1
+      },
+      "andrews2019weakiv": {
+        "GEN-OTHER": 4,
+        "IV-WEAK": 4
+      },
+      "angrist1991qob": {
+        "IV-DATA-ERROR": 1,
+        "IV-EXCLUSION": 2,
+        "IV-INDEPENDENCE": 1
+      },
+      "autor2013china": {
+        "GEN-OTHER": 7,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "SSIV-SHOCKS": 2
+      },
+      "borusyak2025ssguide": {
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 1,
+        "SSIV-DYNAMICS": 1,
+        "SSIV-INFERENCE": 1,
+        "SSIV-SHARES": 5,
+        "SSIV-SHOCKS": 2
+      },
+      "card2001immigrant": {
+        "GEN-OTHER": 4,
+        "IV-LATE-INTERPRETATION": 2,
+        "IV-WEAK": 1
+      },
+      "ciccone2011conflict": {
+        "GEN-OTHER": 1
+      },
+      "dobbie2018bail": {
+        "GEN-OTHER": 2,
+        "IV-MONOTONICITY": 1,
+        "IV-WEAK": 1
+      },
+      "donohue2001crime": {
+        "DID-COMPOSITION": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 2,
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 1
+      },
+      "foote2008crime": {
+        "DID-CONCURRENT": 1,
+        "DID-MEASUREMENT": 1,
+        "DID-PT-TREND": 1
+      },
+      "gentzkow2011newspapers": {
+        "DID-CONCURRENT": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 3,
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 2
+      },
+      "goodmanbacon2021timing": {
+        "DID-BAD-CONTROLS": 1,
+        "DID-CONTROL-CHOICE": 2,
+        "DID-PT-PRETEST": 2,
+        "DID-PT-TREND": 1,
+        "DID-TWFE-STAGGERED": 2,
+        "GEN-OTHER": 3
+      },
+      "miguel2004conflict": {
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "IV-INFERENCE-LEVERAGE": 1
+      },
+      "roth2023trending": {
+        "DID-ANTICIPATION": 1,
+        "DID-CONCURRENT": 1,
+        "DID-INFERENCE": 1
+      },
+      "stevenson2006divorce": {
+        "DID-COMPOSITION": 2,
+        "DID-MEASUREMENT": 4,
+        "DID-PT-TREND": 1
+      }
+    }
+  },
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  },
+  "usage_lines": 81
+}

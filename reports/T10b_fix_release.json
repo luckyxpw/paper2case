@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "target_commit": "5a9c8e72e4155a3cda23bae0fff79005ae83f19b",
+  "tag_type": "annotated",
+  "annotation": "Paper2Case v1.0",
+  "pushed": false,
+  "review": "reviews/T10b_review.md",
+  "tests": "435 passed in 147.84s",
+  "model_calls": 0,
+  "runtime_calls": 0
+}

@@ -1,0 +1,138 @@
+{
+  "runtime": "codex",
+  "scenario": "ssiv",
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e",
+  "status": "completed",
+  "resumed": false,
+  "elapsed_seconds": 461.907,
+  "failed_attempts": [
+    {
+      "error": "LLM request failed after 1 attempts (b9c961bf30ef): ValidationError",
+      "elapsed_seconds": 302.141,
+      "last_request_hash": "b9c961bf30ef1d9c69ea133612bacfeea89f24c73607b4757b1c01491ba2d1c5"
+    }
+  ],
+  "plan_repair": {
+    "request_hash": "131d51aa30d84a79056aedc84bc2b4315d8abc81258e36562c0505f33505020e",
+    "cached": false,
+    "elapsed_seconds": 58.469,
+    "reason": "Invalid nested plan schema; retained original query/ledger and repaired plan only"
+  },
+  "draft": {
+    "elapsed_seconds": 360.61,
+    "request_hash": "b9c961bf30ef1d9c69ea133612bacfeea89f24c73607b4757b1c01491ba2d1c5",
+    "recovered_rejected_plan": true,
+    "cached": false,
+    "artifact_writer": "runner_structured_output",
+    "native_plan_existed": false,
+    "confirmation_choices": [
+      "确认①：自动选择“按草稿检索（推荐）”；备选“先修正研究描述”。J21、R11 均为猜测，y 的实际含义仍待填。",
+      "确认②：自动选择“采用冲击识别路径、控制份额和，并保留份额权重审计（推荐）”；备选“保留原方案”或“修改数据条件”。",
+      "确认③：自动选择“按当前台账定稿（推荐）”；备选“修订台账”。台账内容已定稿，文件尚未落盘。",
+      "确认④：自动选择“按方案接入数据（推荐）”；备选“修改方案”。本轮止于方案，不进入数据接入或分析；方案格式仍待参考文件核验。"
+    ],
+    "tool_names": [
+      "list_taxonomy",
+      "list_mcp_resources",
+      "list_mcp_resource_templates",
+      "search_same_question",
+      "search_isomorphic_threats",
+      "get_base_rates",
+      "get_base_rates",
+      "search_isomorphic_threats",
+      "get_base_rates",
+      "get_base_rates",
+      "grep_kb",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "grep_kb",
+      "get_card",
+      "list_diagnostics"
+    ],
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol"
+  },
+  "plan_path": "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/plan.json",
+  "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/report.md",
+  "execution_elapsed_seconds": 101.297,
+  "execution_cached": false,
+  "execution_request_hash": "5c5e17d65a8d229421fd8cdb18070e7e46e03fdfbda74493a0ac882e05368d1e",
+  "confirmation_choice_5": "评测模式自动选择：确认映射并运行（推荐）。01_datacheck返回passed；已展示变量映射及检查信息限制。",
+  "conclusion": "已调用全部模板及 check_results，生成完整报告并回填台账。模拟估计β=1.8000，SE=0.01466；有效冲击数29.7634、平衡检验p=0.99999998，均通过既定规则。Rotemberg仅为描述性输出，保持待定；排他性未解决，预趋势缺数据。诊断通过 ≠ 识别成立；冲击相关时现有robust推断不适用，所有结果仅作模拟演示。文件读取工具不可用，沿用用户提供的适配层正文；数据检查明细未能独立读取。",
+  "execution_tools": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates",
+    "render_do_files",
+    "run_stata",
+    "check_results",
+    "run_stata",
+    "run_stata",
+    "run_stata",
+    "run_stata",
+    "check_results"
+  ],
+  "actual_execution_model": null,
+  "process_summaries": [
+    {
+      "key": "setup",
+      "status": "passed",
+      "elapsed_seconds": 2.318,
+      "resumed": false
+    },
+    {
+      "key": "datacheck",
+      "status": "passed",
+      "elapsed_seconds": 2.568,
+      "resumed": true
+    },
+    {
+      "key": "ssiv_shock_level",
+      "status": "passed",
+      "elapsed_seconds": 6.259,
+      "resumed": false
+    },
+    {
+      "key": "ssiv_rotemberg",
+      "status": "passed",
+      "elapsed_seconds": 3.37,
+      "resumed": true
+    },
+    {
+      "key": "ssiv_shock_balance",
+      "status": "passed",
+      "elapsed_seconds": 6.671,
+      "resumed": true
+    }
+  ],
+  "statuses": {
+    "SSIV-SHOCKS": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.01466379, eff_n_shocks=29.763436, fs_f=171.30082; ssiv_shock_balance[y] passed joint_p=0.99999998",
+    "SSIV-SHARES": "待定；ssiv_rotemberg[y] na top5_weight_sum=0.66672344, neg_weight_sum=-0.0044463978, top5_list=na, alpha_sum=1, weighted_iv_beta=1.8",
+    "SSIV-INCOMPLETE-SHARES": "已处理（估计量或设定）；ssiv_shock_level：在 ssaggregate 残差化时控制各地区的基期份额和；不以 pass_rule 判定，不证明识别假设",
+    "IV-EXCLUSION": "待定；无可自动判定的模板结果",
+    "SSIV-INFERENCE": "已处理（估计量或设定）；ssiv_shock_level：使用 BHJ 冲击层面的 robust 标准误；以冲击近似独立为条件；不以 pass_rule 判定，不证明识别假设"
+  },
+  "required_execution_calls_observed": true,
+  "all_stata_jobs_passed": true,
+  "exceeds_1200_seconds": false,
+  "report_sha256": "c97afc41c5a26ab6d957c4b9e5f5287df266452dcb6b4c8dd6b3db467b933e0c",
+  "execution_attempts": [
+    {
+      "request_hash": "a311abcf06bbcc39cb2eecd11faef7916c642fc5c524e08f78317136717b3603",
+      "status": "completed",
+      "elapsed_seconds": 122.156
+    }
+  ],
+  "cumulative_elapsed_seconds": 584.063,
+  "resume_measurement": "actual native tool return; original run log retained",
+  "postprocessing": {
+    "review": "reviews/T09_review.md",
+    "stata_recomputed": false,
+    "rule_tests_applied": true,
+    "main_only_estimator_handling": true
+  }
+}

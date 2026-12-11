@@ -1,0 +1,16 @@
+{
+  "wall_seconds": 70.644,
+  "provider_calls": 0,
+  "quality_failed_before": [
+    "bound1995weakiv",
+    "conley2012plausibly",
+    "mellon2024rain",
+    "ashenfelter1985training",
+    "heckman1989choosing",
+    "moulton1990aggregate"
+  ],
+  "quality_failed_after": [],
+  "model_input_text_unchanged": true,
+  "converter_version": 6,
+  "evidence_verifier_version": 3
+}

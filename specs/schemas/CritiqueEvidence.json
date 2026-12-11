@@ -1,0 +1,48 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "quote": {
+      "minLength": 1,
+      "title": "Quote",
+      "type": "string"
+    },
+    "page": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Page"
+    },
+    "verified": {
+      "default": false,
+      "title": "Verified",
+      "type": "boolean"
+    },
+    "origin": {
+      "default": "paper_text",
+      "enum": [
+        "paper_text",
+        "ccie_snippet"
+      ],
+      "title": "Origin",
+      "type": "string"
+    },
+    "source_paper_id": {
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "title": "Source Paper Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "quote",
+    "source_paper_id"
+  ],
+  "title": "CritiqueEvidence",
+  "type": "object"
+}

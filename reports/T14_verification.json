@@ -1,0 +1,1205 @@
+{
+  "task": "T14",
+  "release_files": {
+    "cards_design_ccie.parquet": {
+      "rows": 9717,
+      "bytes": 1661800,
+      "sha256": "1ce1792925ad6ace4b879ef08366d7d3e48e718381f1e36af0404179f819ed1d",
+      "path_violations": [],
+      "empty_evidence_rows": 9717,
+      "recursive_string_values_checked": 270907
+    },
+    "base_rates_method.parquet": {
+      "rows": 465,
+      "bytes": 10355,
+      "sha256": "774cfae2c9fc411f6cb377ddae2d57cb901ca2ccd0e4eef3859992f704f86aef",
+      "path_violations": [],
+      "empty_evidence_rows": null,
+      "recursive_string_values_checked": 2292
+    }
+  },
+  "upstream_commit": "b61a86736ccf6ec58428404f44ac32882808523a",
+  "card_contents_unchanged": true,
+  "kb_and_skill_hashes_unchanged": true,
+  "kb_fingerprint": "e858d4c259522669f5ccd34bf4c28a8aed513d77782d625466971179cb8cb75f",
+  "model_calls": 0,
+  "usage_sha256_unchanged": true,
+  "usage_lines_before": 408,
+  "retro_cases": 4,
+  "idea_cases": 2,
+  "retrieval_identical_to_T13": true,
+  "retro_summary": {
+    "reviewed_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5875,
+        "completed_only_recall_at_10": 0.5875,
+        "any_hit_cases": 4,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5875,
+          "completed_only_tool_evidence_hit_rate": 0.5875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "reviewed_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    },
+    "automatic_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5416666666666666,
+        "completed_only_recall_at_10": 0.5416666666666666,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.575,
+        "completed_only_recall_at_10": 0.575,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5416666666666666,
+          "completed_only_tool_evidence_hit_rate": 0.5416666666666666,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.575,
+          "completed_only_tool_evidence_hit_rate": 0.575,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "automatic_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 3,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.3333333333333333,
+          "completed_only_tool_evidence_hit_rate": 0.3333333333333333,
+          "any_hit_cases": 3,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    }
+  },
+  "doctor_ccie": {
+    "exists": true,
+    "cards": 9717,
+    "warning": null
+  },
+  "source_check": {
+    "revision": "b61a86736ccf6ec58428404f44ac32882808523a",
+    "root_files": [
+      ".env.example",
+      ".gitignore",
+      "Paper.pdf",
+      "README.md",
+      "analysis_data",
+      "configs",
+      "demo_input",
+      "demo_output",
+      "prompts",
+      "requirements.txt",
+      "requirements_full.txt",
+      "schemas",
+      "scripts",
+      "slides"
+    ],
+    "policy_files": [],
+    "owner_login": "prashgarg",
+    "owner_display_name": "Prashant Garg",
+    "access_date": "2026-11-22",
+    "readme_sha256": "980a90438de59e53e46974fc076bd18504321365f18fea20bc326845fd2fb396"
+  },
+  "clone_smoke": {
+    "tool_count": 10,
+    "query": {
+      "x": "immigration",
+      "y": "wages",
+      "k": 5
+    },
+    "results": [
+      {
+        "card_id": "D:ccie-dp6916",
+        "source": "ccie_light",
+        "available_year": 2008
+      },
+      {
+        "card_id": "D:ccie-dp6736",
+        "source": "ccie_light",
+        "available_year": 2008
+      },
+      {
+        "card_id": "D:ccie-w11547",
+        "source": "ccie_light",
+        "available_year": 2005
+      },
+      {
+        "card_id": "D:ccie-w11672",
+        "source": "ccie_light",
+        "available_year": 2005
+      },
+      {
+        "card_id": "D:ccie-dp5226",
+        "source": "ccie_light",
+        "available_year": 2005
+      }
+    ],
+    "initial_worktree_clean": true,
+    "ccie_command_run": false,
+    "raw_ccie_present": false,
+    "model_calls": 0,
+    "reused_python_environment": true,
+    "server_imported_from_clone": true,
+    "stats": {
+      "dry_run": false,
+      "counts": {
+        "design_cards": 9732,
+        "threat_cards": 624,
+        "critique_cards": 4,
+        "base_rates_threat": 9856,
+        "base_rates_method": 465,
+        "papers": 81
+      },
+      "design_by_source": [
+        {
+          "design": "DID",
+          "source": "ccie_light",
+          "n": 6756
+        },
+        {
+          "design": "DID",
+          "source": "self",
+          "n": 14
+        },
+        {
+          "design": "IV",
+          "source": "ccie_light",
+          "n": 2898
+        },
+        {
+          "design": "IV",
+          "source": "self",
+          "n": 10
+        },
+        {
+          "design": "SSIV",
+          "source": "ccie_light",
+          "n": 46
+        },
+        {
+          "design": "SSIV",
+          "source": "self",
+          "n": 8
+        }
+      ],
+      "threat_by_kind": [
+        {
+          "design": "DID",
+          "card_kind": "generic",
+          "n": 143
+        },
+        {
+          "design": "DID",
+          "card_kind": "instance",
+          "n": 163
+        },
+        {
+          "design": "IV",
+          "card_kind": "generic",
+          "n": 71
+        },
+        {
+          "design": "IV",
+          "card_kind": "instance",
+          "n": 111
+        },
+        {
+          "design": "SSIV",
+          "card_kind": "generic",
+          "n": 60
+        },
+        {
+          "design": "SSIV",
+          "card_kind": "instance",
+          "n": 76
+        }
+      ],
+      "available_year_distribution": {
+        "design_cards": [
+          {
+            "design": "DID",
+            "available_year": 1974,
+            "n": 2
+          },
+          {
+            "design": "DID",
+            "available_year": 1975,
+            "n": 2
+          },
+          {
+            "design": "DID",
+            "available_year": 1976,
+            "n": 2
+          },
+          {
+            "design": "DID",
+            "available_year": 1977,
+            "n": 4
+          },
+          {
+            "design": "DID",
+            "available_year": 1978,
+            "n": 10
+          },
+          {
+            "design": "DID",
+            "available_year": 1979,
+            "n": 10
+          },
+          {
+            "design": "DID",
+            "available_year": 1980,
+            "n": 16
+          },
+          {
+            "design": "DID",
+            "available_year": 1981,
+            "n": 19
+          },
+          {
+            "design": "DID",
+            "available_year": 1982,
+            "n": 19
+          },
+          {
+            "design": "DID",
+            "available_year": 1983,
+            "n": 14
+          },
+          {
+            "design": "DID",
+            "available_year": 1984,
+            "n": 24
+          },
+          {
+            "design": "DID",
+            "available_year": 1985,
+            "n": 29
+          },
+          {
+            "design": "DID",
+            "available_year": 1986,
+            "n": 25
+          },
+          {
+            "design": "DID",
+            "available_year": 1987,
+            "n": 34
+          },
+          {
+            "design": "DID",
+            "available_year": 1988,
+            "n": 26
+          },
+          {
+            "design": "DID",
+            "available_year": 1989,
+            "n": 18
+          },
+          {
+            "design": "DID",
+            "available_year": 1990,
+            "n": 23
+          },
+          {
+            "design": "DID",
+            "available_year": 1991,
+            "n": 8
+          },
+          {
+            "design": "DID",
+            "available_year": 1992,
+            "n": 9
+          },
+          {
+            "design": "DID",
+            "available_year": 1993,
+            "n": 19
+          },
+          {
+            "design": "DID",
+            "available_year": 1994,
+            "n": 29
+          },
+          {
+            "design": "DID",
+            "available_year": 1995,
+            "n": 12
+          },
+          {
+            "design": "DID",
+            "available_year": 1996,
+            "n": 40
+          },
+          {
+            "design": "DID",
+            "available_year": 1997,
+            "n": 10
+          },
+          {
+            "design": "DID",
+            "available_year": 1998,
+            "n": 24
+          },
+          {
+            "design": "DID",
+            "available_year": 1999,
+            "n": 49
+          },
+          {
+            "design": "DID",
+            "available_year": 2000,
+            "n": 59
+          },
+          {
+            "design": "DID",
+            "available_year": 2001,
+            "n": 69
+          },
+          {
+            "design": "DID",
+            "available_year": 2002,
+            "n": 112
+          },
+          {
+            "design": "DID",
+            "available_year": 2003,
+            "n": 127
+          },
+          {
+            "design": "DID",
+            "available_year": 2004,
+            "n": 188
+          },
+          {
+            "design": "DID",
+            "available_year": 2005,
+            "n": 202
+          },
+          {
+            "design": "DID",
+            "available_year": 2006,
+            "n": 223
+          },
+          {
+            "design": "DID",
+            "available_year": 2007,
+            "n": 201
+          },
+          {
+            "design": "DID",
+            "available_year": 2008,
+            "n": 202
+          },
+          {
+            "design": "DID",
+            "available_year": 2009,
+            "n": 191
+          },
+          {
+            "design": "DID",
+            "available_year": 2010,
+            "n": 214
+          },
+          {
+            "design": "DID",
+            "available_year": 2011,
+            "n": 268
+          },
+          {
+            "design": "DID",
+            "available_year": 2012,
+            "n": 217
+          },
+          {
+            "design": "DID",
+            "available_year": 2013,
+            "n": 237
+          },
+          {
+            "design": "DID",
+            "available_year": 2014,
+            "n": 264
+          },
+          {
+            "design": "DID",
+            "available_year": 2015,
+            "n": 259
+          },
+          {
+            "design": "DID",
+            "available_year": 2016,
+            "n": 241
+          },
+          {
+            "design": "DID",
+            "available_year": 2017,
+            "n": 250
+          },
+          {
+            "design": "DID",
+            "available_year": 2018,
+            "n": 402
+          },
+          {
+            "design": "DID",
+            "available_year": 2019,
+            "n": 441
+          },
+          {
+            "design": "DID",
+            "available_year": 2020,
+            "n": 605
+          },
+          {
+            "design": "DID",
+            "available_year": 2021,
+            "n": 447
+          },
+          {
+            "design": "DID",
+            "available_year": 2022,
+            "n": 447
+          },
+          {
+            "design": "DID",
+            "available_year": 2023,
+            "n": 427
+          },
+          {
+            "design": "IV",
+            "available_year": 1976,
+            "n": 2
+          },
+          {
+            "design": "IV",
+            "available_year": 1977,
+            "n": 1
+          },
+          {
+            "design": "IV",
+            "available_year": 1978,
+            "n": 1
+          },
+          {
+            "design": "IV",
+            "available_year": 1979,
+            "n": 4
+          },
+          {
+            "design": "IV",
+            "available_year": 1980,
+            "n": 5
+          },
+          {
+            "design": "IV",
+            "available_year": 1981,
+            "n": 4
+          },
+          {
+            "design": "IV",
+            "available_year": 1982,
+            "n": 3
+          },
+          {
+            "design": "IV",
+            "available_year": 1983,
+            "n": 1
+          },
+          {
+            "design": "IV",
+            "available_year": 1984,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 1985,
+            "n": 8
+          },
+          {
+            "design": "IV",
+            "available_year": 1986,
+            "n": 13
+          },
+          {
+            "design": "IV",
+            "available_year": 1987,
+            "n": 15
+          },
+          {
+            "design": "IV",
+            "available_year": 1988,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 1989,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 1990,
+            "n": 5
+          },
+          {
+            "design": "IV",
+            "available_year": 1991,
+            "n": 5
+          },
+          {
+            "design": "IV",
+            "available_year": 1992,
+            "n": 2
+          },
+          {
+            "design": "IV",
+            "available_year": 1993,
+            "n": 1
+          },
+          {
+            "design": "IV",
+            "available_year": 1994,
+            "n": 12
+          },
+          {
+            "design": "IV",
+            "available_year": 1995,
+            "n": 4
+          },
+          {
+            "design": "IV",
+            "available_year": 1996,
+            "n": 8
+          },
+          {
+            "design": "IV",
+            "available_year": 1997,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 1998,
+            "n": 9
+          },
+          {
+            "design": "IV",
+            "available_year": 1999,
+            "n": 18
+          },
+          {
+            "design": "IV",
+            "available_year": 2000,
+            "n": 24
+          },
+          {
+            "design": "IV",
+            "available_year": 2001,
+            "n": 28
+          },
+          {
+            "design": "IV",
+            "available_year": 2002,
+            "n": 53
+          },
+          {
+            "design": "IV",
+            "available_year": 2003,
+            "n": 55
+          },
+          {
+            "design": "IV",
+            "available_year": 2004,
+            "n": 90
+          },
+          {
+            "design": "IV",
+            "available_year": 2005,
+            "n": 102
+          },
+          {
+            "design": "IV",
+            "available_year": 2006,
+            "n": 120
+          },
+          {
+            "design": "IV",
+            "available_year": 2007,
+            "n": 110
+          },
+          {
+            "design": "IV",
+            "available_year": 2008,
+            "n": 100
+          },
+          {
+            "design": "IV",
+            "available_year": 2009,
+            "n": 119
+          },
+          {
+            "design": "IV",
+            "available_year": 2010,
+            "n": 120
+          },
+          {
+            "design": "IV",
+            "available_year": 2011,
+            "n": 133
+          },
+          {
+            "design": "IV",
+            "available_year": 2012,
+            "n": 104
+          },
+          {
+            "design": "IV",
+            "available_year": 2013,
+            "n": 133
+          },
+          {
+            "design": "IV",
+            "available_year": 2014,
+            "n": 118
+          },
+          {
+            "design": "IV",
+            "available_year": 2015,
+            "n": 147
+          },
+          {
+            "design": "IV",
+            "available_year": 2016,
+            "n": 90
+          },
+          {
+            "design": "IV",
+            "available_year": 2017,
+            "n": 124
+          },
+          {
+            "design": "IV",
+            "available_year": 2018,
+            "n": 170
+          },
+          {
+            "design": "IV",
+            "available_year": 2019,
+            "n": 119
+          },
+          {
+            "design": "IV",
+            "available_year": 2020,
+            "n": 224
+          },
+          {
+            "design": "IV",
+            "available_year": 2021,
+            "n": 153
+          },
+          {
+            "design": "IV",
+            "available_year": 2022,
+            "n": 183
+          },
+          {
+            "design": "IV",
+            "available_year": 2023,
+            "n": 144
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2001,
+            "n": 1
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2004,
+            "n": 1
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2009,
+            "n": 3
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2010,
+            "n": 2
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2013,
+            "n": 5
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2014,
+            "n": 3
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2015,
+            "n": 2
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2016,
+            "n": 4
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2017,
+            "n": 2
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2018,
+            "n": 7
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2019,
+            "n": 7
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2020,
+            "n": 5
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2021,
+            "n": 3
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2022,
+            "n": 4
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2023,
+            "n": 5
+          }
+        ],
+        "threat_cards": [
+          {
+            "design": "DID",
+            "available_year": 1981,
+            "n": 1
+          },
+          {
+            "design": "DID",
+            "available_year": 1985,
+            "n": 3
+          },
+          {
+            "design": "DID",
+            "available_year": 1989,
+            "n": 6
+          },
+          {
+            "design": "DID",
+            "available_year": 1990,
+            "n": 1
+          },
+          {
+            "design": "DID",
+            "available_year": 1995,
+            "n": 14
+          },
+          {
+            "design": "DID",
+            "available_year": 2000,
+            "n": 18
+          },
+          {
+            "design": "DID",
+            "available_year": 2001,
+            "n": 10
+          },
+          {
+            "design": "DID",
+            "available_year": 2003,
+            "n": 8
+          },
+          {
+            "design": "DID",
+            "available_year": 2004,
+            "n": 6
+          },
+          {
+            "design": "DID",
+            "available_year": 2005,
+            "n": 22
+          },
+          {
+            "design": "DID",
+            "available_year": 2006,
+            "n": 16
+          },
+          {
+            "design": "DID",
+            "available_year": 2007,
+            "n": 8
+          },
+          {
+            "design": "DID",
+            "available_year": 2008,
+            "n": 7
+          },
+          {
+            "design": "DID",
+            "available_year": 2009,
+            "n": 11
+          },
+          {
+            "design": "DID",
+            "available_year": 2011,
+            "n": 12
+          },
+          {
+            "design": "DID",
+            "available_year": 2015,
+            "n": 9
+          },
+          {
+            "design": "DID",
+            "available_year": 2017,
+            "n": 20
+          },
+          {
+            "design": "DID",
+            "available_year": 2018,
+            "n": 22
+          },
+          {
+            "design": "DID",
+            "available_year": 2019,
+            "n": 8
+          },
+          {
+            "design": "DID",
+            "available_year": 2020,
+            "n": 14
+          },
+          {
+            "design": "DID",
+            "available_year": 2021,
+            "n": 39
+          },
+          {
+            "design": "DID",
+            "available_year": 2022,
+            "n": 3
+          },
+          {
+            "design": "DID",
+            "available_year": 2023,
+            "n": 30
+          },
+          {
+            "design": "DID",
+            "available_year": 2024,
+            "n": 18
+          },
+          {
+            "design": "IV",
+            "available_year": 1991,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 1994,
+            "n": 5
+          },
+          {
+            "design": "IV",
+            "available_year": 1995,
+            "n": 4
+          },
+          {
+            "design": "IV",
+            "available_year": 1997,
+            "n": 17
+          },
+          {
+            "design": "IV",
+            "available_year": 1998,
+            "n": 10
+          },
+          {
+            "design": "IV",
+            "available_year": 2000,
+            "n": 11
+          },
+          {
+            "design": "IV",
+            "available_year": 2001,
+            "n": 9
+          },
+          {
+            "design": "IV",
+            "available_year": 2002,
+            "n": 13
+          },
+          {
+            "design": "IV",
+            "available_year": 2004,
+            "n": 11
+          },
+          {
+            "design": "IV",
+            "available_year": 2006,
+            "n": 10
+          },
+          {
+            "design": "IV",
+            "available_year": 2007,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 2011,
+            "n": 2
+          },
+          {
+            "design": "IV",
+            "available_year": 2012,
+            "n": 15
+          },
+          {
+            "design": "IV",
+            "available_year": 2013,
+            "n": 12
+          },
+          {
+            "design": "IV",
+            "available_year": 2016,
+            "n": 8
+          },
+          {
+            "design": "IV",
+            "available_year": 2017,
+            "n": 5
+          },
+          {
+            "design": "IV",
+            "available_year": 2019,
+            "n": 13
+          },
+          {
+            "design": "IV",
+            "available_year": 2020,
+            "n": 3
+          },
+          {
+            "design": "IV",
+            "available_year": 2022,
+            "n": 12
+          },
+          {
+            "design": "IV",
+            "available_year": 2023,
+            "n": 6
+          },
+          {
+            "design": "IV",
+            "available_year": 2024,
+            "n": 4
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2001,
+            "n": 8
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2009,
+            "n": 9
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2010,
+            "n": 12
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2013,
+            "n": 22
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2016,
+            "n": 5
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2017,
+            "n": 20
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2018,
+            "n": 8
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2019,
+            "n": 15
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2020,
+            "n": 11
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2022,
+            "n": 8
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2023,
+            "n": 7
+          },
+          {
+            "design": "SSIV",
+            "available_year": 2025,
+            "n": 11
+          }
+        ]
+      },
+      "threat_rates_years": [
+        1991,
+        2019
+      ],
+      "max_threat_denominator": 14,
+      "all_threat_rates_small_sample": false
+    },
+    "raw_ccie_cards": 9717,
+    "self_design_cards": 32,
+    "ccie_duplicates_suppressed": 17,
+    "elapsed_seconds": 62.049
+  },
+  "ignored_artifact_checks": {
+    "kb/cards_design_ccie_limit1.parquet": true,
+    "kb/base_rates_method_limit1.parquet": true,
+    "data/raw/ccie/example.parquet": true,
+    "reports/T01_ccie_local.md": true,
+    "reports/T01_ccie_dictionary.json": true,
+    "reports/T01_ccie_audit.json": true,
+    "reports/T05_examples_local.json": true,
+    "data/manifest/candidates_s3.csv": true,
+    "cache/trace.json": true
+  },
+  "pytest": {
+    "passed": 564,
+    "seconds": 343.212
+  },
+  "review_docs_commit": "a1dec92",
+  "protected_file_count": 15
+}

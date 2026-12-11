@@ -1,0 +1,70 @@
+{
+  "source_counts_match": true,
+  "cards": 257,
+  "formats_checked": [
+    "png",
+    "svg",
+    "pdf"
+  ],
+  "png": {
+    "pixels": [
+      3840,
+      2640
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ],
+    "content_bbox": [
+      28,
+      29,
+      3819,
+      2611
+    ],
+    "edge_padding_pixels": [
+      28,
+      29,
+      21,
+      29
+    ]
+  },
+  "svg": {
+    "text_objects": 17,
+    "width": "460.8pt",
+    "height": "316.8pt",
+    "embedded_rasters": 0
+  },
+  "pdf": {
+    "size_points": [
+      460.79998779296875,
+      316.79998779296875
+    ],
+    "embedded_fonts": [
+      {
+        "name": "DTJNQO+TimesNewRomanPSMT",
+        "extension": "ttf",
+        "kind": "Type0",
+        "bytes": 23152
+      },
+      {
+        "name": "BZQVZV+SimSun",
+        "extension": "ttf",
+        "kind": "Type0",
+        "bytes": 12040
+      },
+      {
+        "name": "PNZVJX+STIXGeneral-Regular",
+        "extension": "ttf",
+        "kind": "Type0",
+        "bytes": 1972
+      },
+      {
+        "name": "GNUHNW+STIXGeneral-Italic",
+        "extension": "ttf",
+        "kind": "Type0",
+        "bytes": 2032
+      }
+    ]
+  },
+  "visual_review_completed": true
+}

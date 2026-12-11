@@ -1,0 +1,27 @@
+{
+  "protected_unchanged": true,
+  "historical_T10_unchanged": {
+    "eval/results_expanded_retrieval.json": true,
+    "eval/results_expanded_e2e_codex.json": true,
+    "reports/T10_full_corpus.md": true,
+    "reports/T10_summary.json": true,
+    "reports/T10_corpus_audit.json": true,
+    "reports/T10_admission.json": true,
+    "configs/config.yaml": true
+  },
+  "shared_case_definitions_unchanged": true,
+  "provider": "codex_cli",
+  "gateway_attempts": 54,
+  "all_gateway_responses_schema_valid": true,
+  "persisted_provider": "auto",
+  "formal_e2e_cases": 4,
+  "filter_violations": 0,
+  "jel_violations": 0,
+  "police_pending_review": false,
+  "unreviewed_case_gate_enforced": false,
+  "snapshot_complete": true,
+  "archive_exists": true,
+  "shared_native_rows_unchanged": true,
+  "initial_police_workflow_status": "incomplete",
+  "final_police_workflow_status": "completed"
+}

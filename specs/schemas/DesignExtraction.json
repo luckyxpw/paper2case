@@ -1,0 +1,196 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "verified": {
+          "default": false,
+          "title": "Verified",
+          "type": "boolean"
+        },
+        "origin": {
+          "default": "paper_text",
+          "enum": [
+            "paper_text",
+            "ccie_snippet"
+          ],
+          "title": "Origin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Paper extraction always requires paper-text evidence.",
+  "properties": {
+    "title": {
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "authors": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Authors",
+      "type": "array"
+    },
+    "year": {
+      "minimum": 1,
+      "title": "Year",
+      "type": "integer"
+    },
+    "venue": {
+      "title": "Venue",
+      "type": "string"
+    },
+    "doi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Doi"
+    },
+    "research_question": {
+      "title": "Research Question",
+      "type": "string"
+    },
+    "x_concept": {
+      "title": "X Concept",
+      "type": "string"
+    },
+    "y_concept": {
+      "title": "Y Concept",
+      "type": "string"
+    },
+    "x_variable": {
+      "title": "X Variable",
+      "type": "string"
+    },
+    "y_variable": {
+      "title": "Y Variable",
+      "type": "string"
+    },
+    "jel_source": {
+      "default": "inferred",
+      "enum": [
+        "paper",
+        "inferred",
+        "ccie"
+      ],
+      "title": "Jel Source",
+      "type": "string"
+    },
+    "x_jel": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "X Jel",
+      "type": "array"
+    },
+    "y_jel": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "Y Jel",
+      "type": "array"
+    },
+    "unit_of_analysis": {
+      "title": "Unit Of Analysis",
+      "type": "string"
+    },
+    "sample_scope": {
+      "title": "Sample Scope",
+      "type": "string"
+    },
+    "design": {
+      "enum": [
+        "DID",
+        "IV",
+        "SSIV"
+      ],
+      "title": "Design",
+      "type": "string"
+    },
+    "design_subtype": {
+      "title": "Design Subtype",
+      "type": "string"
+    },
+    "variation_source": {
+      "title": "Variation Source",
+      "type": "string"
+    },
+    "main_spec": {
+      "title": "Main Spec",
+      "type": "string"
+    },
+    "key_result": {
+      "title": "Key Result",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "minItems": 1,
+      "title": "Evidence",
+      "type": "array"
+    }
+  },
+  "required": [
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "research_question",
+    "x_concept",
+    "y_concept",
+    "x_variable",
+    "y_variable",
+    "x_jel",
+    "y_jel",
+    "unit_of_analysis",
+    "sample_scope",
+    "design",
+    "design_subtype",
+    "variation_source",
+    "main_spec",
+    "key_result",
+    "evidence"
+  ],
+  "title": "DesignExtraction",
+  "type": "object"
+}

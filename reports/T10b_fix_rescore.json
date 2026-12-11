@@ -1,0 +1,481 @@
+{
+  "dry_run": false,
+  "model_calls": 0,
+  "runtime_calls": 0,
+  "files": [
+    {
+      "path": "eval/results_incremental_retrieval.json",
+      "summary_before": {
+        "reviewed_as_is": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.41666666666666663,
+            "completed_only_recall_at_10": 0.41666666666666663,
+            "any_hit_cases": 4,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.5458333333333334,
+            "completed_only_recall_at_10": 0.5458333333333334,
+            "any_hit_cases": 4,
+            "all_hit_cases": 1
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.41666666666666663,
+              "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+              "any_hit_cases": 4,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.5458333333333334,
+              "completed_only_tool_evidence_hit_rate": 0.5458333333333334,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            }
+          }
+        },
+        "reviewed_no_motifs": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.20833333333333331,
+            "completed_only_recall_at_10": 0.20833333333333331,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.23333333333333334,
+            "completed_only_recall_at_10": 0.23333333333333334,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.20833333333333331,
+              "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.23333333333333334,
+              "completed_only_tool_evidence_hit_rate": 0.23333333333333334,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            }
+          }
+        },
+        "automatic_as_is": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.41666666666666663,
+            "completed_only_recall_at_10": 0.41666666666666663,
+            "any_hit_cases": 3,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.4916666666666667,
+            "completed_only_recall_at_10": 0.4916666666666667,
+            "any_hit_cases": 3,
+            "all_hit_cases": 0
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.41666666666666663,
+              "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+              "any_hit_cases": 3,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.4916666666666667,
+              "completed_only_tool_evidence_hit_rate": 0.4916666666666667,
+              "any_hit_cases": 3,
+              "all_hit_cases": 0
+            }
+          }
+        },
+        "automatic_no_motifs": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.20833333333333331,
+            "completed_only_recall_at_10": 0.20833333333333331,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.23333333333333334,
+            "completed_only_recall_at_10": 0.23333333333333334,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.20833333333333331,
+              "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.23333333333333334,
+              "completed_only_tool_evidence_hit_rate": 0.23333333333333334,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            }
+          }
+        }
+      },
+      "summary_after": {
+        "reviewed_as_is": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.41666666666666663,
+            "completed_only_recall_at_10": 0.41666666666666663,
+            "any_hit_cases": 4,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.5875,
+            "completed_only_recall_at_10": 0.5875,
+            "any_hit_cases": 4,
+            "all_hit_cases": 1
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.41666666666666663,
+              "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+              "any_hit_cases": 4,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.5875,
+              "completed_only_tool_evidence_hit_rate": 0.5875,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            }
+          }
+        },
+        "reviewed_no_motifs": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.20833333333333331,
+            "completed_only_recall_at_10": 0.20833333333333331,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.275,
+            "completed_only_recall_at_10": 0.275,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.20833333333333331,
+              "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.275,
+              "completed_only_tool_evidence_hit_rate": 0.275,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            }
+          }
+        },
+        "automatic_as_is": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.41666666666666663,
+            "completed_only_recall_at_10": 0.41666666666666663,
+            "any_hit_cases": 3,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.575,
+            "completed_only_recall_at_10": 0.575,
+            "any_hit_cases": 3,
+            "all_hit_cases": 1
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.41666666666666663,
+              "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+              "any_hit_cases": 3,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.575,
+              "completed_only_tool_evidence_hit_rate": 0.575,
+              "any_hit_cases": 3,
+              "all_hit_cases": 1
+            }
+          }
+        },
+        "automatic_no_motifs": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.20833333333333331,
+            "completed_only_recall_at_10": 0.20833333333333331,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_recall_at_10": 0.275,
+            "completed_only_recall_at_10": 0.275,
+            "any_hit_cases": 2,
+            "all_hit_cases": 0
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.20833333333333331,
+              "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.275,
+              "completed_only_tool_evidence_hit_rate": 0.275,
+              "any_hit_cases": 2,
+              "all_hit_cases": 0
+            }
+          }
+        }
+      },
+      "ledgers": {}
+    },
+    {
+      "path": "eval/results_incremental_e2e_codex.json",
+      "summary_before": {
+        "e2e": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_motif_recall_medium_plus": 0.875,
+            "completed_only_motif_recall_medium_plus": 0.875,
+            "any_hit_cases": 4,
+            "all_hit_cases": 2
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_motif_recall_medium_plus": 0.9375,
+            "completed_only_motif_recall_medium_plus": 0.9375,
+            "any_hit_cases": 4,
+            "all_hit_cases": 3
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.7499999999999999,
+              "completed_only_tool_evidence_hit_rate": 0.7499999999999999,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.8041666666666666,
+              "completed_only_tool_evidence_hit_rate": 0.8041666666666666,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            }
+          }
+        }
+      },
+      "summary_after": {
+        "e2e": {
+          "union": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_motif_recall_medium_plus": 0.875,
+            "completed_only_motif_recall_medium_plus": 0.875,
+            "any_hit_cases": 4,
+            "all_hit_cases": 2
+          },
+          "primary": {
+            "completed": 4,
+            "total_cases": 4,
+            "macro_motif_recall_medium_plus": 0.9375,
+            "completed_only_motif_recall_medium_plus": 0.9375,
+            "any_hit_cases": 4,
+            "all_hit_cases": 3
+          },
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.7499999999999999,
+              "completed_only_tool_evidence_hit_rate": 0.7499999999999999,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.8875,
+              "completed_only_tool_evidence_hit_rate": 0.8875,
+              "any_hit_cases": 4,
+              "all_hit_cases": 2
+            }
+          }
+        }
+      },
+      "ledgers": {
+        "retro-institutions": {
+          "source": "${LOCALAPPDATA}/Temp/p2c-query-vsoe2sca/paper2case_outputs/study/ledger.md",
+          "sha256": "ab9e0cbb23b2399fb4640eb6f976d6bfda0aad11f072712e45057f76f59035df",
+          "request_hash": "25161ea3fd46a84d6142a44625fc6061d4df4b99b111da902b7b86c4410faf70"
+        },
+        "retro-rainfall": {
+          "source": "${LOCALAPPDATA}/Temp/p2c-query-f31wuya_/paper2case_outputs/study/ledger.md",
+          "sha256": "027e4ae645a6cade607d131732b068880b7ed569132b0ead1c9dc90b3fb547f3",
+          "request_hash": "57ebbe9c431e7b85fb218d0aafae537363eae29641ed112be7495455a7ce4617"
+        },
+        "retro-abortion": {
+          "source": "${LOCALAPPDATA}/Temp/p2c-query-axp4bjbp/paper2case_outputs/study/ledger.md",
+          "sha256": "578558aec2e17eaf8fab40bf86f07adce76d4fd2dae496a17c6b19411c133f75",
+          "request_hash": "25bea10c699806c9c28865b93407067d18a40857df6cba415592817c4f79899c"
+        },
+        "retro-police": {
+          "source": "${LOCALAPPDATA}/Temp/p2c-query-6xn02y10/paper2case_outputs/study/ledger.md",
+          "sha256": "f6e73c3b657e0f6d07a37dd0b8eddeda3b07a5f1d26f7e99b0213bed0dc61f45",
+          "request_hash": "0e0e45fe50f3ea7515d610dd08f5648226189f7bc951cb90dfa24fa9d848d318"
+        }
+      }
+    }
+  ],
+  "review": "reviews/T10b_review.md",
+  "four_case_comparison": [
+    {
+      "mode": "retrieval",
+      "condition": "reviewed_as_is",
+      "gold": "union",
+      "before": 0.41666666666666663,
+      "after": 0.41666666666666663
+    },
+    {
+      "mode": "retrieval",
+      "condition": "reviewed_as_is",
+      "gold": "primary",
+      "before": 0.5458333333333334,
+      "after": 0.5875
+    },
+    {
+      "mode": "retrieval",
+      "condition": "reviewed_no_motifs",
+      "gold": "union",
+      "before": 0.20833333333333331,
+      "after": 0.20833333333333331
+    },
+    {
+      "mode": "retrieval",
+      "condition": "reviewed_no_motifs",
+      "gold": "primary",
+      "before": 0.23333333333333334,
+      "after": 0.275
+    },
+    {
+      "mode": "retrieval",
+      "condition": "automatic_as_is",
+      "gold": "union",
+      "before": 0.41666666666666663,
+      "after": 0.41666666666666663
+    },
+    {
+      "mode": "retrieval",
+      "condition": "automatic_as_is",
+      "gold": "primary",
+      "before": 0.4916666666666667,
+      "after": 0.575
+    },
+    {
+      "mode": "retrieval",
+      "condition": "automatic_no_motifs",
+      "gold": "union",
+      "before": 0.20833333333333331,
+      "after": 0.20833333333333331
+    },
+    {
+      "mode": "retrieval",
+      "condition": "automatic_no_motifs",
+      "gold": "primary",
+      "before": 0.23333333333333334,
+      "after": 0.275
+    },
+    {
+      "mode": "e2e",
+      "condition": "e2e",
+      "gold": "union",
+      "before": 0.7499999999999999,
+      "after": 0.7499999999999999
+    },
+    {
+      "mode": "e2e",
+      "condition": "e2e",
+      "gold": "primary",
+      "before": 0.8041666666666666,
+      "after": 0.8875
+    }
+  ],
+  "usage_sha256_unchanged": "17bde8d24a3dfea8c14e43190b0da54be4931c34e055d71fa31cff6ab2ed76eb",
+  "kb_parquet_unchanged": true,
+  "top10_unchanged": true,
+  "outcomes_unchanged": true
+}

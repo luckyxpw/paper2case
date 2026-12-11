@@ -1,0 +1,63 @@
+{
+  "task": "T12_gate_draft",
+  "protected_hashes": {
+    "docs/PLAN_v1.md": "c5af28d69d30fb4e5aafcf4bfdbd63f6a82d76f9ef049580eb83d851b455c36d",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6",
+    "uv.lock": "6728f2479c579d8bd0e033149482322ced8ec888c7e176ea291a27500b72dfa7",
+    "pyproject.toml": "aa3f13857cf8552ab7ff80d60f2c9e69ba3315239570f6d661ba21dc68976ff3",
+    "src/p2c/install.py": "8659ba35991aeae2297f56c25a9b6e26b4e084c5eb8a913a4a39b2eabf0a04a9",
+    "kb/build_manifest.json": "2f8adb4b654d488b5b3803c180a226e4a938b6951879d90817d8b38c75071f6a",
+    "kb/cards_design_self.parquet": "77ebc9c2dcbdfa5314b97f13be4adc2edcdf3411d65473c8612c74f0b2ca3916",
+    "kb/cards_threat.parquet": "3abc1151ce2160eb66c1f387a94e871feb18d1ea3b1773b03700ecd76117b36e",
+    "kb/cards_critique.parquet": "2570242370dc1f1be66deb4137a7b25981a934bbdb1799d8c06051a3508d3ec1",
+    "eval/cases_v1.jsonl": "18c00c33675ec84ba9ef37b33bdfdc3e2f7c130b66dc467a4768c7e2ed0c4da8",
+    "cache/llm/usage.jsonl": "17bde8d24a3dfea8c14e43190b0da54be4931c34e055d71fa31cff6ab2ed76eb",
+    "src\\p2c\\retrieval\\a_same_question.py": "4c83ce1657fa748975f23c1950287163af4fdeedf30c7a9e4acc61182bcaac76",
+    "src\\p2c\\retrieval\\b_isomorphic.py": "61b6309b062174992ccbfa2effb8beb91c735e59cc4c47ae55d5ebfed551e91a",
+    "src\\p2c\\retrieval\\cards.py": "b3f5ec1c200dd704c40723f617f1d48d9281c430201a455c4f5fd95485726058",
+    "src\\p2c\\retrieval\\common.py": "3d36e332101ac076f0ca462d4a3fb0d6ac280d00fbfc214e715b2810d9777bcc",
+    "src\\p2c\\retrieval\\demo.py": "7a18d902be4bc55fed069f511d4fb8b24dad921144d6b56d82ffd938a2d1d2cf",
+    "src\\p2c\\retrieval\\d_base_rate.py": "e6279a90b2617c906cee0cc5596f509c8e38bdb600d9b7cb17f21790d77e12eb",
+    "src\\p2c\\retrieval\\grep.py": "5c3da80538312049380386d22682800ffef1ce5b7fcf0d458a236b307fd40626",
+    "src\\p2c\\retrieval\\report.py": "ebf4551c9c0102818d1e0d3408b38820a4a7b52ba44339b32025498a5e51025c",
+    "src\\p2c\\retrieval\\__init__.py": "97e80511a0ec83a2ca41e7ea7c657fa2fc07b0f11a9244e33bfa8688ca641206"
+  },
+  "protected_files_unchanged": true,
+  "llm_usage_events": 379,
+  "new_llm_calls": 0,
+  "formal_evaluation_run": false,
+  "cases": 2,
+  "gated_by": "reviews/T12_cases_review.md",
+  "fix3_old_tag_commit": "be0e044ba5829eedc82807aaa41dfa311b5ec6ec",
+  "fix3_new_tag_commit": "87e1bd8fef26ac371ff0d01f75c2de8b4676582b",
+  "no_remote": true,
+  "pytest": {
+    "tests": 442,
+    "failures": 0,
+    "seconds": 101.19,
+    "junit_suite_seconds": 99.48,
+    "junit_path": "cache/T12/pytest.xml"
+  },
+  "skill_quick_validate": "passed",
+  "encoding_audit_fix3": {
+    "reports/T11_fix2_install.md": {
+      "question_marks": 0,
+      "replacement_characters": 0
+    },
+    "figures/usage_flow_checks.json": {
+      "question_marks": 0,
+      "replacement_characters": 0
+    },
+    "reports/T11_fix2_smoke.json": {
+      "question_marks": 0,
+      "replacement_characters": 0
+    }
+  },
+  "existing_venv_clear_test": {
+    "exit_code": 0,
+    "seconds": 0.25,
+    "existing_venv_before": true,
+    "synthetic_leftover_removed": true
+  }
+}

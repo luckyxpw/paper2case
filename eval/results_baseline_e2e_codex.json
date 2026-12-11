@@ -1,0 +1,373 @@
+{
+  "mode": "e2e",
+  "runtime": "codex",
+  "phase": "baseline",
+  "fingerprint": "59db93e6a9d41dd7bd70efc6040563589cfceb580afb633dd2f5506958c976b9",
+  "results": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8333333333333334
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 194.984,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-v7il1m6r",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-v7il1m6r/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "31ea96ae568090af0288e8dffa4f99eae76e604faaaac5e6513e5af61a679259",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-institutions"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 188457,
+          "output_tokens": 7031,
+          "cache_read_input_tokens": 137984,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/9590a24e9813f6d4"
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 256.766,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-_6n98cta",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-_6n98cta/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "search_isomorphic_threats",
+          "grep_kb",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "de9a6154ca469809492c3c31af94fe0f7d96233a23f0304aebfcc42e71fa1b48",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-rainfall"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 259004,
+          "output_tokens": 8427,
+          "cache_read_input_tokens": 199424,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/a92edf6896e46423"
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8333333333333334
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-DYNAMICS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 207.719,
+        "workspace": "${LOCALAPPDATA}/Temp/p2c-query-gvliq6v0",
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-gvliq6v0/paper2case_outputs/study/ledger.md",
+        "cached": false,
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "grep_kb",
+          "grep_kb",
+          "get_card"
+        ],
+        "filter_violations": [],
+        "jel_violations": [],
+        "request_hash": "53795055a4e548128e4e6e9fc4675d4cf2ae86ebd089323b360c0e4ca5f4cfd0",
+        "provenance": {
+          "provider": "codex_cli",
+          "model_selector": null,
+          "run_id": "T06_runtime_v1:codex:eval:retro-abortion"
+        },
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 230774,
+          "output_tokens": 7026,
+          "cache_read_input_tokens": 183936,
+          "cache_creation_input_tokens": null
+        },
+        "ledger_matches_response": true,
+        "trace_dir": "cache/eval_runtime/6bbd92fdfb4f87ea"
+      }
+    }
+  ],
+  "summary": {
+    "e2e": {
+      "union": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_motif_recall_medium_plus": 0.888888888888889,
+        "completed_only_motif_recall_medium_plus": 0.888888888888889,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "primary": {
+        "completed": 3,
+        "total_cases": 3,
+        "macro_motif_recall_medium_plus": 1.0,
+        "completed_only_motif_recall_medium_plus": 1.0,
+        "any_hit_cases": 3,
+        "all_hit_cases": 3
+      }
+    }
+  },
+  "artifact_writes": {
+    "native_model": 0,
+    "adapter": 3,
+    "not_written": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "pytest": {
+    "summary": "355 passed",
+    "seconds": 38.53
+  },
+  "counts": {
+    "design_cards": 9721,
+    "threat_cards": 155,
+    "critique_cards": 3,
+    "papers": 19,
+    "method_papers": 46014
+  },
+  "llm_usage_lines_before": 141,
+  "llm_usage_lines_after": 141,
+  "new_llm_inference_calls": 0,
+  "critique_max_chars": 500000,
+  "new_A_keyword_documents": 8668,
+  "new_A_metadata_JEL_documents": 9126,
+  "method_aggregate_parity_rows": 33,
+  "provenance_checks_passed": true,
+  "known_actual_model_never_inferred_from_selector": true,
+  "build_resume": {
+    "status": "unchanged",
+    "dry_run": false,
+    "counts": {
+      "design_cards": 9721,
+      "threat_cards": 155,
+      "critique_cards": 3,
+      "papers": 19,
+      "base_rates_threat": 3779,
+      "base_rates_method": 465
+    }
+  },
+  "installation_resume": [
+    "unchanged",
+    "unchanged"
+  ],
+  "doctor_ok": true,
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  },
+  "project_install_native_passed": true,
+  "runtime_tool_catalogues": {
+    "codex": 6,
+    "claude": 6
+  }
+}

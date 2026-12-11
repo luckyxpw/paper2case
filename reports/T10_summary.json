@@ -1,0 +1,468 @@
+{
+  "completed_at": "2026-11-16T12:17:32.352092+00:00",
+  "start_reference": "2026-11-16T17:34:53+08:00",
+  "start_reference_note": "reviewer-document commit through evaluation completion, including implementation and tests",
+  "wall_seconds_since_review_commit": 9759.352092,
+  "recorded_extraction_stage_wall_seconds": 7362.097,
+  "extraction_wall_measurement": "sum_of_recorded_design_and_threats_stage_stopwatches; not whole batch elapsed",
+  "eval_and_offline_postprocessing_wall_seconds": 740.963,
+  "before": {
+    "design_cards": 9721,
+    "threat_cards": 155,
+    "critique_cards": 3,
+    "papers": 19,
+    "base_rates_threat": 3779,
+    "base_rates_method": 465
+  },
+  "after": {
+    "design_cards": 9725,
+    "threat_cards": 469,
+    "critique_cards": 3,
+    "base_rates_threat": 8328,
+    "base_rates_method": 465,
+    "papers": 62
+  },
+  "added_paper_ids": [
+    "bertrand2004trustdid",
+    "dechaisemartin2020twfe",
+    "callaway2021multiperiod",
+    "sun2021eventstudy",
+    "borusyak2024eventstudy",
+    "roth2022pretest",
+    "rambachan2023paralleltrends",
+    "roth2023functionalform",
+    "callaway2024continuous",
+    "bound1995weakiv",
+    "lee2022tf",
+    "conley2012plausibly",
+    "young2022consistency",
+    "blandhol2022tslslate",
+    "mellon2024rain",
+    "kelly2019persistence",
+    "goldsmithpinkham2020bartik",
+    "borusyak2022shiftshare",
+    "adao2019shiftshare",
+    "jaeger2018immigration",
+    "borusyak2023nonrandom",
+    "cengiz2019minwage",
+    "bailey2015chc",
+    "hoynes2009foodstamps",
+    "benzarti2019vat",
+    "galiani2005water",
+    "finkelstein2007medicare",
+    "acemoglu2008medicare",
+    "nunn2011potato",
+    "acemoglu2004women",
+    "nunn2008slavetrades",
+    "nunn2014foodaid",
+    "card2009immigration",
+    "acemoglu2020robots",
+    "topalova2010india",
+    "autor2020politics",
+    "ashenfelter1985training",
+    "besley2000unnatural",
+    "heckman1989choosing",
+    "staiger1997weak",
+    "angrist2001search",
+    "moulton1990aggregate",
+    "nickell1981dynamic"
+  ],
+  "missing_pdfs": [
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "imbens1994late",
+      "title": "Identification and Estimation of Local Average Treatment Effects",
+      "pdf_path": "data/raw/pdfs/imbens1994late.pdf",
+      "resolved_path": "data/raw/pdfs/imbens1994late.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "santanna2020drdid",
+      "title": "Doubly Robust Difference-in-Differences Estimators",
+      "pdf_path": "data/raw/pdfs/santanna2020drdid.pdf",
+      "resolved_path": "data/raw/pdfs/santanna2020drdid.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "conley2011fewpolicy",
+      "title": "Inference with 'Difference in Differences' with a Small Number of Policy Changes",
+      "pdf_path": "data/raw/pdfs/conley2011fewpolicy.pdf",
+      "resolved_path": "data/raw/pdfs/conley2011fewpolicy.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "arkhangelsky2021sdid",
+      "title": "Synthetic Difference-in-Differences",
+      "pdf_path": "data/raw/pdfs/arkhangelsky2021sdid.pdf",
+      "resolved_path": "data/raw/pdfs/arkhangelsky2021sdid.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "butts2023spillover",
+      "title": "Difference-in-Differences Estimation with Spatial Spillovers",
+      "pdf_path": "data/raw/pdfs/butts2023spillover.pdf",
+      "resolved_path": "data/raw/pdfs/butts2023spillover.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "brodeur2020methods",
+      "title": "Methods Matter: P-Hacking and Publication Bias in Causal Analysis in Economics",
+      "pdf_path": "data/raw/pdfs/brodeur2020methods.pdf",
+      "resolved_path": "data/raw/pdfs/brodeur2020methods.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "jiang2017ivtruth",
+      "title": "Have Instrumental Variables Brought Us Closer to the Truth",
+      "pdf_path": "data/raw/pdfs/jiang2017ivtruth.pdf",
+      "resolved_path": "data/raw/pdfs/jiang2017ivtruth.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1_method_papers_draft.csv",
+      "paper_id": "frandsen2023judges",
+      "title": "Judging Judge Fixed Effects",
+      "pdf_path": "data/raw/pdfs/frandsen2023judges.pdf",
+      "resolved_path": "data/raw/pdfs/frandsen2023judges.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "dobkin2018hospital",
+      "title": "The Economic Consequences of Hospital Admissions",
+      "pdf_path": "data/raw/pdfs/dobkin2018hospital.pdf",
+      "resolved_path": "data/raw/pdfs/dobkin2018hospital.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "lovenheim2019bargaining",
+      "title": "The Long-Run Effects of Teacher Collective Bargaining",
+      "pdf_path": "data/raw/pdfs/lovenheim2019bargaining.pdf",
+      "resolved_path": "data/raw/pdfs/lovenheim2019bargaining.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "duflo2001inpres",
+      "title": "Schooling and Labor Market Consequences of School Construction in Indonesia: Evidence from an Unusual Policy Experiment",
+      "pdf_path": "data/raw/pdfs/duflo2001inpres.pdf",
+      "resolved_path": "data/raw/pdfs/duflo2001inpres.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "angrist1998kids",
+      "title": "Children and Their Parents' Labor Supply: Evidence from Exogenous Variation in Family Size",
+      "pdf_path": "data/raw/pdfs/angrist1998kids.pdf",
+      "resolved_path": "data/raw/pdfs/angrist1998kids.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "maestas2013disability",
+      "title": "Does Disability Insurance Receipt Discourage Work? Using Examiner Assignment to Estimate Causal Effects of SSDI Receipt",
+      "pdf_path": "data/raw/pdfs/maestas2013disability.pdf",
+      "resolved_path": "data/raw/pdfs/maestas2013disability.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "kovak2013trade",
+      "title": "Regional Effects of Trade Reform: What Is the Correct Measure of Liberalization?",
+      "pdf_path": "data/raw/pdfs/kovak2013trade.pdf",
+      "resolved_path": "data/raw/pdfs/kovak2013trade.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s3_applied_seed_draft.csv",
+      "paper_id": "dixcarneiro2017trade",
+      "title": "Trade Liberalization and Regional Dynamics",
+      "pdf_path": "data/raw/pdfs/dixcarneiro2017trade.pdf",
+      "resolved_path": "data/raw/pdfs/dixcarneiro2017trade.pdf",
+      "reason": "missing_file"
+    },
+    {
+      "source": "s1b_classic_methods_draft.csv",
+      "paper_id": "meyer1995natural",
+      "title": "Natural and Quasi-Experiments in Economics",
+      "pdf_path": "data/raw/pdfs/meyer1995natural.pdf",
+      "resolved_path": "data/raw/pdfs/meyer1995natural.pdf",
+      "reason": "missing_file"
+    }
+  ],
+  "provider_calls": {
+    "codex_cli": 148
+  },
+  "stage_calls": {
+    "design": 15,
+    "threats": 130,
+    "critique": 3
+  },
+  "errors": {
+    "CLIProcessError": 1
+  },
+  "tokens": {
+    "input_tokens": {
+      "sum": 7155785,
+      "reported_calls": 148
+    },
+    "output_tokens": {
+      "sum": 505305,
+      "reported_calls": 148
+    },
+    "cache_read_input_tokens": {
+      "sum": 681856,
+      "reported_calls": 148
+    }
+  },
+  "card_provider_counts": {
+    "design_cards": [
+      [
+        "claude_cli",
+        9
+      ],
+      [
+        "codex_cli",
+        14
+      ],
+      [
+        "external:ccie",
+        9702
+      ]
+    ],
+    "threat_cards": [
+      [
+        "codex_cli",
+        469
+      ]
+    ],
+    "critique_cards": [
+      [
+        "codex_cli",
+        3
+      ]
+    ]
+  },
+  "saved_card_provider_counts": {
+    "cards_design_self.parquet": {
+      "claude_cli": 9,
+      "codex_cli": 15
+    },
+    "cards_threat.parquet": {
+      "codex_cli": 479
+    },
+    "cards_threat_lowconf.parquet": {
+      "codex_cli": 324
+    },
+    "cards_critique.parquet": {
+      "codex_cli": 3
+    }
+  },
+  "e2e_comparison": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "T07_union": 0.5,
+      "T07_primary": 0.6,
+      "T10_union": 0.6666666666666666,
+      "T10_primary": 0.8,
+      "T10_tool_hits": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-WEAK"
+      ],
+      "T10_raw_hits": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-WEAK"
+      ],
+      "unsupported": [],
+      "eligible_b_cards": 23,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-WEAK"
+      ]
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "T07_union": 0.5,
+      "T07_primary": 1.0,
+      "T10_union": 1.0,
+      "T10_primary": 1.0,
+      "T10_tool_hits": [
+        "ANY-DYNAMICS",
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "T10_raw_hits": [
+        "ANY-DYNAMICS",
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "unsupported": [
+        "IV-SPATIAL"
+      ],
+      "eligible_b_cards": 43,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-FORBIDDEN",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-OLS-GAP",
+        "IV-WEAK"
+      ]
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "T07_union": 0.16666666666666666,
+      "T07_primary": 0.25,
+      "T10_union": 0.5,
+      "T10_primary": 0.75,
+      "T10_tool_hits": [
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "T10_raw_hits": [
+        "DID-CONCURRENT",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "unsupported": [
+        "ANY-SPILLOVER",
+        "DID-CONCURRENT",
+        "DID-CONTINUOUS",
+        "DID-TWFE-STAGGERED"
+      ],
+      "eligible_b_cards": 16,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DYNAMICS",
+        "DID-COMPOSITION",
+        "DID-CONTROL-CHOICE",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND",
+        "DID-SELECTION-TIMING",
+        "GEN-OTHER"
+      ]
+    }
+  ],
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6"
+  },
+  "approved_card_reuse_checks": {
+    "cards_design_self.parquet": {
+      "previous_cards": 9,
+      "changed_or_missing": [],
+      "unchanged": true
+    },
+    "cards_threat.parquet": {
+      "previous_cards": 155,
+      "changed_or_missing": [],
+      "unchanged": true
+    },
+    "cards_threat_lowconf.parquet": {
+      "previous_cards": 102,
+      "changed_or_missing": [],
+      "unchanged": true
+    },
+    "cards_critique.parquet": {
+      "previous_cards": 3,
+      "changed_or_missing": [],
+      "unchanged": true
+    }
+  },
+  "availability": [
+    {
+      "case_id": "retro-institutions",
+      "eligible_b_cards": 23,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-WEAK"
+      ],
+      "union_availability_ceiling": 0.6666666666666666,
+      "primary_availability_ceiling": 0.8
+    },
+    {
+      "case_id": "retro-rainfall",
+      "eligible_b_cards": 43,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-FORBIDDEN",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-OLS-GAP",
+        "IV-WEAK"
+      ],
+      "union_availability_ceiling": 1.0,
+      "primary_availability_ceiling": 1.0
+    },
+    {
+      "case_id": "retro-abortion",
+      "eligible_b_cards": 16,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DYNAMICS",
+        "DID-COMPOSITION",
+        "DID-CONTROL-CHOICE",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND",
+        "DID-SELECTION-TIMING",
+        "GEN-OTHER"
+      ],
+      "union_availability_ceiling": 0.6666666666666666,
+      "primary_availability_ceiling": 0.75
+    }
+  ],
+  "protected_unchanged": true,
+  "claude_e2e": "未测（用户决定）",
+  "tests": {
+    "exit_code": 0,
+    "wall_seconds": 140.79,
+    "summary": "425 passed in 136.57s (0:02:16)"
+  }
+}

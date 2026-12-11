@@ -1,0 +1,291 @@
+# Paper2Case 诊断模板清单 v1（Stata）
+# 由人类维护；Codex 按此实现 do-file 模板（templates/stata/<id>.do），不得增删条目，如需调整写进报告。
+# 字段：
+#   id, design, priority(core|optional), kind(main|diagnostic), motifs（覆盖的 taxonomy 母题）,
+#   roles（plan.roles 中必需的角色）, packages（Stata 包；安装来源由 Codex 核实后写入 00_setup.do）,
+#   rule_tests（可选：pass_rule 的判定只回填这些母题的状态；缺省=motifs）, handled_by_estimator（可选：当本模板是 main 时，这些母题状态记为“已用稳健估计量/设定处理”，不由 pass_rule 判定）,
+#   method（模板要做什么）, params_required（可选：渲染前必须由 plan 提供的参数）, outputs（写入 results/<id>.csv 的 stat 名）, pass_rule（由 Python 判定；null 表示只报告不判定）
+# 统一约定：每个模板开头 `version 17`，结尾用 postfile 写 results/<id>.csv；聚类变量默认用 roles.cluster。
+version: 1
+
+diagnostics:
+  # ======================= DID =======================
+  - id: did_twfe
+    design: DID
+    priority: core
+    kind: main
+    motifs: []
+    roles: [unit, time, outcome, treat, cluster]
+    packages: [reghdfe, ftools]
+    method: 基准 TWFE：reghdfe y treat_post, absorb(unit time) vce(cluster cluster)。仅作对照基准；交错处理时不作为主结果。
+    outputs: [beta, se, p, n, n_clusters]
+    pass_rule: null
+
+  - id: did_cs
+    design: DID
+    priority: core
+    kind: main
+    motifs: [DID-TWFE-STAGGERED, DID-PT-TREND, DID-ANTICIPATION]
+    rule_tests: [DID-PT-TREND, DID-ANTICIPATION]
+    handled_by_estimator: [DID-TWFE-STAGGERED]
+    roles: [unit, time, outcome, first_treat, cluster]
+    packages: [csdid, drdid]
+    method: Callaway-Sant'Anna（csdid，never-treated 或 not-yet-treated 由 params.control_group 指定），输出简单加权 ATT 与事件研究（estat event）；同时计算处理前系数的联合检验。
+    outputs: [att, att_se, att_p, pretrend_joint_p, es_coef_by_e]
+    pass_rule: "pretrend_joint_p >= 0.10"
+
+  - id: did_bjs
+    design: DID
+    priority: core
+    kind: diagnostic
+    motifs: [DID-TWFE-STAGGERED, DID-PT-PRETEST]
+    rule_tests: [DID-PT-TREND, DID-PT-PRETEST]
+    handled_by_estimator: [DID-TWFE-STAGGERED]
+    roles: [unit, time, outcome, first_treat, cluster]
+    packages: [did_imputation]
+    method: Borusyak-Jaravel-Spiess 插补估计量，horizons 与 pretrends 由 params 指定；与 did_cs 的 ATT 做对比。
+    outputs: [att, att_se, pretrend_joint_p]
+    pass_rule: "pretrend_joint_p >= 0.10"
+
+  - id: did_bacon
+    design: DID
+    priority: core
+    kind: diagnostic
+    motifs: [DID-TWFE-STAGGERED]
+    rule_tests: [DID-TWFE-STAGGERED]
+    handled_by_estimator: []
+    roles: [unit, time, outcome, treat]
+    packages: [bacondecomp]
+    method: Goodman-Bacon 分解（要求平衡面板，不平衡时报告并跳过）；输出“已处理组作对照”的 2x2 权重之和。
+    outputs: [weight_late_vs_early, twfe_beta]
+    pass_rule: "weight_late_vs_early <= 0.20"
+
+  - id: did_sunab
+    design: DID
+    priority: optional
+    kind: diagnostic
+    motifs: [DID-ES-CONTAMINATION]
+    rule_tests: []
+    handled_by_estimator: [DID-ES-CONTAMINATION]
+    roles: [unit, time, outcome, first_treat, cluster]
+    packages: [eventstudyinteract, avar, reghdfe]
+    method: Sun-Abraham 交互加权事件研究，与普通动态 TWFE 的系数对比。
+    outputs: [es_coef_by_e, max_abs_diff_vs_twfe]
+    pass_rule: null
+
+  - id: did_honest
+    design: DID
+    priority: core
+    kind: diagnostic
+    motifs: [DID-PT-TREND, DID-PT-PRETEST]
+    rule_tests: [DID-PT-TREND, DID-PT-PRETEST]
+    handled_by_estimator: []
+    roles: [unit, time, outcome, first_treat, cluster]
+    packages: [honestdid]
+    method: 基于事件研究系数与协方差矩阵（来自 did_cs 或动态 TWFE）的 HonestDiD 敏感性分析，relative magnitudes（Mbar 网格 0–2）；输出结论不再显著的临界 Mbar（breakdown）。
+    outputs: [breakdown_mbar, ci_lo_mbar1, ci_hi_mbar1]
+    pass_rule: "breakdown_mbar >= 1"
+
+  - id: did_placebo_time
+    design: DID
+    priority: core
+    kind: diagnostic
+    motifs: [DID-PT-TREND, DID-CONCURRENT]
+    roles: [unit, time, outcome, first_treat, cluster]
+    packages: [reghdfe, ftools]
+    method: 仅用处理前样本，把处理时点提前 params.shift 期（默认 2）做安慰剂 DID。
+    outputs: [placebo_beta, placebo_p]
+    pass_rule: "placebo_p >= 0.10"
+
+  - id: did_placebo_outcome
+    design: DID
+    priority: optional
+    kind: diagnostic
+    motifs: [DID-CONCURRENT]
+    roles: [unit, time, first_treat, cluster]
+    packages: [reghdfe, ftools]
+    method: 对用户在 params.placebo_outcomes 中指定的、理论上不应受影响的结果做同一设定。
+    outputs: [placebo_beta, placebo_p]
+    pass_rule: "placebo_p >= 0.10"
+
+  - id: did_wildboot
+    design: DID
+    priority: core
+    kind: diagnostic
+    motifs: [DID-INFERENCE]
+    roles: [unit, time, outcome, treat, cluster]
+    packages: [boottest, reghdfe, ftools]
+    method: 簇数 < 50 时，对 TWFE 主系数做 wild cluster bootstrap（Webb 权重，B=9999）；同时报告簇数。
+    outputs: [n_clusters, p_conventional, p_wild]
+    pass_rule: "p_wild <= 0.10 or n_clusters >= 50"
+
+  - id: did_functional_form
+    design: DID
+    priority: optional
+    kind: diagnostic
+    motifs: [DID-FUNCTIONAL-FORM]
+    roles: [unit, time, outcome, treat, cluster]
+    packages: [ppmlhdfe, reghdfe, ftools]
+    method: 水平值、log(y+1)（仅作提示）与 PPML 三种设定的方向和显著性对比。
+    outputs: [beta_level, beta_log, beta_ppml, sign_consistent]
+    pass_rule: "sign_consistent == 1"
+
+  - id: did_composition
+    design: DID
+    priority: optional
+    kind: diagnostic
+    motifs: [DID-COMPOSITION]
+    roles: [unit, time, treat, cluster]
+    packages: [reghdfe, ftools]
+    method: 以单元-期观测数（或 params.composition_vars 中的预定协变量）为结果做 DID，检验处理是否改变样本构成。
+    outputs: [beta, p]
+    pass_rule: "p >= 0.10"
+
+  # ======================= IV =======================
+  - id: iv_2sls
+    design: IV
+    priority: core
+    kind: main
+    motifs: [IV-WEAK]
+    roles: [outcome, endog, instrument, cluster]
+    packages: [ivreghdfe, ivreg2, ranktest, reghdfe, ftools]
+    method: 2SLS（ivreghdfe，absorb 与控制变量由 params 指定），同时输出 OLS、第一阶段、简化式与 Kleibergen-Paap F。
+    outputs: [beta_2sls, se_2sls, beta_ols, fs_coef, kp_f, rf_coef]
+    pass_rule: null
+
+  - id: iv_effective_f
+    design: IV
+    priority: core
+    kind: diagnostic
+    motifs: [IV-WEAK]
+    roles: [outcome, endog, instrument, cluster]
+    packages: [weakivtest, ivreg2, ranktest]
+    method: Montiel Olea-Pflueger 有效 F 及其 5%/τ=10% 临界值（单内生变量）。
+    outputs: [eff_f, crit_tau10]
+    pass_rule: "eff_f >= crit_tau10"
+
+  - id: iv_ar
+    design: IV
+    priority: core
+    kind: diagnostic
+    motifs: [IV-WEAK]
+    roles: [outcome, endog, instrument, cluster]
+    packages: [weakiv, ivreg2, ranktest, avar]
+    method: Anderson-Rubin 弱识别稳健检验与置信集（聚类稳健）。
+    outputs: [ar_p, ar_ci_lo, ar_ci_hi, ar_ci_bounded]
+    pass_rule: "ar_p <= 0.10 and ar_ci_bounded == 1"
+
+  - id: iv_balance
+    design: IV
+    priority: core
+    kind: diagnostic
+    motifs: [IV-INDEPENDENCE]
+    roles: [instrument, cluster]
+    packages: [reghdfe, ftools]
+    method: 把 params.predetermined_vars 中的每个处理前变量对工具回归（与主设定相同的固定效应），并做联合检验。
+    outputs: [joint_p, n_vars, n_sig_10pct]
+    pass_rule: "joint_p >= 0.10"
+
+  - id: iv_plausexog
+    design: IV
+    priority: core
+    kind: diagnostic
+    motifs: [IV-EXCLUSION, IV-REUSED]
+    roles: [outcome, endog, instrument]
+    packages: [plausexog]
+    method: Conley-Hansen-Rossi 的 UCI 方法；直接效应 γ 的区间设为 ±params.delta × |简化式系数|（默认 delta 网格 0.1/0.25/0.5），输出 β 区间仍不含 0 的最大 delta。
+    outputs: [max_delta_excluding_zero]
+    pass_rule: "max_delta_excluding_zero >= 0.25"
+
+  - id: iv_zero_fs
+    design: IV
+    priority: optional
+    kind: diagnostic
+    motifs: [IV-EXCLUSION]
+    roles: [outcome, instrument]
+    packages: [reghdfe, ftools]
+    method: 在用户指定的“第一阶段应为零”的子样本（params.zero_fs_condition）中做简化式，并先确认第一阶段确实接近 0。
+    outputs: [fs_coef_sub, rf_coef_sub, rf_p_sub]
+    pass_rule: "rf_p_sub >= 0.10"
+
+  - id: iv_jackknife
+    design: IV
+    priority: optional
+    kind: diagnostic
+    motifs: [IV-INFERENCE-LEVERAGE]
+    roles: [outcome, endog, instrument, cluster]
+    packages: [ivreghdfe, ivreg2, ranktest]
+    method: 逐个剔除簇重估 2SLS，报告系数的最小值、最大值，以及符号或显著性翻转的次数。
+    outputs: [beta_min, beta_max, n_sign_flip, n_sig_loss]
+    pass_rule: "n_sign_flip == 0"
+
+  - id: iv_spatial_se
+    design: IV
+    priority: optional
+    kind: diagnostic
+    motifs: [IV-SPATIAL]
+    roles: [outcome, endog, instrument]
+    packages: [acreg]
+    method: Conley 空间 HAC 标准误（需要 params.lat、params.lon、params.cutoff_km），与聚类标准误对比。
+    outputs: [se_cluster, se_conley, p_conley]
+    pass_rule: "p_conley <= 0.10"
+
+  # ======================= SSIV =======================
+  - id: ssiv_rotemberg
+    design: SSIV
+    priority: core
+    kind: diagnostic
+    motifs: [SSIV-SHARES]
+    roles: [unit, time, outcome, endog, shares_file, shocks_file]
+    packages: [bartik_weight]
+    method: Goldsmith-Pinkham-Sorkin-Swift 的 Rotemberg 权重；列出权重前 5 的行业，并输出前 5 权重之和、负权重之和。
+    outputs: [top5_weight_sum, neg_weight_sum, top5_list]
+    pass_rule: null
+
+  - id: ssiv_shock_level
+    design: SSIV
+    priority: core
+    kind: main
+    motifs: [SSIV-SHOCKS, SSIV-INCOMPLETE-SHARES, SSIV-INFERENCE]
+    rule_tests: [SSIV-SHOCKS]
+    handled_by_estimator: [SSIV-INFERENCE, SSIV-INCOMPLETE-SHARES]
+    roles: [unit, outcome, endog, shares_file, shocks_file]
+    packages: [ssaggregate, ivreghdfe, ivreg2, ranktest]
+    params_required: [shock_period, industry_id, share_var, shock_var]   # v1 仅支持单一冲击时期 + 数值型行业 ID；冲击需近似独立
+    method: BHJ 冲击层面等价回归：先 ssaggregate 聚合到冲击层面，再在冲击层面做 IV（控制份额和）；输出有效冲击数（1/HHI）和冲击层面的第一阶段 F。冲击层面的标准误即与 AKM 一致的推断。
+    outputs: [beta, se, eff_n_shocks, fs_f]
+    pass_rule: "eff_n_shocks >= 20"
+
+  - id: ssiv_shock_balance
+    design: SSIV
+    priority: core
+    kind: diagnostic
+    motifs: [SSIV-SHOCKS]
+    roles: [shares_file, shocks_file]
+    packages: [ssaggregate, reghdfe, ftools]
+    method: 冲击层面平衡检验：把聚合后的处理前特征对冲击回归，并做联合检验。
+    outputs: [joint_p]
+    pass_rule: "joint_p >= 0.10"
+
+  - id: ssiv_pretrend
+    design: SSIV
+    priority: core
+    kind: diagnostic
+    motifs: [SSIV-SHARES, SSIV-DYNAMICS]
+    roles: [unit, time, outcome, shares_file, shocks_file]
+    packages: [reghdfe, ftools]
+    method: 以处理前时期的结果变化为因变量，对 shift-share 工具回归（同一设定）。
+    params_required: [pre_period, exposure_period, cluster]   # pre_period 必须严格早于 exposure_period
+    outputs: [pre_coef, pre_p]
+    pass_rule: "pre_p >= 0.10"
+
+  - id: ssiv_leave_one_out
+    design: SSIV
+    priority: optional
+    kind: diagnostic
+    motifs: [SSIV-MECHANICAL]
+    roles: [unit, outcome, endog, shares_file, shocks_file]
+    packages: [ivreghdfe, ivreg2, ranktest]
+    method: 用留一法（剔除本地区自身贡献）重新构造冲击，然后重估。
+    outputs: [beta_loo, beta_baseline, rel_diff]
+    pass_rule: "rel_diff <= 0.25"

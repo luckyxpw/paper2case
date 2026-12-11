@@ -1,0 +1,591 @@
+[
+  {
+    "case_id": "retro-institutions",
+    "condition": "reviewed_as_is",
+    "top10_T10": [
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:bound1995weakiv:IV-EXCLUSION:2",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1",
+      "T:staiger1997weak:IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "top10_T10b": [
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:3",
+      "T:angrist1998kids:IV-EXCLUSION:1",
+      "T:bound1995weakiv:IV-EXCLUSION:2",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1"
+    ],
+    "entered": [
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:3",
+      "T:angrist1998kids:IV-EXCLUSION:1"
+    ],
+    "exited": [
+      "T:staiger1997weak:IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "union_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "union_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "primary_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "primary_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "T10b_paper_motif_duplicates": {
+      "angrist1991qob/IV-EXCLUSION": 3,
+      "angrist1998kids/ANY-DATA-ERROR": 2
+    }
+  },
+  {
+    "case_id": "retro-institutions",
+    "condition": "reviewed_no_motifs",
+    "top10_T10": [
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "top10_T10b": [
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION",
+      "T:angrist1998kids:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:3",
+      "T:angrist1998kids:ANY-DYNAMICS:1"
+    ],
+    "entered": [
+      "T:angrist1998kids:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:3",
+      "T:angrist1998kids:ANY-DYNAMICS:1"
+    ],
+    "exited": [],
+    "union_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "union_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "primary_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "primary_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "T10b_paper_motif_duplicates": {
+      "angrist1991qob/IV-EXCLUSION": 3,
+      "angrist1998kids/ANY-DATA-ERROR": 2
+    }
+  },
+  {
+    "case_id": "retro-institutions",
+    "condition": "automatic_as_is",
+    "top10_T10": [
+      "T:staiger1997weak:IV-WEAK:4",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1",
+      "T:besley2000unnatural:ANY-BAD-CONTROLS",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:bound1995weakiv:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "top10_T10b": [
+      "T:staiger1997weak:IV-WEAK:4",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1",
+      "T:levitt1997police:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:IV-EXCLUSION:1",
+      "T:levitt1997police:IV-WEAK:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1998kids:IV-INDEPENDENCE:2"
+    ],
+    "entered": [
+      "T:levitt1997police:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:IV-EXCLUSION:1",
+      "T:levitt1997police:IV-WEAK:1",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:angrist1998kids:IV-INDEPENDENCE:2"
+    ],
+    "exited": [
+      "T:besley2000unnatural:ANY-BAD-CONTROLS",
+      "T:bound1995weakiv:IV-EXCLUSION:2",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "union_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-WEAK"
+    ],
+    "union_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-WEAK"
+    ],
+    "primary_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-WEAK"
+    ],
+    "primary_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-WEAK"
+    ],
+    "T10b_paper_motif_duplicates": {}
+  },
+  {
+    "case_id": "retro-institutions",
+    "condition": "automatic_no_motifs",
+    "top10_T10": [
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "top10_T10b": [
+      "T:levitt1997police:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:IV-EXCLUSION:1",
+      "T:levitt1997police:IV-WEAK:1",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:levitt1997police:GEN-OTHER:1",
+      "T:angrist1998kids:IV-LATE-INTERPRETATION",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:angrist1998kids:ANY-DYNAMICS:1"
+    ],
+    "entered": [
+      "T:levitt1997police:ANY-BAD-CONTROLS",
+      "T:angrist1998kids:IV-EXCLUSION:1",
+      "T:levitt1997police:IV-WEAK:1",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+      "T:angrist1998kids:ANY-DATA-ERROR:1",
+      "T:levitt1997police:GEN-OTHER:1",
+      "T:angrist1998kids:IV-LATE-INTERPRETATION",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:angrist1998kids:ANY-DYNAMICS:1"
+    ],
+    "exited": [
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "union_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "union_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-WEAK"
+    ],
+    "primary_hits_before": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "primary_hits_after": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-WEAK"
+    ],
+    "T10b_paper_motif_duplicates": {}
+  },
+  {
+    "case_id": "retro-rainfall",
+    "condition": "reviewed_as_is",
+    "top10_T10": [
+      "T:angrist2001search:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:staiger1997weak:IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2"
+    ],
+    "top10_T10b": [
+      "T:angrist2001search:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:acemoglu2004women:IV-EXCLUSION",
+      "T:imbens1994late:IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1998kids:IV-EXCLUSION:1"
+    ],
+    "entered": [
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:acemoglu2004women:IV-EXCLUSION",
+      "T:imbens1994late:IV-EXCLUSION",
+      "T:angrist1998kids:IV-EXCLUSION:1"
+    ],
+    "exited": [
+      "T:staiger1997weak:IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:1",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2"
+    ],
+    "union_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "union_hits_after": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "primary_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "primary_hits_after": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "T10b_paper_motif_duplicates": {
+      "acemoglu2001institutions/IV-EXCLUSION": 2,
+      "angrist1991qob/IV-EXCLUSION": 2
+    }
+  },
+  {
+    "case_id": "retro-rainfall",
+    "condition": "reviewed_no_motifs",
+    "top10_T10": [
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:1"
+    ],
+    "top10_T10b": [
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2004women:IV-INDEPENDENCE:4",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:acemoglu2004women:IV-EXCLUSION",
+      "T:levitt1997police:IV-WEAK:2"
+    ],
+    "entered": [
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2004women:IV-INDEPENDENCE:4",
+      "T:levitt1997police:IV-EXCLUSION",
+      "T:acemoglu2004women:IV-EXCLUSION",
+      "T:levitt1997police:IV-WEAK:2"
+    ],
+    "exited": [
+      "T:angrist1991qob:IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:1"
+    ],
+    "union_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "union_hits_after": [],
+    "primary_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "primary_hits_after": [],
+    "T10b_paper_motif_duplicates": {
+      "acemoglu2004women/IV-INDEPENDENCE": 2,
+      "acemoglu2001institutions/IV-EXCLUSION": 2
+    }
+  },
+  {
+    "case_id": "retro-rainfall",
+    "condition": "automatic_as_is",
+    "top10_T10": [
+      "T:bound1995weakiv:IV-INDEPENDENCE:1",
+      "T:angrist2001search:IV-INDEPENDENCE:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "top10_T10b": [
+      "T:bound1995weakiv:IV-INDEPENDENCE:1",
+      "T:angrist2001search:IV-INDEPENDENCE:2",
+      "T:levitt1997police:IV-WEAK:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2004women:IV-WEAK",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2004women:IV-EXCLUSION"
+    ],
+    "entered": [
+      "T:levitt1997police:IV-WEAK:2",
+      "T:acemoglu2004women:IV-WEAK",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2004women:IV-EXCLUSION"
+    ],
+    "exited": [
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION"
+    ],
+    "union_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "union_hits_after": [],
+    "primary_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "primary_hits_after": [],
+    "T10b_paper_motif_duplicates": {
+      "acemoglu2001institutions/IV-EXCLUSION": 2
+    }
+  },
+  {
+    "case_id": "retro-rainfall",
+    "condition": "automatic_no_motifs",
+    "top10_T10": [
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1"
+    ],
+    "top10_T10b": [
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+      "T:levitt1997police:IV-WEAK:2",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+      "T:acemoglu2004women:IV-WEAK",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3",
+      "T:angrist1991qob:IV-EXCLUSION:2",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2004women:IV-EXCLUSION"
+    ],
+    "entered": [
+      "T:levitt1997police:IV-WEAK:2",
+      "T:acemoglu2004women:IV-WEAK",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3",
+      "T:acemoglu2004women:IV-EXCLUSION"
+    ],
+    "exited": [
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+      "T:angrist1991qob:IV-EXCLUSION:3",
+      "T:angrist1991qob:ANY-DATA-ERROR:2",
+      "T:acemoglu2001institutions:IV-WEAK:1",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1"
+    ],
+    "union_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "union_hits_after": [],
+    "primary_hits_before": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "primary_hits_after": [],
+    "T10b_paper_motif_duplicates": {
+      "acemoglu2001institutions/IV-EXCLUSION": 2
+    }
+  },
+  {
+    "case_id": "retro-abortion",
+    "condition": "reviewed_as_is",
+    "top10_T10": [
+      "T:ashenfelter1985training:DID-PT-TREND",
+      "T:ashenfelter1985training:DID-SELECTION-TIMING",
+      "T:besley2000unnatural:DID-CONTROL-CHOICE",
+      "T:besley2000unnatural:DID-PT-TREND",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+      "T:heckman1989choosing:DID-PT-TREND:1"
+    ],
+    "top10_T10b": [
+      "T:ashenfelter1985training:DID-PT-TREND",
+      "T:ashenfelter1985training:DID-SELECTION-TIMING",
+      "T:besley2000unnatural:DID-CONTROL-CHOICE",
+      "T:besley2000unnatural:DID-PT-TREND",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+      "T:heckman1989choosing:DID-PT-TREND:1",
+      "T:meyer1995natural:ANY-SPILLOVER",
+      "T:meyer1995natural:DID-CONCURRENT:1",
+      "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+      "T:meyer1995natural:DID-PT-TREND:2"
+    ],
+    "entered": [
+      "T:meyer1995natural:ANY-SPILLOVER",
+      "T:meyer1995natural:DID-CONCURRENT:1",
+      "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+      "T:meyer1995natural:DID-PT-TREND:2"
+    ],
+    "exited": [],
+    "union_hits_before": [
+      "DID-PT-TREND"
+    ],
+    "union_hits_after": [
+      "DID-CONCURRENT",
+      "DID-PT-TREND"
+    ],
+    "primary_hits_before": [
+      "DID-PT-TREND"
+    ],
+    "primary_hits_after": [
+      "DID-PT-TREND"
+    ],
+    "T10b_paper_motif_duplicates": {}
+  },
+  {
+    "case_id": "retro-abortion",
+    "condition": "reviewed_no_motifs",
+    "top10_T10": [],
+    "top10_T10b": [],
+    "entered": [],
+    "exited": [],
+    "union_hits_before": [],
+    "union_hits_after": [],
+    "primary_hits_before": [],
+    "primary_hits_after": [],
+    "T10b_paper_motif_duplicates": {}
+  },
+  {
+    "case_id": "retro-abortion",
+    "condition": "automatic_as_is",
+    "top10_T10": [
+      "T:besley2000unnatural:DID-PT-TREND",
+      "T:besley2000unnatural:ANY-BAD-CONTROLS",
+      "T:besley2000unnatural:DID-CONTROL-CHOICE",
+      "T:heckman1989choosing:DID-PT-TREND:1",
+      "T:ashenfelter1985training:DID-MEASUREMENT",
+      "T:ashenfelter1985training:DID-PT-TREND",
+      "T:heckman1989choosing:ANY-DYNAMICS",
+      "T:besley2000unnatural:DID-COMPOSITION",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+      "T:heckman1989choosing:DID-MEASUREMENT"
+    ],
+    "top10_T10b": [
+      "T:besley2000unnatural:DID-PT-TREND",
+      "T:besley2000unnatural:ANY-BAD-CONTROLS",
+      "T:besley2000unnatural:DID-CONTROL-CHOICE",
+      "T:heckman1989choosing:DID-PT-TREND:1",
+      "T:meyer1995natural:DID-PT-TREND:2",
+      "T:meyer1995natural:DID-COMPOSITION",
+      "T:ashenfelter1985training:DID-MEASUREMENT",
+      "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+      "T:ashenfelter1985training:DID-PT-TREND",
+      "T:meyer1995natural:ANY-SPILLOVER"
+    ],
+    "entered": [
+      "T:meyer1995natural:DID-PT-TREND:2",
+      "T:meyer1995natural:DID-COMPOSITION",
+      "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+      "T:meyer1995natural:ANY-SPILLOVER"
+    ],
+    "exited": [
+      "T:heckman1989choosing:ANY-DYNAMICS",
+      "T:besley2000unnatural:DID-COMPOSITION",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+      "T:heckman1989choosing:DID-MEASUREMENT"
+    ],
+    "union_hits_before": [
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ],
+    "union_hits_after": [
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ],
+    "primary_hits_before": [
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ],
+    "primary_hits_after": [
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ],
+    "T10b_paper_motif_duplicates": {}
+  },
+  {
+    "case_id": "retro-abortion",
+    "condition": "automatic_no_motifs",
+    "top10_T10": [],
+    "top10_T10b": [],
+    "entered": [],
+    "exited": [],
+    "union_hits_before": [],
+    "union_hits_after": [],
+    "primary_hits_before": [],
+    "primary_hits_after": [],
+    "T10b_paper_motif_duplicates": {}
+  }
+]

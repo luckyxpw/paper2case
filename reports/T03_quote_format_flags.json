@@ -1,0 +1,194 @@
+{
+  "raw": [
+    {
+      "source_paper_id": "roth2023trending",
+      "run_index": 0,
+      "included": true,
+      "quote": "Another important and often hidden assumption required for identification of τ2 is the no-anticipation assumption,\nwhich states that the treatment has no causal effect prior to its implementation.",
+      "cited_page": 5,
+      "matched_page": 5,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 0,
+      "motif_id": "DID-ANTICIPATION"
+    },
+    {
+      "source_paper_id": "roth2023trending",
+      "run_index": 0,
+      "included": true,
+      "quote": "The variance σ 2 is consistently estimable using standard clustering methods\nthat allow for arbitrary serial correlation at the unit level (Liang and Zeger, 1986; Arellano, 1987; Wooldridge, 2003;\nBertrand et  al., 2004).",
+      "cited_page": 6,
+      "matched_page": 6,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 16,
+      "motif_id": "DID-INFERENCE"
+    },
+    {
+      "source_paper_id": "roth2023trending",
+      "run_index": 1,
+      "included": true,
+      "quote": "Another important and often hidden assumption required for identification of τ2 is the no-anticipation assumption, which states that the treatment has no causal effect prior to its implementation.",
+      "cited_page": 5,
+      "matched_page": 5,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 2,
+      "motif_id": "DID-ANTICIPATION"
+    },
+    {
+      "source_paper_id": "roth2023trending",
+      "run_index": 2,
+      "included": true,
+      "quote": "Another important and often hidden assumption required for identification of τ2 is the no-anticipation assumption, which states that the treatment has no causal effect prior to its implementation.",
+      "cited_page": 5,
+      "matched_page": 5,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 2,
+      "motif_id": "DID-ANTICIPATION"
+    },
+    {
+      "source_paper_id": "andrews2019weakiv",
+      "run_index": 1,
+      "included": true,
+      "quote": "Hence, we may reject that\nπ = 0 even when conventional inference procedures are unreliable. To overcome this is-\nsue, we need formal procedures for detecting weak instruments, rather than tests for total\nnon-identiﬁcation.",
+      "cited_page": 11,
+      "matched_page": 11,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 1,
+      "motif_id": "IV-WEAK"
+    },
+    {
+      "source_paper_id": "andrews2019weakiv",
+      "run_index": 2,
+      "included": true,
+      "quote": "Hence, we may reject that π = 0 even when conventional inference procedures are unreliable.",
+      "cited_page": 11,
+      "matched_page": 11,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 1,
+      "motif_id": "IV-WEAK"
+    },
+    {
+      "source_paper_id": "andrews2019weakiv",
+      "run_index": 2,
+      "included": true,
+      "quote": "To improve the power of the projection method without assuming the nuisance parameter β2 is strongly identiﬁed, Chaudhuri & Zivot (2011) propose a modiﬁed projection approach which chooses the initial conﬁdence set CSβ to ensure improved performance for",
+      "cited_page": 22,
+      "matched_page": 22,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 5,
+      "motif_id": "GEN-OTHER"
+    },
+    {
+      "source_paper_id": "borusyak2025ssguide",
+      "run_index": 0,
+      "included": true,
+      "quote": "Because individual share instruments may not be very strong, it is also useful to check the sensitivity of the  estimates to alternative combinations of multiple share                    β instruments.",
+      "cited_page": 20,
+      "matched_page": 20,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 7,
+      "motif_id": "IV-WEAK"
+    },
+    {
+      "source_paper_id": "borusyak2025ssguide",
+      "run_index": 1,
+      "included": true,
+      "quote": "Because individual share instruments may not be very strong, it is also useful to check the sensitivity of the  estimates to alternative combinations of multiple share                    β instruments.",
+      "cited_page": 20,
+      "matched_page": 20,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 10,
+      "motif_id": "IV-WEAK"
+    },
+    {
+      "source_paper_id": "borusyak2025ssguide",
+      "run_index": 2,
+      "included": true,
+      "quote": "Because individual share instruments may not be very strong, it is also useful to\ncheck the sensitivity of the  estimates to alternative combinations of multiple share                    β\ninstruments.",
+      "cited_page": 20,
+      "matched_page": 20,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 10,
+      "motif_id": "IV-WEAK"
+    },
+    {
+      "source_paper_id": "acemoglu2001institutions",
+      "run_index": 0,
+      "included": true,
+      "quote": "For example, if Europeans were more\nlikely to migrate to places with better resources and soil quality, and if resources and soil\nquality still had an eﬀect on income, there would be a correlation between Si and εi. This\nwould make European migration patterns an invalid instrument for current institutions.",
+      "cited_page": 21,
+      "matched_page": 21,
+      "score": 100.0,
+      "verified": true,
+      "threat_index": 4,
+      "motif_id": "IV-INDEPENDENCE"
+    }
+  ],
+  "selected": [
+    {
+      "card_id": "T:borusyak2025ssguide:IV-WEAK",
+      "source_paper_id": "borusyak2025ssguide",
+      "quote": "Because individual share instruments may not be very strong, it is also useful to check the sensitivity of the  estimates to alternative combinations of multiple share                    β instruments.",
+      "page": 20,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:roth2023trending:DID-ANTICIPATION:2",
+      "source_paper_id": "roth2023trending",
+      "quote": "Another important and often hidden assumption required for identification of τ2 is the no-anticipation assumption, which states that the treatment has no causal effect prior to its implementation.",
+      "page": 5,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:acemoglu2001institutions:IV-INDEPENDENCE:1",
+      "source_paper_id": "acemoglu2001institutions",
+      "quote": "For example, if Europeans were more\nlikely to migrate to places with better resources and soil quality, and if resources and soil\nquality still had an eﬀect on income, there would be a correlation between Si and εi. This\nwould make European migration patterns an invalid instrument for current institutions.",
+      "page": 21,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:andrews2019weakiv:GEN-OTHER:7",
+      "source_paper_id": "andrews2019weakiv",
+      "quote": "To improve the power of the projection method without assuming the nuisance parameter β2 is strongly identiﬁed, Chaudhuri & Zivot (2011) propose a modiﬁed projection approach which chooses the initial conﬁdence set CSβ to ensure improved performance for",
+      "page": 22,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:andrews2019weakiv:IV-WEAK:3",
+      "source_paper_id": "andrews2019weakiv",
+      "quote": "Hence, we may reject that π = 0 even when conventional inference procedures are unreliable.",
+      "page": 11,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:roth2023trending:DID-ANTICIPATION:1",
+      "source_paper_id": "roth2023trending",
+      "quote": "Another important and often hidden assumption required for identification of τ2 is the no-anticipation assumption,\nwhich states that the treatment has no causal effect prior to its implementation.",
+      "page": 5,
+      "verified": true,
+      "origin": "paper_text"
+    },
+    {
+      "card_id": "T:roth2023trending:DID-INFERENCE:2",
+      "source_paper_id": "roth2023trending",
+      "quote": "The variance σ 2 is consistently estimable using standard clustering methods\nthat allow for arbitrary serial correlation at the unit level (Liang and Zeger, 1986; Arellano, 1987; Wooldridge, 2003;\nBertrand et  al., 2004).",
+      "page": 6,
+      "verified": true,
+      "origin": "paper_text"
+    }
+  ]
+}

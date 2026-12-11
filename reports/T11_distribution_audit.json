@@ -1,0 +1,545 @@
+{
+  "quote_method": "len(quote) in Unicode code points, including spaces/newlines; gross occurrences across all four shipped card files; source-paper attribution uses provenance; unique counts deduplicate exact strings per source",
+  "quotes": {
+    "characters": 475534,
+    "occurrences": 2578,
+    "papers": 74,
+    "max_per_paper": {
+      "paper_id": "acemoglu2008medicare",
+      "stored_characters": 16008,
+      "unique_quote_characters": 12493,
+      "largest_quote_characters": 359
+    },
+    "origins": {
+      "paper_text": 2578
+    },
+    "by_file": {
+      "cards_design_self.parquet": {
+        "cards": 32,
+        "quotes": 304,
+        "characters": 53833,
+        "sha256": "77ebc9c2dcbdfa5314b97f13be4adc2edcdf3411d65473c8612c74f0b2ca3916"
+      },
+      "cards_threat.parquet": {
+        "cards": 582,
+        "quotes": 1432,
+        "characters": 262817,
+        "sha256": "3abc1151ce2160eb66c1f387a94e871feb18d1ea3b1773b03700ecd76117b36e"
+      },
+      "cards_threat_lowconf.parquet": {
+        "cards": 381,
+        "quotes": 820,
+        "characters": 155878,
+        "sha256": "73018bce91ad8e678a6de78b3a27baad752a24a7aae9926d034bf6ac587837e3"
+      },
+      "cards_critique.parquet": {
+        "cards": 4,
+        "quotes": 22,
+        "characters": 3006,
+        "sha256": "2570242370dc1f1be66deb4137a7b25981a934bbdb1799d8c06051a3508d3ec1"
+      }
+    },
+    "per_paper": [
+      {
+        "paper_id": "acemoglu2008medicare",
+        "stored_characters": 16008,
+        "unique_quote_characters": 12493,
+        "largest_quote_characters": 359
+      },
+      {
+        "paper_id": "finkelstein2007medicare",
+        "stored_characters": 13849,
+        "unique_quote_characters": 11111,
+        "largest_quote_characters": 426
+      },
+      {
+        "paper_id": "autor2013china",
+        "stored_characters": 12943,
+        "unique_quote_characters": 10070,
+        "largest_quote_characters": 555
+      },
+      {
+        "paper_id": "donohue2001crime",
+        "stored_characters": 12677,
+        "unique_quote_characters": 8938,
+        "largest_quote_characters": 390
+      },
+      {
+        "paper_id": "benzarti2019vat",
+        "stored_characters": 12279,
+        "unique_quote_characters": 11803,
+        "largest_quote_characters": 328
+      },
+      {
+        "paper_id": "acemoglu2020robots",
+        "stored_characters": 11939,
+        "unique_quote_characters": 10496,
+        "largest_quote_characters": 384
+      },
+      {
+        "paper_id": "nunn2014foodaid",
+        "stored_characters": 11935,
+        "unique_quote_characters": 9394,
+        "largest_quote_characters": 331
+      },
+      {
+        "paper_id": "topalova2010india",
+        "stored_characters": 11867,
+        "unique_quote_characters": 9752,
+        "largest_quote_characters": 397
+      },
+      {
+        "paper_id": "roth2023trending",
+        "stored_characters": 11536,
+        "unique_quote_characters": 10152,
+        "largest_quote_characters": 413
+      },
+      {
+        "paper_id": "card2009immigration",
+        "stored_characters": 11067,
+        "unique_quote_characters": 10655,
+        "largest_quote_characters": 467
+      },
+      {
+        "paper_id": "bailey2015chc",
+        "stored_characters": 10779,
+        "unique_quote_characters": 7569,
+        "largest_quote_characters": 388
+      },
+      {
+        "paper_id": "albouy2012institutions",
+        "stored_characters": 10585,
+        "unique_quote_characters": 8305,
+        "largest_quote_characters": 331
+      },
+      {
+        "paper_id": "autor2020politics",
+        "stored_characters": 10335,
+        "unique_quote_characters": 8450,
+        "largest_quote_characters": 390
+      },
+      {
+        "paper_id": "miguel2004conflict",
+        "stored_characters": 10150,
+        "unique_quote_characters": 8493,
+        "largest_quote_characters": 409
+      },
+      {
+        "paper_id": "adao2019shiftshare",
+        "stored_characters": 10009,
+        "unique_quote_characters": 9818,
+        "largest_quote_characters": 350
+      },
+      {
+        "paper_id": "acemoglu2001institutions",
+        "stored_characters": 9785,
+        "unique_quote_characters": 7621,
+        "largest_quote_characters": 381
+      },
+      {
+        "paper_id": "card2001immigrant",
+        "stored_characters": 9585,
+        "unique_quote_characters": 9135,
+        "largest_quote_characters": 460
+      },
+      {
+        "paper_id": "cengiz2019minwage",
+        "stored_characters": 9584,
+        "unique_quote_characters": 7875,
+        "largest_quote_characters": 295
+      },
+      {
+        "paper_id": "acemoglu2004women",
+        "stored_characters": 9534,
+        "unique_quote_characters": 8111,
+        "largest_quote_characters": 403
+      },
+      {
+        "paper_id": "nunn2011potato",
+        "stored_characters": 9511,
+        "unique_quote_characters": 7456,
+        "largest_quote_characters": 336
+      },
+      {
+        "paper_id": "kovak2013trade",
+        "stored_characters": 9410,
+        "unique_quote_characters": 7353,
+        "largest_quote_characters": 386
+      },
+      {
+        "paper_id": "borusyak2025ssguide",
+        "stored_characters": 9006,
+        "unique_quote_characters": 7298,
+        "largest_quote_characters": 399
+      },
+      {
+        "paper_id": "lovenheim2019bargaining",
+        "stored_characters": 8790,
+        "unique_quote_characters": 7813,
+        "largest_quote_characters": 314
+      },
+      {
+        "paper_id": "dobbie2018bail",
+        "stored_characters": 8717,
+        "unique_quote_characters": 6900,
+        "largest_quote_characters": 349
+      },
+      {
+        "paper_id": "maestas2013disability",
+        "stored_characters": 8663,
+        "unique_quote_characters": 6836,
+        "largest_quote_characters": 391
+      },
+      {
+        "paper_id": "meyer1995natural",
+        "stored_characters": 8581,
+        "unique_quote_characters": 6937,
+        "largest_quote_characters": 344
+      },
+      {
+        "paper_id": "hoynes2009foodstamps",
+        "stored_characters": 8526,
+        "unique_quote_characters": 7143,
+        "largest_quote_characters": 427
+      },
+      {
+        "paper_id": "dixcarneiro2017trade",
+        "stored_characters": 8132,
+        "unique_quote_characters": 7733,
+        "largest_quote_characters": 315
+      },
+      {
+        "paper_id": "stevenson2006divorce",
+        "stored_characters": 8105,
+        "unique_quote_characters": 6824,
+        "largest_quote_characters": 459
+      },
+      {
+        "paper_id": "angrist1998kids",
+        "stored_characters": 7157,
+        "unique_quote_characters": 7157,
+        "largest_quote_characters": 288
+      },
+      {
+        "paper_id": "goldsmithpinkham2020bartik",
+        "stored_characters": 7118,
+        "unique_quote_characters": 5027,
+        "largest_quote_characters": 470
+      },
+      {
+        "paper_id": "callaway2021multiperiod",
+        "stored_characters": 7104,
+        "unique_quote_characters": 6509,
+        "largest_quote_characters": 526
+      },
+      {
+        "paper_id": "borusyak2024eventstudy",
+        "stored_characters": 7027,
+        "unique_quote_characters": 6681,
+        "largest_quote_characters": 325
+      },
+      {
+        "paper_id": "andrews2019weakiv",
+        "stored_characters": 7019,
+        "unique_quote_characters": 5857,
+        "largest_quote_characters": 368
+      },
+      {
+        "paper_id": "gentzkow2011newspapers",
+        "stored_characters": 6935,
+        "unique_quote_characters": 5366,
+        "largest_quote_characters": 279
+      },
+      {
+        "paper_id": "duflo2001inpres",
+        "stored_characters": 6564,
+        "unique_quote_characters": 6176,
+        "largest_quote_characters": 321
+      },
+      {
+        "paper_id": "dobkin2018hospital",
+        "stored_characters": 6482,
+        "unique_quote_characters": 5295,
+        "largest_quote_characters": 448
+      },
+      {
+        "paper_id": "callaway2024continuous",
+        "stored_characters": 6346,
+        "unique_quote_characters": 6346,
+        "largest_quote_characters": 443
+      },
+      {
+        "paper_id": "galiani2005water",
+        "stored_characters": 6006,
+        "unique_quote_characters": 5749,
+        "largest_quote_characters": 274
+      },
+      {
+        "paper_id": "levitt1997police",
+        "stored_characters": 5932,
+        "unique_quote_characters": 5391,
+        "largest_quote_characters": 289
+      },
+      {
+        "paper_id": "nunn2008slavetrades",
+        "stored_characters": 5896,
+        "unique_quote_characters": 5476,
+        "largest_quote_characters": 319
+      },
+      {
+        "paper_id": "borusyak2022shiftshare",
+        "stored_characters": 5656,
+        "unique_quote_characters": 5477,
+        "largest_quote_characters": 324
+      },
+      {
+        "paper_id": "angrist1991qob",
+        "stored_characters": 5178,
+        "unique_quote_characters": 4870,
+        "largest_quote_characters": 313
+      },
+      {
+        "paper_id": "borusyak2023nonrandom",
+        "stored_characters": 5129,
+        "unique_quote_characters": 4165,
+        "largest_quote_characters": 283
+      },
+      {
+        "paper_id": "jaeger2018immigration",
+        "stored_characters": 5093,
+        "unique_quote_characters": 4711,
+        "largest_quote_characters": 397
+      },
+      {
+        "paper_id": "angrist2001search",
+        "stored_characters": 4882,
+        "unique_quote_characters": 3779,
+        "largest_quote_characters": 296
+      },
+      {
+        "paper_id": "young2022consistency",
+        "stored_characters": 4642,
+        "unique_quote_characters": 3775,
+        "largest_quote_characters": 263
+      },
+      {
+        "paper_id": "bertrand2004trustdid",
+        "stored_characters": 4606,
+        "unique_quote_characters": 3708,
+        "largest_quote_characters": 275
+      },
+      {
+        "paper_id": "sun2021eventstudy",
+        "stored_characters": 4430,
+        "unique_quote_characters": 4430,
+        "largest_quote_characters": 408
+      },
+      {
+        "paper_id": "goodmanbacon2021timing",
+        "stored_characters": 4288,
+        "unique_quote_characters": 4288,
+        "largest_quote_characters": 281
+      },
+      {
+        "paper_id": "foote2008crime",
+        "stored_characters": 4116,
+        "unique_quote_characters": 3666,
+        "largest_quote_characters": 271
+      },
+      {
+        "paper_id": "staiger1997weak",
+        "stored_characters": 3773,
+        "unique_quote_characters": 3443,
+        "largest_quote_characters": 319
+      },
+      {
+        "paper_id": "bound1995weakiv",
+        "stored_characters": 3587,
+        "unique_quote_characters": 3390,
+        "largest_quote_characters": 287
+      },
+      {
+        "paper_id": "heckman1989choosing",
+        "stored_characters": 3372,
+        "unique_quote_characters": 2896,
+        "largest_quote_characters": 314
+      },
+      {
+        "paper_id": "blandhol2022tslslate",
+        "stored_characters": 2859,
+        "unique_quote_characters": 2859,
+        "largest_quote_characters": 319
+      },
+      {
+        "paper_id": "mellon2024rain",
+        "stored_characters": 2760,
+        "unique_quote_characters": 2310,
+        "largest_quote_characters": 290
+      },
+      {
+        "paper_id": "lee2022tf",
+        "stored_characters": 2648,
+        "unique_quote_characters": 2648,
+        "largest_quote_characters": 310
+      },
+      {
+        "paper_id": "besley2000unnatural",
+        "stored_characters": 2529,
+        "unique_quote_characters": 2529,
+        "largest_quote_characters": 233
+      },
+      {
+        "paper_id": "ashenfelter1985training",
+        "stored_characters": 2428,
+        "unique_quote_characters": 2428,
+        "largest_quote_characters": 304
+      },
+      {
+        "paper_id": "dechaisemartin2020twfe",
+        "stored_characters": 2372,
+        "unique_quote_characters": 1784,
+        "largest_quote_characters": 236
+      },
+      {
+        "paper_id": "ciccone2011conflict",
+        "stored_characters": 2168,
+        "unique_quote_characters": 2017,
+        "largest_quote_characters": 215
+      },
+      {
+        "paper_id": "imbens1994late",
+        "stored_characters": 2166,
+        "unique_quote_characters": 2166,
+        "largest_quote_characters": 298
+      },
+      {
+        "paper_id": "conley2012plausibly",
+        "stored_characters": 2154,
+        "unique_quote_characters": 1739,
+        "largest_quote_characters": 263
+      },
+      {
+        "paper_id": "roth2023functionalform",
+        "stored_characters": 2025,
+        "unique_quote_characters": 2025,
+        "largest_quote_characters": 329
+      },
+      {
+        "paper_id": "mccrary2002police",
+        "stored_characters": 1864,
+        "unique_quote_characters": 1691,
+        "largest_quote_characters": 196
+      },
+      {
+        "paper_id": "roth2022pretest",
+        "stored_characters": 1849,
+        "unique_quote_characters": 1849,
+        "largest_quote_characters": 325
+      },
+      {
+        "paper_id": "rambachan2023paralleltrends",
+        "stored_characters": 1601,
+        "unique_quote_characters": 1386,
+        "largest_quote_characters": 215
+      },
+      {
+        "paper_id": "kelly2019persistence",
+        "stored_characters": 1327,
+        "unique_quote_characters": 1327,
+        "largest_quote_characters": 625
+      },
+      {
+        "paper_id": "moulton1990aggregate",
+        "stored_characters": 641,
+        "unique_quote_characters": 641,
+        "largest_quote_characters": 225
+      },
+      {
+        "paper_id": "nickell1981dynamic",
+        "stored_characters": 566,
+        "unique_quote_characters": 566,
+        "largest_quote_characters": 353
+      },
+      {
+        "paper_id": "acemoglu2012institutions",
+        "stored_characters": 419,
+        "unique_quote_characters": 419,
+        "largest_quote_characters": 145
+      },
+      {
+        "paper_id": "donohue2008crime",
+        "stored_characters": 406,
+        "unique_quote_characters": 406,
+        "largest_quote_characters": 193
+      },
+      {
+        "paper_id": "miguel2011conflict",
+        "stored_characters": 401,
+        "unique_quote_characters": 401,
+        "largest_quote_characters": 246
+      },
+      {
+        "paper_id": "levitt2002police",
+        "stored_characters": 126,
+        "unique_quote_characters": 126,
+        "largest_quote_characters": 126
+      }
+    ]
+  },
+  "distribution": {
+    "tracked_files": 401,
+    "forbidden_payload_files": [],
+    "secret_hits": [],
+    "ccie_payload_hits": [],
+    "ccie_aggregate_count_reports": [
+      "reports/T04_kb_stats.json",
+      "reports/T10_corpus_audit.json",
+      "reports/T10b_corpus_audit.json",
+      "reports/T10b_remainder.json"
+    ],
+    "binary_data_files_scanned": [
+      "docs/待下载论文清单_S1_S3.docx",
+      "kb/base_rates.parquet",
+      "kb/cards_critique.parquet",
+      "kb/cards_design_self.parquet",
+      "kb/cards_threat.parquet",
+      "kb/cards_threat_lowconf.parquet"
+    ],
+    "absolute_paths": [
+      {
+        "file": "README.md",
+        "occurrences": 1
+      },
+      {
+        "file": "docs/CODEX_PROMPTS.md",
+        "occurrences": 1
+      },
+      {
+        "file": "docs/STATUS.md",
+        "occurrences": 1
+      },
+      {
+        "file": "docs/待下载论文清单_S1_S3.docx",
+        "occurrences": 1
+      },
+      {
+        "file": "reviews/T02_pre_review.md",
+        "occurrences": 1
+      },
+      {
+        "file": "reviews/T11_pre_review.md",
+        "occurrences": 3
+      }
+    ]
+  },
+  "diagram": {
+    "svg_copies_identical": true,
+    "colors": [
+      "#263238",
+      "#EDF0F2",
+      "#FFFFFF"
+    ],
+    "embedded_xml": true,
+    "embedded_fonts": false
+  }
+}

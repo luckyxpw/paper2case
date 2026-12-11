@@ -1,0 +1,361 @@
+[
+  {
+    "case_id": "retro-institutions",
+    "status": "completed",
+    "union": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-WEAK"
+      ],
+      "found_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-SAMPLE-SELECTION",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-LATE-INTERPRETATION",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-WEAK"
+      ],
+      "any_hit": true,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.6666666666666666
+    },
+    "primary": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-SAMPLE-SELECTION",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-LATE-INTERPRETATION",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-WEAK"
+      ],
+      "any_hit": true,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.8
+    },
+    "retrieved_threat_cards": {
+      "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:staiger1997weak:IV-WEAK:1": "IV-WEAK",
+      "T:staiger1997weak:IV-WEAK:3": "IV-WEAK",
+      "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+      "T:staiger1997weak:IV-WEAK:2": "IV-WEAK",
+      "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+      "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:angrist1998kids:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+      "T:angrist1998kids:ANY-DATA-ERROR:3": "ANY-DATA-ERROR",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:2": "ANY-SAMPLE-SELECTION",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+      "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:levitt1997police:GEN-OTHER:1": "GEN-OTHER",
+      "T:levitt1997police:IV-MANY": "IV-MANY",
+      "T:levitt1997police:GEN-OTHER:3": "GEN-OTHER",
+      "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+      "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:levitt1997police:ANY-SPILLOVER": "ANY-SPILLOVER",
+      "T:levitt1997police:GEN-OTHER:5": "GEN-OTHER",
+      "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+      "T:imbens1994late:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:imbens1994late:IV-MONOTONICITY": "IV-MONOTONICITY",
+      "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT"
+    },
+    "predicted_without_tool_support": [
+      "IV-INFERENCE-LEVERAGE",
+      "IV-SPATIAL"
+    ]
+  },
+  {
+    "case_id": "retro-rainfall",
+    "status": "completed",
+    "union": {
+      "gold_motifs": [
+        "ANY-DYNAMICS",
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "found_motifs": [
+        "ANY-DYNAMICS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MONOTONICITY",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "ANY-DYNAMICS",
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "any_hit": true,
+      "all_hit": true,
+      "tool_evidence_hit_rate": 1.0
+    },
+    "primary": {
+      "gold_motifs": [
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "found_motifs": [
+        "ANY-DYNAMICS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MONOTONICITY",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "IV-INSTRUMENT-SPEC"
+      ],
+      "any_hit": true,
+      "all_hit": true,
+      "tool_evidence_hit_rate": 1.0
+    },
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:heckman1989choosing:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:acemoglu2004women:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION",
+      "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+      "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:levitt1997police:IV-WEAK:2": "IV-WEAK",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:acemoglu2004women:IV-WEAK": "IV-WEAK",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+      "T:acemoglu2004women:IV-INDEPENDENCE:4": "IV-INDEPENDENCE",
+      "T:acemoglu2004women:IV-LATE-INTERPRETATION:1": "IV-LATE-INTERPRETATION",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+      "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:levitt1997police:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:angrist2001search:GEN-OTHER:2": "GEN-OTHER",
+      "T:angrist2001search:IV-WEAK": "IV-WEAK",
+      "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+      "T:imbens1994late:IV-INSTRUMENT-SPEC": "IV-INSTRUMENT-SPEC",
+      "T:imbens1994late:IV-MONOTONICITY": "IV-MONOTONICITY",
+      "T:levitt1997police:GEN-OTHER:3": "GEN-OTHER",
+      "T:staiger1997weak:IV-MANY": "IV-MANY",
+      "T:staiger1997weak:IV-WEAK:3": "IV-WEAK"
+    },
+    "predicted_without_tool_support": [
+      "IV-SPATIAL"
+    ]
+  },
+  {
+    "case_id": "retro-abortion",
+    "status": "completed",
+    "union": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "DID-CONCURRENT",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND",
+        "GEN-OTHER"
+      ],
+      "found_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-CONCURRENT",
+        "DID-CONTROL-CHOICE",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "hits": [
+        "DID-CONCURRENT",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "any_hit": true,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.6666666666666666
+    },
+    "primary": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "found_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-CONCURRENT",
+        "DID-CONTROL-CHOICE",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "hits": [
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND"
+      ],
+      "any_hit": true,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.75
+    },
+    "retrieved_threat_cards": {
+      "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:besley2000unnatural:DID-COMPOSITION": "DID-COMPOSITION",
+      "T:meyer1995natural:DID-INFERENCE:1": "DID-INFERENCE",
+      "T:besley2000unnatural:DID-PT-TREND": "DID-PT-TREND",
+      "T:meyer1995natural:DID-COMPOSITION": "DID-COMPOSITION",
+      "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT",
+      "T:besley2000unnatural:DID-CONTROL-CHOICE": "DID-CONTROL-CHOICE",
+      "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+      "T:ashenfelter1985training:DID-MEASUREMENT": "DID-MEASUREMENT",
+      "T:besley2000unnatural:DID-INFERENCE": "DID-INFERENCE",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+      "T:heckman1989choosing:DID-MEASUREMENT": "DID-MEASUREMENT",
+      "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+      "T:meyer1995natural:ANY-SPILLOVER": "ANY-SPILLOVER",
+      "T:meyer1995natural:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+      "T:meyer1995natural:DID-MEASUREMENT:1": "DID-MEASUREMENT",
+      "T:meyer1995natural:DID-PT-TREND:2": "DID-PT-TREND",
+      "T:moulton1990aggregate:DID-INFERENCE": "DID-INFERENCE",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:staiger1997weak:IV-EXCLUSION": "IV-EXCLUSION"
+    },
+    "predicted_without_tool_support": [
+      "ANY-MISSING-INTERCEPT",
+      "DID-CONTINUOUS",
+      "DID-TWFE-STAGGERED"
+    ]
+  },
+  {
+    "case_id": "retro-police",
+    "status": "completed",
+    "union": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-WEAK"
+      ],
+      "found_motifs": [
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "ANY-DATA-ERROR",
+        "IV-WEAK"
+      ],
+      "any_hit": true,
+      "all_hit": false,
+      "tool_evidence_hit_rate": 0.6666666666666666
+    },
+    "primary": {
+      "gold_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-WEAK"
+      ],
+      "found_motifs": [
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-WEAK"
+      ],
+      "hits": [
+        "ANY-DATA-ERROR",
+        "IV-WEAK"
+      ],
+      "any_hit": true,
+      "all_hit": true,
+      "tool_evidence_hit_rate": 1.0
+    },
+    "retrieved_threat_cards": {
+      "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+      "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+      "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+      "T:meyer1995natural:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:imbens1994late:IV-INSTRUMENT-SPEC": "IV-INSTRUMENT-SPEC",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:heckman1989choosing:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:nickell1981dynamic:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:imbens1994late:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+      "T:ashenfelter1985training:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+      "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+      "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+      "T:heckman1989choosing:GEN-OTHER:2": "GEN-OTHER",
+      "T:heckman1989choosing:GEN-OTHER:3": "GEN-OTHER",
+      "T:meyer1995natural:ANY-SAMPLE-SELECTION": "ANY-SAMPLE-SELECTION",
+      "T:meyer1995natural:DID-SELECTION-TIMING": "DID-SELECTION-TIMING"
+    },
+    "predicted_without_tool_support": [
+      "ANY-BAD-CONTROLS",
+      "IV-INFERENCE-LEVERAGE"
+    ]
+  }
+]

@@ -1,0 +1,2915 @@
+{
+  "mode": "retrieval",
+  "runtime": null,
+  "phase": "incremental",
+  "fingerprint": "100054d4fd99e8fe72202335c44ea716de10b69eab7f96d0a31b69c372351a77",
+  "results": [
+    {
+      "case_id": "retro-institutions",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+          "y_concept": "人均收入水平（经济发展绩效）",
+          "x_jel_guess": [
+            "P14",
+            "O17"
+          ],
+          "y_jel_guess": [
+            "O11",
+            "O47"
+          ],
+          "design": "IV",
+          "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+          "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+          "unit": "国家（原欧洲殖民地）",
+          "sample": "曾被欧洲列强殖民的国家跨国样本",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-DATA-ERROR",
+            "IV-SPATIAL"
+          ],
+          "expansion_terms": [
+            "殖民地起源",
+            "制度经济学",
+            "产权保护",
+            "跨国增长回归",
+            "历史工具变量",
+            "欧洲定居者死亡率",
+            "殖民政策类型"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "acemoglu2001institutions",
+            "acemoglu2012institutions",
+            "albouy2012institutions",
+            "ccie-14130_nber",
+            "ccie-16966_nber",
+            "ccie-7771_nber",
+            "ccie-8460_nber",
+            "ccie-w14130",
+            "ccie-w16966",
+            "ccie-w7771"
+          ]
+        },
+        "automatic": {
+          "x_concept": "制度质量（产权保护与政府征用约束）",
+          "y_concept": "当前人均收入（GDP per capita）",
+          "x_jel_guess": [
+            "P14",
+            "O43",
+            "K11"
+          ],
+          "y_jel_guess": [
+            "O11",
+            "O47",
+            "O40"
+          ],
+          "design": "IV",
+          "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+          "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+          "unit": "国家",
+          "sample": "曾被欧洲国家殖民的经济体",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-WEAK",
+            "IV-OLS-GAP",
+            "IV-SPATIAL",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR"
+          ],
+          "expansion_terms": [
+            "settler mortality",
+            "colonial origins of institutions",
+            "property rights protection",
+            "expropriation risk",
+            "institutions and economic growth",
+            "instrumental variables",
+            "geography and climate controls",
+            "two-stage least squares",
+            "colonization strategy",
+            "historical persistence of institutions"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "acemoglu2001institutions",
+            "acemoglu2012institutions",
+            "albouy2012institutions",
+            "ccie-14130_nber",
+            "ccie-16966_nber",
+            "ccie-7771_nber",
+            "ccie-8460_nber",
+            "ccie-w14130",
+            "ccie-w16966",
+            "ccie-w7771"
+          ]
+        }
+      },
+      "automatic_query_source": "frozen_T10_expanded",
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+            "y_concept": "人均收入水平（经济发展绩效）",
+            "x_jel_guess": [
+              "P14",
+              "O17"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47"
+            ],
+            "design": "IV",
+            "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+            "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+            "unit": "国家（原欧洲殖民地）",
+            "sample": "曾被欧洲列强殖民的国家跨国样本",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-DATA-ERROR",
+              "IV-SPATIAL"
+            ],
+            "expansion_terms": [
+              "殖民地起源",
+              "制度经济学",
+              "产权保护",
+              "跨国增长回归",
+              "历史工具变量",
+              "欧洲定居者死亡率",
+              "殖民政策类型"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-INSTRUMENT-SPEC",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.6
+            },
+            "retrieved_threat_cards": {
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+              "T:angrist1998kids:ANY-DATA-ERROR:3": "ANY-DATA-ERROR",
+              "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1998kids:ANY-DATA-ERROR:1",
+            "T:angrist1998kids:ANY-DATA-ERROR:3",
+            "T:angrist1998kids:IV-EXCLUSION:1",
+            "T:bound1995weakiv:IV-EXCLUSION:2",
+            "T:bound1995weakiv:IV-INDEPENDENCE:1"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护程度、对政府权力的制衡）",
+            "y_concept": "人均收入水平（经济发展绩效）",
+            "x_jel_guess": [
+              "P14",
+              "O17"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47"
+            ],
+            "design": "IV",
+            "design_subtype": "基于历史自然实验的工具变量法（以殖民地定居者死亡率作为制度质量的工具变量）",
+            "variation_source": "殖民时期欧洲移民在各殖民地所面临的死亡率的历史差异",
+            "unit": "国家（原欧洲殖民地）",
+            "sample": "曾被欧洲列强殖民的国家跨国样本",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "殖民地起源",
+              "制度经济学",
+              "产权保护",
+              "跨国增长回归",
+              "历史工具变量",
+              "欧洲定居者死亡率",
+              "殖民政策类型"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "ANY-DYNAMICS",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "ANY-DYNAMICS",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-INSTRUMENT-SPEC",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "ANY-DYNAMICS",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "ANY-DYNAMICS",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.6
+            },
+            "retrieved_threat_cards": {
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+              "T:angrist1998kids:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+              "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+              "T:angrist1998kids:ANY-DATA-ERROR:3": "ANY-DATA-ERROR",
+              "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION",
+            "T:angrist1998kids:ANY-BAD-CONTROLS",
+            "T:angrist1998kids:ANY-DATA-ERROR:1",
+            "T:angrist1998kids:ANY-DATA-ERROR:3",
+            "T:angrist1998kids:ANY-DYNAMICS:1"
+          ]
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护与政府征用约束）",
+            "y_concept": "当前人均收入（GDP per capita）",
+            "x_jel_guess": [
+              "P14",
+              "O43",
+              "K11"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47",
+              "O40"
+            ],
+            "design": "IV",
+            "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+            "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+            "unit": "国家",
+            "sample": "曾被欧洲国家殖民的经济体",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-WEAK",
+              "IV-OLS-GAP",
+              "IV-SPATIAL",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR"
+            ],
+            "expansion_terms": [
+              "settler mortality",
+              "colonial origins of institutions",
+              "property rights protection",
+              "expropriation risk",
+              "institutions and economic growth",
+              "instrumental variables",
+              "geography and climate controls",
+              "two-stage least squares",
+              "colonization strategy",
+              "historical persistence of institutions"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 0.6666666666666666,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 0.8,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-INSTRUMENT-SPEC",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.6666666666666666
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.8
+            },
+            "retrieved_threat_cards": {
+              "T:staiger1997weak:IV-WEAK:4": "IV-WEAK",
+              "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+              "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+              "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+              "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:staiger1997weak:IV-WEAK:4",
+            "T:bound1995weakiv:IV-INDEPENDENCE:1",
+            "T:levitt1997police:ANY-BAD-CONTROLS",
+            "T:angrist1998kids:IV-EXCLUSION:1",
+            "T:levitt1997police:IV-WEAK:1",
+            "T:angrist1998kids:ANY-DATA-ERROR:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:levitt1997police:IV-EXCLUSION",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1998kids:IV-INDEPENDENCE:2"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "制度质量（产权保护与政府征用约束）",
+            "y_concept": "当前人均收入（GDP per capita）",
+            "x_jel_guess": [
+              "P14",
+              "O43",
+              "K11"
+            ],
+            "y_jel_guess": [
+              "O11",
+              "O47",
+              "O40"
+            ],
+            "design": "IV",
+            "design_subtype": "殖民时期欧洲移民死亡率作为制度质量的工具变量",
+            "variation_source": "历史殖民时期欧洲定居者死亡率记录",
+            "unit": "国家",
+            "sample": "曾被欧洲国家殖民的经济体",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "settler mortality",
+              "colonial origins of institutions",
+              "property rights protection",
+              "expropriation risk",
+              "institutions and economic growth",
+              "instrumental variables",
+              "geography and climate controls",
+              "two-stage least squares",
+              "colonization strategy",
+              "historical persistence of institutions"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "acemoglu2001institutions",
+              "acemoglu2012institutions",
+              "albouy2012institutions",
+              "ccie-14130_nber",
+              "ccie-16966_nber",
+              "ccie-7771_nber",
+              "ccie-8460_nber",
+              "ccie-w14130",
+              "ccie-w16966",
+              "ccie-w7771"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-INSTRUMENT-SPEC",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "ANY-DYNAMICS",
+              "ANY-SAMPLE-SELECTION",
+              "GEN-OTHER",
+              "IV-EXCLUSION",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-DATA-ERROR",
+              "ANY-DYNAMICS",
+              "ANY-SAMPLE-SELECTION",
+              "GEN-OTHER",
+              "IV-EXCLUSION",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 0.6,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-INSTRUMENT-SPEC",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "ANY-DYNAMICS",
+                "ANY-SAMPLE-SELECTION",
+                "GEN-OTHER",
+                "IV-EXCLUSION",
+                "IV-LATE-INTERPRETATION",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-DATA-ERROR",
+                "ANY-DYNAMICS",
+                "ANY-SAMPLE-SELECTION",
+                "GEN-OTHER",
+                "IV-EXCLUSION",
+                "IV-LATE-INTERPRETATION",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.6
+            },
+            "retrieved_threat_cards": {
+              "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+              "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+              "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+              "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+              "T:levitt1997police:GEN-OTHER:1": "GEN-OTHER",
+              "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:levitt1997police:ANY-BAD-CONTROLS",
+            "T:angrist1998kids:IV-EXCLUSION:1",
+            "T:levitt1997police:IV-WEAK:1",
+            "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+            "T:angrist1998kids:ANY-DATA-ERROR:1",
+            "T:levitt1997police:GEN-OTHER:1",
+            "T:angrist1998kids:IV-LATE-INTERPRETATION",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:levitt1997police:IV-EXCLUSION",
+            "T:angrist1998kids:ANY-DYNAMICS:1"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "人均GDP增长率（经济增长冲击）",
+          "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+          "x_jel_guess": [
+            "O40",
+            "O55"
+          ],
+          "y_jel_guess": [
+            "D74",
+            "O55"
+          ],
+          "design": "IV",
+          "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+          "variation_source": "国家层面降雨量的年度外生波动",
+          "unit": "国家-年",
+          "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+          "suspected_motifs": [
+            "IV-REUSED",
+            "IV-EXCLUSION",
+            "IV-INSTRUMENT-SPEC",
+            "ANY-SPILLOVER",
+            "IV-SPATIAL"
+          ],
+          "expansion_terms": [
+            "rainfall shocks",
+            "weather instrument",
+            "economic growth",
+            "civil conflict",
+            "sub-Saharan Africa",
+            "income shocks",
+            "agricultural income"
+          ],
+          "as_of_year": 2004,
+          "exclude_paper_ids": [
+            "ccie-dp7081",
+            "ccie-dp7081_cepr",
+            "ciccone2011conflict",
+            "miguel2004conflict",
+            "miguel2011conflict"
+          ]
+        },
+        "automatic": {
+          "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+          "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+          "x_jel_guess": [
+            "O47",
+            "O40"
+          ],
+          "y_jel_guess": [
+            "D74",
+            "H56"
+          ],
+          "design": "IV",
+          "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+          "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+          "unit": "Country-year",
+          "sample": "41 Sub-Saharan African countries, 1981-1999",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-REUSED",
+            "IV-WEAK",
+            "IV-INSTRUMENT-SPEC",
+            "IV-SPATIAL",
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "IV-LATE-INTERPRETATION",
+            "IV-COVARIATE-WEIGHTING"
+          ],
+          "expansion_terms": [
+            "rainfall shocks and civil war",
+            "weather-driven income shocks",
+            "economic conditions and conflict",
+            "instrumental variables conflict economics",
+            "rain-fed agriculture income volatility",
+            "GDP growth and political instability",
+            "country and year fixed effects panel",
+            "two-stage least squares cross-country",
+            "opportunity cost of conflict",
+            "heterogeneous effects of growth on conflict"
+          ],
+          "as_of_year": 2004,
+          "exclude_paper_ids": [
+            "ccie-dp7081",
+            "ccie-dp7081_cepr",
+            "ciccone2011conflict",
+            "miguel2004conflict",
+            "miguel2011conflict"
+          ]
+        }
+      },
+      "automatic_query_source": "frozen_T10_expanded",
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "人均GDP增长率（经济增长冲击）",
+            "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+            "x_jel_guess": [
+              "O40",
+              "O55"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "O55"
+            ],
+            "design": "IV",
+            "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+            "variation_source": "国家层面降雨量的年度外生波动",
+            "unit": "国家-年",
+            "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+            "suspected_motifs": [
+              "IV-REUSED",
+              "IV-EXCLUSION",
+              "IV-INSTRUMENT-SPEC",
+              "ANY-SPILLOVER",
+              "IV-SPATIAL"
+            ],
+            "expansion_terms": [
+              "rainfall shocks",
+              "weather instrument",
+              "economic growth",
+              "civil conflict",
+              "sub-Saharan Africa",
+              "income shocks",
+              "agricultural income"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "hits": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DYNAMICS",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "hits": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "primary": {
+              "gold_motifs": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "hits": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "any_hit": true,
+              "all_hit": true,
+              "tool_evidence_hit_rate": 1.0
+            },
+            "retrieved_threat_cards": {
+              "T:angrist2001search:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+              "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist2001search:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:levitt1997police:IV-EXCLUSION",
+            "T:acemoglu2004women:IV-EXCLUSION",
+            "T:imbens1994late:IV-EXCLUSION",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+            "T:angrist1998kids:IV-EXCLUSION:1"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "人均GDP增长率（经济增长冲击）",
+            "y_concept": "国内武装冲突的发生（冲突事件/内战）",
+            "x_jel_guess": [
+              "O40",
+              "O55"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "O55"
+            ],
+            "design": "IV",
+            "design_subtype": "以降雨变动作为经济增长的天气冲击工具变量",
+            "variation_source": "国家层面降雨量的年度外生波动",
+            "unit": "国家-年",
+            "sample": "撒哈拉以南非洲41个国家，1981-1999年",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "rainfall shocks",
+              "weather instrument",
+              "economic growth",
+              "civil conflict",
+              "sub-Saharan Africa",
+              "income shocks",
+              "agricultural income"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DYNAMICS",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "primary": {
+              "gold_motifs": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "retrieved_threat_cards": {
+              "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+              "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+              "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+              "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+              "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2004women:IV-INDEPENDENCE:4": "IV-INDEPENDENCE",
+              "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:levitt1997police:IV-WEAK:2": "IV-WEAK"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2001institutions:IV-WEAK:1",
+            "T:acemoglu2004women:IV-INDEPENDENCE:3",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2004women:IV-INDEPENDENCE:4",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:levitt1997police:IV-EXCLUSION",
+            "T:acemoglu2004women:IV-EXCLUSION",
+            "T:levitt1997police:IV-WEAK:2"
+          ]
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+            "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+            "x_jel_guess": [
+              "O47",
+              "O40"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "H56"
+            ],
+            "design": "IV",
+            "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+            "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+            "unit": "Country-year",
+            "sample": "41 Sub-Saharan African countries, 1981-1999",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-REUSED",
+              "IV-WEAK",
+              "IV-INSTRUMENT-SPEC",
+              "IV-SPATIAL",
+              "ANY-DYNAMICS",
+              "ANY-SPILLOVER",
+              "IV-LATE-INTERPRETATION",
+              "IV-COVARIATE-WEIGHTING"
+            ],
+            "expansion_terms": [
+              "rainfall shocks and civil war",
+              "weather-driven income shocks",
+              "economic conditions and conflict",
+              "instrumental variables conflict economics",
+              "rain-fed agriculture income volatility",
+              "GDP growth and political instability",
+              "country and year fixed effects panel",
+              "two-stage least squares cross-country",
+              "opportunity cost of conflict",
+              "heterogeneous effects of growth on conflict"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DYNAMICS",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "primary": {
+              "gold_motifs": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "retrieved_threat_cards": {
+              "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+              "T:angrist2001search:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+              "T:levitt1997police:IV-WEAK:2": "IV-WEAK",
+              "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+              "T:acemoglu2004women:IV-WEAK": "IV-WEAK",
+              "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+              "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:bound1995weakiv:IV-INDEPENDENCE:1",
+            "T:angrist2001search:IV-INDEPENDENCE:2",
+            "T:levitt1997police:IV-WEAK:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2004women:IV-WEAK",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:acemoglu2004women:IV-INDEPENDENCE:3",
+            "T:acemoglu2004women:IV-EXCLUSION"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "Annual growth rate of real GDP per capita (economic growth shocks)",
+            "y_concept": "Onset/incidence of internal armed conflict exceeding a battle-death threshold",
+            "x_jel_guess": [
+              "O47",
+              "O40"
+            ],
+            "y_jel_guess": [
+              "D74",
+              "H56"
+            ],
+            "design": "IV",
+            "design_subtype": "Cross-country panel 2SLS using rainfall (current and lagged) as instrument for GDP growth, with country and year fixed effects",
+            "variation_source": "Exogenous year-to-year variation in national rainfall growth, transmitted to income through dependence on rain-fed agriculture",
+            "unit": "Country-year",
+            "sample": "41 Sub-Saharan African countries, 1981-1999",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "rainfall shocks and civil war",
+              "weather-driven income shocks",
+              "economic conditions and conflict",
+              "instrumental variables conflict economics",
+              "rain-fed agriculture income volatility",
+              "GDP growth and political instability",
+              "country and year fixed effects panel",
+              "two-stage least squares cross-country",
+              "opportunity cost of conflict",
+              "heterogeneous effects of growth on conflict"
+            ],
+            "as_of_year": 2004,
+            "exclude_paper_ids": [
+              "ccie-dp7081",
+              "ccie-dp7081_cepr",
+              "ciccone2011conflict",
+              "miguel2004conflict",
+              "miguel2011conflict"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DYNAMICS",
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "ANY-SAMPLE-SELECTION",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "IV-INSTRUMENT-SPEC"
+            ],
+            "found_motifs": [
+              "ANY-SAMPLE-SELECTION",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DYNAMICS",
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "ANY-SAMPLE-SELECTION",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "primary": {
+              "gold_motifs": [
+                "IV-INSTRUMENT-SPEC"
+              ],
+              "found_motifs": [
+                "ANY-SAMPLE-SELECTION",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "retrieved_threat_cards": {
+              "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+              "T:levitt1997police:IV-WEAK:2": "IV-WEAK",
+              "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+              "T:acemoglu2004women:IV-WEAK": "IV-WEAK",
+              "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+              "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+              "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+            "T:levitt1997police:IV-WEAK:2",
+            "T:acemoglu2001institutions:IV-EXCLUSION:2",
+            "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+            "T:acemoglu2004women:IV-WEAK",
+            "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+            "T:acemoglu2001institutions:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:acemoglu2004women:IV-INDEPENDENCE:3",
+            "T:acemoglu2004women:IV-EXCLUSION"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+          "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+          "x_jel_guess": [
+            "J13",
+            "K14",
+            "I18"
+          ],
+          "y_jel_guess": [
+            "K42",
+            "J13"
+          ],
+          "design": "DID",
+          "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+          "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+          "unit": "州-年（及出生队列）",
+          "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+          "suspected_motifs": [
+            "DID-TWFE-STAGGERED",
+            "DID-CONCURRENT",
+            "DID-SELECTION-TIMING",
+            "ANY-SPILLOVER",
+            "DID-CONTROL-CHOICE",
+            "DID-CONTINUOUS",
+            "DID-PT-TREND"
+          ],
+          "expansion_terms": [
+            "堕胎合法化",
+            "Roe v. Wade",
+            "出生队列犯罪",
+            "州级犯罪率面板",
+            "堕胎实施率",
+            "犯罪率下降解释",
+            "队列暴露效应",
+            "阶梯式合法化",
+            "跨州流动获取堕胎"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "ccie-11987_nber",
+            "ccie-25863_nber",
+            "ccie-w11987",
+            "donohue2001crime",
+            "donohue2008crime",
+            "foote2008crime"
+          ]
+        },
+        "automatic": {
+          "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+          "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+          "x_jel_guess": [
+            "J13",
+            "K14"
+          ],
+          "y_jel_guess": [
+            "K42",
+            "J13"
+          ],
+          "design": "DID",
+          "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+          "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+          "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+          "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+          "suspected_motifs": [
+            "DID-PT-TREND",
+            "DID-CONCURRENT",
+            "DID-TWFE-STAGGERED",
+            "DID-CONTINUOUS",
+            "DID-COMPOSITION",
+            "DID-CONTROL-CHOICE",
+            "ANY-BAD-CONTROLS",
+            "ANY-SPILLOVER",
+            "ANY-DYNAMICS",
+            "DID-MEASUREMENT"
+          ],
+          "expansion_terms": [
+            "abortion legalization",
+            "Roe v Wade",
+            "unwantedness",
+            "selective fertility",
+            "cohort crime",
+            "teenage birth cohort",
+            "crack cocaine epidemic crime",
+            "criminal justice controls",
+            "youth crime rates",
+            "state abortion rate"
+          ],
+          "as_of_year": 2000,
+          "exclude_paper_ids": [
+            "ccie-11987_nber",
+            "ccie-25863_nber",
+            "ccie-w11987",
+            "donohue2001crime",
+            "donohue2008crime",
+            "foote2008crime"
+          ]
+        }
+      },
+      "automatic_query_source": "frozen_T10_expanded",
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+            "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+            "x_jel_guess": [
+              "J13",
+              "K14",
+              "I18"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+            "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+            "unit": "州-年（及出生队列）",
+            "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+            "suspected_motifs": [
+              "DID-TWFE-STAGGERED",
+              "DID-CONCURRENT",
+              "DID-SELECTION-TIMING",
+              "ANY-SPILLOVER",
+              "DID-CONTROL-CHOICE",
+              "DID-CONTINUOUS",
+              "DID-PT-TREND"
+            ],
+            "expansion_terms": [
+              "堕胎合法化",
+              "Roe v. Wade",
+              "出生队列犯罪",
+              "州级犯罪率面板",
+              "堕胎实施率",
+              "犯罪率下降解释",
+              "队列暴露效应",
+              "阶梯式合法化",
+              "跨州流动获取堕胎"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [
+              "ANY-SPILLOVER",
+              "DID-CONCURRENT",
+              "DID-CONTROL-CHOICE",
+              "DID-PT-TREND",
+              "DID-SELECTION-TIMING"
+            ],
+            "hits": [
+              "DID-CONCURRENT",
+              "DID-PT-TREND"
+            ],
+            "recall_at_10": 0.3333333333333333,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [
+              "ANY-SPILLOVER",
+              "DID-CONCURRENT",
+              "DID-CONTROL-CHOICE",
+              "DID-PT-TREND",
+              "DID-SELECTION-TIMING"
+            ],
+            "hits": [
+              "DID-PT-TREND"
+            ],
+            "recall_at_10": 0.25,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-CONCURRENT",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND",
+                "GEN-OTHER"
+              ],
+              "found_motifs": [
+                "ANY-SPILLOVER",
+                "DID-CONCURRENT",
+                "DID-CONTROL-CHOICE",
+                "DID-PT-TREND",
+                "DID-SELECTION-TIMING"
+              ],
+              "hits": [
+                "DID-CONCURRENT",
+                "DID-PT-TREND"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.3333333333333333
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "found_motifs": [
+                "ANY-SPILLOVER",
+                "DID-CONCURRENT",
+                "DID-CONTROL-CHOICE",
+                "DID-PT-TREND",
+                "DID-SELECTION-TIMING"
+              ],
+              "hits": [
+                "DID-PT-TREND"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.25
+            },
+            "retrieved_threat_cards": {
+              "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+              "T:ashenfelter1985training:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+              "T:besley2000unnatural:DID-CONTROL-CHOICE": "DID-CONTROL-CHOICE",
+              "T:besley2000unnatural:DID-PT-TREND": "DID-PT-TREND",
+              "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+              "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+              "T:meyer1995natural:ANY-SPILLOVER": "ANY-SPILLOVER",
+              "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT",
+              "T:meyer1995natural:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+              "T:meyer1995natural:DID-PT-TREND:2": "DID-PT-TREND"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:ashenfelter1985training:DID-PT-TREND",
+            "T:ashenfelter1985training:DID-SELECTION-TIMING",
+            "T:besley2000unnatural:DID-CONTROL-CHOICE",
+            "T:besley2000unnatural:DID-PT-TREND",
+            "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+            "T:heckman1989choosing:DID-PT-TREND:1",
+            "T:meyer1995natural:ANY-SPILLOVER",
+            "T:meyer1995natural:DID-CONCURRENT:1",
+            "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+            "T:meyer1995natural:DID-PT-TREND:2"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "各州堕胎合法化时点及合法化后堕胎实施率（出生队列暴露程度）",
+            "y_concept": "州级犯罪率（谋杀率、暴力犯罪率、财产犯罪率）及出生队列犯罪参与",
+            "x_jel_guess": [
+              "J13",
+              "K14",
+              "I18"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "州级堕胎合法化时点差异的阶梯式DID（出生队列暴露）",
+            "variation_source": "各州堕胎合法化时间差异（1970年部分州率先合法化，1973年全国性裁决推及其余州）及受影响出生队列随时间逐步进入高犯罪年龄区间所形成的渐进暴露",
+            "unit": "州-年（及出生队列）",
+            "sample": "美国各州，时间跨度覆盖1970年代堕胎合法化前后至1990年代末，涵盖合法化前后出生的多个队列",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "堕胎合法化",
+              "Roe v. Wade",
+              "出生队列犯罪",
+              "州级犯罪率面板",
+              "堕胎实施率",
+              "犯罪率下降解释",
+              "队列暴露效应",
+              "阶梯式合法化",
+              "跨州流动获取堕胎"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-CONCURRENT",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND",
+                "GEN-OTHER"
+              ],
+              "found_motifs": [],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "found_motifs": [],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "retrieved_threat_cards": {},
+            "predicted_without_tool_support": []
+          },
+          "card_ids": []
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+            "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+            "x_jel_guess": [
+              "J13",
+              "K14"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+            "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+            "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+            "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+            "suspected_motifs": [
+              "DID-PT-TREND",
+              "DID-CONCURRENT",
+              "DID-TWFE-STAGGERED",
+              "DID-CONTINUOUS",
+              "DID-COMPOSITION",
+              "DID-CONTROL-CHOICE",
+              "ANY-BAD-CONTROLS",
+              "ANY-SPILLOVER",
+              "ANY-DYNAMICS",
+              "DID-MEASUREMENT"
+            ],
+            "expansion_terms": [
+              "abortion legalization",
+              "Roe v Wade",
+              "unwantedness",
+              "selective fertility",
+              "cohort crime",
+              "teenage birth cohort",
+              "crack cocaine epidemic crime",
+              "criminal justice controls",
+              "youth crime rates",
+              "state abortion rate"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-SPILLOVER",
+              "DID-COMPOSITION",
+              "DID-CONTROL-CHOICE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "hits": [
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "recall_at_10": 0.3333333333333333,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [
+              "ANY-BAD-CONTROLS",
+              "ANY-SPILLOVER",
+              "DID-COMPOSITION",
+              "DID-CONTROL-CHOICE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "hits": [
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-CONCURRENT",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND",
+                "GEN-OTHER"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-SPILLOVER",
+                "DID-COMPOSITION",
+                "DID-CONTROL-CHOICE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "hits": [
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.3333333333333333
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "found_motifs": [
+                "ANY-BAD-CONTROLS",
+                "ANY-SPILLOVER",
+                "DID-COMPOSITION",
+                "DID-CONTROL-CHOICE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "hits": [
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "retrieved_threat_cards": {
+              "T:besley2000unnatural:DID-PT-TREND": "DID-PT-TREND",
+              "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+              "T:besley2000unnatural:DID-CONTROL-CHOICE": "DID-CONTROL-CHOICE",
+              "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+              "T:meyer1995natural:DID-PT-TREND:2": "DID-PT-TREND",
+              "T:meyer1995natural:DID-COMPOSITION": "DID-COMPOSITION",
+              "T:ashenfelter1985training:DID-MEASUREMENT": "DID-MEASUREMENT",
+              "T:meyer1995natural:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+              "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+              "T:meyer1995natural:ANY-SPILLOVER": "ANY-SPILLOVER"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:besley2000unnatural:DID-PT-TREND",
+            "T:besley2000unnatural:ANY-BAD-CONTROLS",
+            "T:besley2000unnatural:DID-CONTROL-CHOICE",
+            "T:heckman1989choosing:DID-PT-TREND:1",
+            "T:meyer1995natural:DID-PT-TREND:2",
+            "T:meyer1995natural:DID-COMPOSITION",
+            "T:ashenfelter1985training:DID-MEASUREMENT",
+            "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+            "T:ashenfelter1985training:DID-PT-TREND",
+            "T:meyer1995natural:ANY-SPILLOVER"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "State-level abortion legalization status and timing (1970 early-adopting states vs. 1973 Roe v. Wade), combined with state abortion implementation/utilization rates defining birth-cohort exposure intensity",
+            "y_concept": "State-year crime rates (murder, violent crime, property crime) as abortion-exposed birth cohorts age into adolescence and early adulthood",
+            "x_jel_guess": [
+              "J13",
+              "K14"
+            ],
+            "y_jel_guess": [
+              "K42",
+              "J13"
+            ],
+            "design": "DID",
+            "design_subtype": "Staggered-timing difference-in-differences with continuous treatment intensity: combines legalization timing (1970 vs. 1973) with state abortion rates to define cohort-level exposure, tracking cohorts into crime-prone ages",
+            "variation_source": "Cross-state variation in timing of abortion legalization (some states legalizing in 1970 ahead of the 1973 Roe v. Wade nationwide ruling) combined with cross-state variation in abortion implementation/utilization rates, used jointly to construct cohort-level exposure to legalized abortion",
+            "unit": "State-year panel linked to birth-cohort exposure (state x birth-cohort x age-at-risk crime outcomes)",
+            "sample": "U.S. states, panel spanning pre-1970 through roughly the 1990s, covering birth cohorts born before and after state-specific abortion legalization as they age into adolescence and early adulthood",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "abortion legalization",
+              "Roe v Wade",
+              "unwantedness",
+              "selective fertility",
+              "cohort crime",
+              "teenage birth cohort",
+              "crack cocaine epidemic crime",
+              "criminal justice controls",
+              "youth crime rates",
+              "state abortion rate"
+            ],
+            "as_of_year": 2000,
+            "exclude_paper_ids": [
+              "ccie-11987_nber",
+              "ccie-25863_nber",
+              "ccie-w11987",
+              "donohue2001crime",
+              "donohue2008crime",
+              "foote2008crime"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-CONCURRENT",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND",
+              "GEN-OTHER"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "DID-INFERENCE",
+              "DID-MEASUREMENT",
+              "DID-PT-TREND"
+            ],
+            "found_motifs": [],
+            "hits": [],
+            "recall_at_10": 0.0,
+            "any_hit": false,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-CONCURRENT",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND",
+                "GEN-OTHER"
+              ],
+              "found_motifs": [],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "DID-INFERENCE",
+                "DID-MEASUREMENT",
+                "DID-PT-TREND"
+              ],
+              "found_motifs": [],
+              "hits": [],
+              "any_hit": false,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.0
+            },
+            "retrieved_threat_cards": {},
+            "predicted_without_tool_support": []
+          },
+          "card_ids": []
+        }
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "status": "completed",
+      "queries": {
+        "reviewed": {
+          "x_concept": "城市人均宣誓警员数量",
+          "y_concept": "城市暴力犯罪率、财产犯罪率及七类分项犯罪率",
+          "x_jel_guess": [
+            "K42",
+            "H76"
+          ],
+          "y_jel_guess": [
+            "K42"
+          ],
+          "design": "IV",
+          "design_subtype": "城市面板一阶差分工具变量设计",
+          "variation_source": "市长与州长选举时间安排所对应的城市警力规模变化",
+          "unit": "城市—年份",
+          "sample": "1970—1992年美国59个市长由直接选举产生的大城市",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE"
+          ],
+          "expansion_terms": [
+            "警力规模",
+            "宣誓警员",
+            "暴力犯罪",
+            "财产犯罪",
+            "市长选举",
+            "州长选举",
+            "选举周期",
+            "一阶差分",
+            "police staffing",
+            "crime rates",
+            "electoral cycles"
+          ],
+          "as_of_year": 1996,
+          "exclude_paper_ids": [
+            "levitt1997police",
+            "levitt2002police",
+            "mccrary2002police"
+          ]
+        },
+        "automatic": {
+          "x_concept": "警力规模（人均宣誓警员数量）",
+          "y_concept": "犯罪率（暴力犯罪、财产犯罪及七类分项犯罪率）",
+          "x_jel_guess": [
+            "H76",
+            "J45"
+          ],
+          "y_jel_guess": [
+            "K42"
+          ],
+          "design": "IV",
+          "design_subtype": "以市长和州长选举时间安排为工具变量的一阶差分面板估计",
+          "variation_source": "市长和州长选举周期所对应的城市内部警力规模跨期变动",
+          "unit": "城市—年份",
+          "sample": "1970—1992年美国59个市长由直接选举产生的大城市；警力、犯罪及人口数据拟来自联邦调查局统一犯罪报告",
+          "suspected_motifs": [
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK",
+            "IV-INSTRUMENT-SPEC",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-LATE-INTERPRETATION",
+            "ANY-BAD-CONTROLS"
+          ],
+          "expansion_terms": [
+            "警力规模与犯罪率",
+            "police staffing and crime rates",
+            "sworn police officers per capita",
+            "mayoral and gubernatorial election timing",
+            "electoral cycles instrumental variables",
+            "first-difference panel instrumental variables",
+            "election timing exclusion restriction",
+            "election cycles and public spending",
+            "weak instruments first stage",
+            "state-level election clustering",
+            "Uniform Crime Reports",
+            "violent and property crime",
+            "cost-benefit analysis of police hiring"
+          ],
+          "as_of_year": 1996,
+          "exclude_paper_ids": [
+            "levitt1997police",
+            "levitt2002police",
+            "mccrary2002police"
+          ]
+        }
+      },
+      "automatic_query_source": "gateway",
+      "retrieval": {
+        "reviewed_as_is": {
+          "query_spec": {
+            "x_concept": "城市人均宣誓警员数量",
+            "y_concept": "城市暴力犯罪率、财产犯罪率及七类分项犯罪率",
+            "x_jel_guess": [
+              "K42",
+              "H76"
+            ],
+            "y_jel_guess": [
+              "K42"
+            ],
+            "design": "IV",
+            "design_subtype": "城市面板一阶差分工具变量设计",
+            "variation_source": "市长与州长选举时间安排所对应的城市警力规模变化",
+            "unit": "城市—年份",
+            "sample": "1970—1992年美国59个市长由直接选举产生的大城市",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE"
+            ],
+            "expansion_terms": [
+              "警力规模",
+              "宣誓警员",
+              "暴力犯罪",
+              "财产犯罪",
+              "市长选举",
+              "州长选举",
+              "选举周期",
+              "一阶差分",
+              "police staffing",
+              "crime rates",
+              "electoral cycles"
+            ],
+            "as_of_year": 1996,
+            "exclude_paper_ids": [
+              "levitt1997police",
+              "levitt2002police",
+              "mccrary2002police"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.3333333333333333,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.3333333333333333
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "retrieved_threat_cards": {
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+              "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:bound1995weakiv:IV-EXCLUSION:2",
+            "T:bound1995weakiv:IV-INDEPENDENCE:1",
+            "T:imbens1994late:IV-EXCLUSION",
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "reviewed_no_motifs": {
+          "query_spec": {
+            "x_concept": "城市人均宣誓警员数量",
+            "y_concept": "城市暴力犯罪率、财产犯罪率及七类分项犯罪率",
+            "x_jel_guess": [
+              "K42",
+              "H76"
+            ],
+            "y_jel_guess": [
+              "K42"
+            ],
+            "design": "IV",
+            "design_subtype": "城市面板一阶差分工具变量设计",
+            "variation_source": "市长与州长选举时间安排所对应的城市警力规模变化",
+            "unit": "城市—年份",
+            "sample": "1970—1992年美国59个市长由直接选举产生的大城市",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "警力规模",
+              "宣誓警员",
+              "暴力犯罪",
+              "财产犯罪",
+              "市长选举",
+              "州长选举",
+              "选举周期",
+              "一阶差分",
+              "police staffing",
+              "crime rates",
+              "electoral cycles"
+            ],
+            "as_of_year": 1996,
+            "exclude_paper_ids": [
+              "levitt1997police",
+              "levitt2002police",
+              "mccrary2002police"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.3333333333333333,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.3333333333333333
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "retrieved_threat_cards": {
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        },
+        "automatic_as_is": {
+          "query_spec": {
+            "x_concept": "警力规模（人均宣誓警员数量）",
+            "y_concept": "犯罪率（暴力犯罪、财产犯罪及七类分项犯罪率）",
+            "x_jel_guess": [
+              "H76",
+              "J45"
+            ],
+            "y_jel_guess": [
+              "K42"
+            ],
+            "design": "IV",
+            "design_subtype": "以市长和州长选举时间安排为工具变量的一阶差分面板估计",
+            "variation_source": "市长和州长选举周期所对应的城市内部警力规模跨期变动",
+            "unit": "城市—年份",
+            "sample": "1970—1992年美国59个市长由直接选举产生的大城市；警力、犯罪及人口数据拟来自联邦调查局统一犯罪报告",
+            "suspected_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK",
+              "IV-INSTRUMENT-SPEC",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-LATE-INTERPRETATION",
+              "ANY-BAD-CONTROLS"
+            ],
+            "expansion_terms": [
+              "警力规模与犯罪率",
+              "police staffing and crime rates",
+              "sworn police officers per capita",
+              "mayoral and gubernatorial election timing",
+              "electoral cycles instrumental variables",
+              "first-difference panel instrumental variables",
+              "election timing exclusion restriction",
+              "election cycles and public spending",
+              "weak instruments first stage",
+              "state-level election clustering",
+              "Uniform Crime Reports",
+              "violent and property crime",
+              "cost-benefit analysis of police hiring"
+            ],
+            "as_of_year": 1996,
+            "exclude_paper_ids": [
+              "levitt1997police",
+              "levitt2002police",
+              "mccrary2002police"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 0.6666666666666666,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "recall_at_10": 1.0,
+            "any_hit": true,
+            "all_hit": true
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.6666666666666666
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION",
+                "IV-WEAK"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "any_hit": true,
+              "all_hit": true,
+              "tool_evidence_hit_rate": 1.0
+            },
+            "retrieved_threat_cards": {
+              "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+              "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+              "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:bound1995weakiv:IV-EXCLUSION:2",
+            "T:bound1995weakiv:IV-WEAK:1",
+            "T:bound1995weakiv:IV-INDEPENDENCE:1",
+            "T:imbens1994late:IV-EXCLUSION",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION",
+            "T:angrist1991qob:ANY-DATA-ERROR:2"
+          ]
+        },
+        "automatic_no_motifs": {
+          "query_spec": {
+            "x_concept": "警力规模（人均宣誓警员数量）",
+            "y_concept": "犯罪率（暴力犯罪、财产犯罪及七类分项犯罪率）",
+            "x_jel_guess": [
+              "H76",
+              "J45"
+            ],
+            "y_jel_guess": [
+              "K42"
+            ],
+            "design": "IV",
+            "design_subtype": "以市长和州长选举时间安排为工具变量的一阶差分面板估计",
+            "variation_source": "市长和州长选举周期所对应的城市内部警力规模跨期变动",
+            "unit": "城市—年份",
+            "sample": "1970—1992年美国59个市长由直接选举产生的大城市；警力、犯罪及人口数据拟来自联邦调查局统一犯罪报告",
+            "suspected_motifs": [],
+            "expansion_terms": [
+              "警力规模与犯罪率",
+              "police staffing and crime rates",
+              "sworn police officers per capita",
+              "mayoral and gubernatorial election timing",
+              "electoral cycles instrumental variables",
+              "first-difference panel instrumental variables",
+              "election timing exclusion restriction",
+              "election cycles and public spending",
+              "weak instruments first stage",
+              "state-level election clustering",
+              "Uniform Crime Reports",
+              "violent and property crime",
+              "cost-benefit analysis of police hiring"
+            ],
+            "as_of_year": 1996,
+            "exclude_paper_ids": [
+              "levitt1997police",
+              "levitt2002police",
+              "mccrary2002police"
+            ]
+          },
+          "union": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-INFERENCE-LEVERAGE",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.3333333333333333,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "primary": {
+            "gold_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-WEAK"
+            ],
+            "found_motifs": [
+              "ANY-DATA-ERROR",
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION"
+            ],
+            "hits": [
+              "ANY-DATA-ERROR"
+            ],
+            "recall_at_10": 0.5,
+            "any_hit": true,
+            "all_hit": false
+          },
+          "tool_supported": {
+            "union": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-INFERENCE-LEVERAGE",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.3333333333333333
+            },
+            "primary": {
+              "gold_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-WEAK"
+              ],
+              "found_motifs": [
+                "ANY-DATA-ERROR",
+                "IV-EXCLUSION",
+                "IV-INDEPENDENCE",
+                "IV-LATE-INTERPRETATION"
+              ],
+              "hits": [
+                "ANY-DATA-ERROR"
+              ],
+              "any_hit": true,
+              "all_hit": false,
+              "tool_evidence_hit_rate": 0.5
+            },
+            "retrieved_threat_cards": {
+              "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+              "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+              "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+              "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION"
+            },
+            "predicted_without_tool_support": []
+          },
+          "card_ids": [
+            "T:angrist1991qob:ANY-DATA-ERROR:2",
+            "T:angrist1991qob:IV-EXCLUSION:1",
+            "T:angrist1991qob:IV-EXCLUSION:3",
+            "T:angrist1991qob:IV-EXCLUSION:2",
+            "T:angrist1991qob:IV-INDEPENDENCE",
+            "T:angrist1991qob:IV-LATE-INTERPRETATION"
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "reviewed_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5875,
+        "completed_only_recall_at_10": 0.5875,
+        "any_hit_cases": 4,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5875,
+          "completed_only_tool_evidence_hit_rate": 0.5875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "reviewed_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    },
+    "automatic_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 3,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.575,
+        "completed_only_recall_at_10": 0.575,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 3,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.575,
+          "completed_only_tool_evidence_hit_rate": 0.575,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "automatic_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    }
+  },
+  "context_fingerprint": "ed80423db23d81ea254581f45af50f9778a89322840b81973d7cc71ad376c3d8",
+  "case_fingerprints": {
+    "retro-institutions": "b1e8d1fc80acba98c48d2716ab8e72533f217a77b7323f7d4b219119120ec7b1",
+    "retro-rainfall": "4c93a2a40aed244b6ab914d70f2014447ef45dce25db48fba5427ce496c1c2c1",
+    "retro-abortion": "aa3abc6b7c2ac49397ab7f74a5499eb3f41558943f0f7be13e0cf5f1b38f4883",
+    "retro-police": "5eba6a9a812c71f0a1a0d2119b25b9f14135f87f803a5ee3bfaebf5ace868dc5"
+  },
+  "primary_metric": "tool_evidence_hit_rate",
+  "auxiliary_metric": "raw_label_coverage",
+  "ledger_parser_version": null,
+  "artifact_writes": null
+}

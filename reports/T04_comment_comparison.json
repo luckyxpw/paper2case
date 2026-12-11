@@ -1,0 +1,57 @@
+[
+  {
+    "pair_id": "institutions",
+    "expected": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-WEAK"
+    ],
+    "actual": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE",
+      "IV-INFERENCE-LEVERAGE",
+      "IV-WEAK"
+    ],
+    "missing": [],
+    "extra": [
+      "IV-INFERENCE-LEVERAGE"
+    ],
+    "verdict": "disputed"
+  },
+  {
+    "pair_id": "rainfall",
+    "expected": [
+      "ANY-DYNAMICS",
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "actual": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "missing": [
+      "ANY-DYNAMICS"
+    ],
+    "extra": [],
+    "verdict": "disputed"
+  },
+  {
+    "pair_id": "abortion",
+    "expected": [
+      "ANY-DATA-ERROR",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT"
+    ],
+    "actual": [
+      "ANY-DATA-ERROR",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ],
+    "missing": [],
+    "extra": [
+      "DID-PT-TREND"
+    ],
+    "verdict": "disputed"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "status": "completed",
+  "runtime": "claude",
+  "elapsed_seconds": 610.922,
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-rjbaoxb3",
+  "e2e_timeout_seconds": 1200.0,
+  "ledger_created_by_runtime": true,
+  "artifact_writer": "runtime",
+  "ledger_path": "${LOCALAPPDATA}/Temp/p2c-query-rjbaoxb3/paper2case_outputs/study/ledger.md",
+  "cached": false,
+  "filter_match": true,
+  "required_mcp_calls_observed": true,
+  "tool_names": [
+    "Skill",
+    "mcp__paper2case__list_taxonomy",
+    "Write",
+    "mcp__paper2case__search_same_question",
+    "mcp__paper2case__search_isomorphic_threats",
+    "mcp__paper2case__get_base_rates",
+    "mcp__paper2case__get_base_rates",
+    "mcp__paper2case__get_base_rates",
+    "mcp__paper2case__grep_kb",
+    "mcp__paper2case__grep_kb",
+    "mcp__paper2case__get_card",
+    "mcp__paper2case__get_card",
+    "mcp__paper2case__get_card",
+    "Write",
+    "Write",
+    "StructuredOutput"
+  ],
+  "filter_violations": [],
+  "jel_violations": [],
+  "request_hash": "f5415b11fe8b803c803ea233d629ee6acf294759e1a7a360ced0330216556886",
+  "provenance": {
+    "provider": "claude_cli",
+    "model_selector": null,
+    "run_id": "T06_runtime_v1:claude:T09_get_card_latency"
+  },
+  "actual_model": "claude-opus-4-8",
+  "default_model_selector": null,
+  "usage": {
+    "input_tokens": 2276,
+    "output_tokens": 44849,
+    "cache_read_input_tokens": 346290,
+    "cache_creation_input_tokens": 90575
+  },
+  "ledger_matches_response": true,
+  "trace_dir": "cache/eval_runtime/3a8d5e575436b08c"
+}

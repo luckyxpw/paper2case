@@ -1,0 +1,179 @@
+{
+  "status": "awaiting_case_review",
+  "required_review_file": "reviews/T12_cases_review.md",
+  "runtime_after_approval": "codex",
+  "cases": [
+    {
+      "case_id": "idea-immigration-wages",
+      "type": "idea_only",
+      "idea_text": "我想研究移民增加是否影响本地出生劳动者的工资水平和工资不平等。样本关注美国124个大都市区，计划结合1980、1990、2000年人口普查以及2005—2006年的调查资料，观察不同教育群体的劳动供给与工资。我还没有选定研究设计，请提出候选。",
+      "as_of_year": 2009,
+      "exclude_paper_ids": [
+        "card2009immigration",
+        "ccie-14683_nber",
+        "ccie-w14683"
+      ],
+      "needs_review": true,
+      "alias_needs_review": true,
+      "review_only": {
+        "source_paper_id": "card2009immigration",
+        "source_title": "Immigration and Inequality",
+        "source_year": 2009,
+        "source_design_card_id": "D:card2009immigration",
+        "gold_design": "SSIV",
+        "expected_candidate_designs": [
+          "SSIV"
+        ],
+        "gold_source": "Existing self-extracted design card; pending human review.",
+        "unit_of_analysis": "Metropolitan labor market, with separate city-level wage and supply measures by education or nativity group.",
+        "sample_scope": "The 124 largest U.S. MSAs or PMSAs as of 2000, with boundaries matched as closely as possible over time. The panel uses the 1980, 1990, and 2000 Censuses and pooled 2005–2006 American Community Surveys. Education, experience, and employment samples include people older than 18 with 1–45 years of potential experience. The principal reported IV comparisons concern 2000, using 1980 settlement shares, 1990–2000 immigrant inflows, and earlier city outcomes and characteristics.",
+        "source_pdf": "data/raw/pdfs/card2009immigration.pdf",
+        "sample_source_physical_pages": [
+          4,
+          18,
+          40,
+          41,
+          47
+        ],
+        "aliases": [
+          {
+            "ccie_paper_id": "ccie-14683_nber",
+            "title_score": 100.0,
+            "shared_surnames": [
+              "card"
+            ],
+            "explicit_manifest_alias": false,
+            "alias_needs_review": true
+          },
+          {
+            "ccie_paper_id": "ccie-w14683",
+            "title_score": 100.0,
+            "alias_needs_review": true,
+            "basis": "graph title token-sort similarity; authors require human cross-check"
+          }
+        ],
+        "alias_audit_path": "cache/T12/idea_cases_facts.json",
+        "alias_audit_sources": [
+          "stage1_paper_metadata",
+          "cards_design_ccie",
+          "claim_graph_unique_titles"
+        ],
+        "unique_graph_papers_audited": 46014,
+        "preflight": {
+          "kind": "read_only_coverage_check_not_formal_evaluation",
+          "query": {
+            "x": "immigration immigrant inflows local labor supply",
+            "y": "native wages wage inequality",
+            "x_jel": [
+              "J61"
+            ],
+            "y_jel": [
+              "J31"
+            ],
+            "expansion_terms": [
+              "immigrant labor market",
+              "local labor markets",
+              "wage distribution"
+            ],
+            "k": 30,
+            "as_of_year": 2009,
+            "exclude_paper_ids": [
+              "card2009immigration",
+              "ccie-14683_nber",
+              "ccie-w14683"
+            ]
+          },
+          "eligible_cards": 3001,
+          "returned_cards": 30,
+          "effective_filters": {
+            "as_of_year": 2009,
+            "exclude_paper_ids": [
+              "card2009immigration",
+              "ccie-14683_nber",
+              "ccie-w14683"
+            ]
+          },
+          "self_precedent_card_ids": [
+            "D:card2001immigrant",
+            "D:acemoglu2004women"
+          ]
+        },
+        "ledger_gold_status": "requires_review_no_comment_pair"
+      }
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "type": "idea_only",
+      "idea_text": "我想研究小学教育供给的增加是否提高受教育程度和成年后的工资收入。样本是印度尼西亚1950—1972年出生、在1995年人口调查中观察到的男性，可以获得个人受教育和工资资料，并联系出生地区的教育资源信息。我还没有选定研究设计，请提出候选。",
+      "as_of_year": 2001,
+      "exclude_paper_ids": [
+        "duflo2001inpres"
+      ],
+      "needs_review": true,
+      "alias_needs_review": true,
+      "review_only": {
+        "source_paper_id": "duflo2001inpres",
+        "source_title": "Schooling and Labor Market Consequences of School Construction in Indonesia: Evidence from an Unusual Policy Experiment",
+        "source_year": 2001,
+        "source_design_card_id": "D:duflo2001inpres",
+        "gold_design": "DID",
+        "expected_candidate_designs": [
+          "DID",
+          "IV"
+        ],
+        "gold_source": "Existing self-extracted design card; pending human review.",
+        "unit_of_analysis": "Individual man, with treatment intensity assigned by district of birth and exposure assigned by birth cohort.",
+        "sample_scope": "Indonesian men born between 1950 and 1972 observed in the 1995 intercensal survey, linked to school construction and baseline characteristics in 293 districts. The full education sample contains 152,989 men; the wage sample contains 60,633. The main two-cohort comparison uses men aged 2–6 or 12–17 in 1974, comprising 78,470 education observations and 31,061 wage observations in the baseline specification. Sample sizes decline with additional controls.",
+        "source_pdf": "data/raw/pdfs/duflo2001inpres.pdf",
+        "sample_source_physical_pages": [
+          2,
+          3
+        ],
+        "aliases": [],
+        "alias_audit_path": "cache/T12/idea_cases_facts.json",
+        "alias_audit_sources": [
+          "stage1_paper_metadata",
+          "cards_design_ccie",
+          "claim_graph_unique_titles"
+        ],
+        "unique_graph_papers_audited": 46014,
+        "preflight": {
+          "kind": "read_only_coverage_check_not_formal_evaluation",
+          "query": {
+            "x": "school construction primary education access",
+            "y": "schooling educational attainment wages earnings",
+            "x_jel": [
+              "I25"
+            ],
+            "y_jel": [
+              "J31"
+            ],
+            "expansion_terms": [
+              "school building",
+              "education expansion",
+              "Indonesia"
+            ],
+            "k": 30,
+            "as_of_year": 2001,
+            "exclude_paper_ids": [
+              "duflo2001inpres"
+            ]
+          },
+          "eligible_cards": 802,
+          "returned_cards": 30,
+          "effective_filters": {
+            "as_of_year": 2001,
+            "exclude_paper_ids": [
+              "duflo2001inpres"
+            ]
+          },
+          "self_precedent_card_ids": [
+            "D:angrist1991qob"
+          ]
+        },
+        "ledger_gold_status": "requires_review_no_comment_pair"
+      }
+    }
+  ],
+  "input_boundary": "Only idea_text plus temporal/exclusion filters enter the model. Never include review_only, source identity, gold, preflight hints or aliases rationale."
+}

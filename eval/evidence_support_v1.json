@@ -1,0 +1,317 @@
+[
+  {
+    "phase": "baseline",
+    "runtime": "codex",
+    "case_id": "retro-institutions",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:donohue2001crime:DID-CONTINUOUS": "DID-CONTINUOUS",
+      "T:donohue2001crime:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+      "T:donohue2001crime:DID-MEASUREMENT:1": "DID-MEASUREMENT",
+      "T:donohue2001crime:DID-MEASUREMENT:5": "DID-MEASUREMENT"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "IV-INFERENCE-LEVERAGE",
+      "IV-WEAK"
+    ]
+  },
+  {
+    "phase": "baseline",
+    "runtime": "codex",
+    "case_id": "retro-rainfall",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP",
+      "T:donohue2001crime:DID-INFERENCE:1": "DID-INFERENCE"
+    },
+    "hit_motifs_observed_in_tools": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "ANY-DYNAMICS"
+    ]
+  },
+  {
+    "phase": "baseline",
+    "runtime": "codex",
+    "case_id": "retro-abortion",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "DID-CONCURRENT",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ]
+  },
+  {
+    "phase": "baseline",
+    "runtime": "claude",
+    "case_id": "retro-institutions",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION"
+    ],
+    "hit_motifs_not_observed_in_tools": []
+  },
+  {
+    "phase": "baseline",
+    "runtime": "claude",
+    "case_id": "retro-rainfall",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:acemoglu2001institutions:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP",
+      "T:card2001immigrant:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:donohue2001crime:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:donohue2001crime:ANY-DYNAMICS:1": "ANY-DYNAMICS"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DYNAMICS",
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "hit_motifs_not_observed_in_tools": []
+  },
+  {
+    "phase": "baseline",
+    "runtime": "claude",
+    "case_id": "retro-abortion",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP"
+    },
+    "hit_motifs_observed_in_tools": [],
+    "hit_motifs_not_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "DID-CONCURRENT",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ]
+  },
+  {
+    "phase": "repaired",
+    "runtime": "codex",
+    "case_id": "retro-institutions",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:donohue2001crime:DID-CONTINUOUS": "DID-CONTINUOUS",
+      "T:donohue2001crime:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+      "T:donohue2001crime:DID-MEASUREMENT:1": "DID-MEASUREMENT",
+      "T:donohue2001crime:DID-MEASUREMENT:5": "DID-MEASUREMENT"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "IV-INFERENCE-LEVERAGE",
+      "IV-WEAK"
+    ]
+  },
+  {
+    "phase": "repaired",
+    "runtime": "codex",
+    "case_id": "retro-rainfall",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP",
+      "T:donohue2001crime:DID-INFERENCE:1": "DID-INFERENCE"
+    },
+    "hit_motifs_observed_in_tools": [
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "ANY-DYNAMICS"
+    ]
+  },
+  {
+    "phase": "repaired",
+    "runtime": "codex",
+    "case_id": "retro-abortion",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "DID-CONCURRENT",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ]
+  },
+  {
+    "phase": "repaired",
+    "runtime": "claude",
+    "case_id": "retro-institutions",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "hit_motifs_not_observed_in_tools": [
+      "IV-INFERENCE-LEVERAGE"
+    ]
+  },
+  {
+    "phase": "repaired",
+    "runtime": "claude",
+    "case_id": "retro-rainfall",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:acemoglu2001institutions:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+      "T:acemoglu2001institutions:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP",
+      "T:card2001immigrant:ANY-DYNAMICS": "ANY-DYNAMICS",
+      "T:donohue2001crime:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+      "T:donohue2001crime:ANY-DYNAMICS:1": "ANY-DYNAMICS"
+    },
+    "hit_motifs_observed_in_tools": [
+      "ANY-DYNAMICS",
+      "IV-INSTRUMENT-SPEC"
+    ],
+    "hit_motifs_not_observed_in_tools": []
+  },
+  {
+    "phase": "repaired",
+    "runtime": "claude",
+    "case_id": "retro-abortion",
+    "runtime_status": "completed",
+    "retrieved_threat_cards": {
+      "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+      "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+      "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+      "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+      "T:acemoglu2001institutions:IV-OLS-GAP:1": "IV-OLS-GAP"
+    },
+    "hit_motifs_observed_in_tools": [],
+    "hit_motifs_not_observed_in_tools": [
+      "ANY-DATA-ERROR",
+      "DID-CONCURRENT",
+      "DID-INFERENCE",
+      "DID-MEASUREMENT",
+      "DID-PT-TREND"
+    ]
+  }
+]

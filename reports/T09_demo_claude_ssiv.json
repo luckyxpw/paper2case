@@ -1,0 +1,120 @@
+{
+  "runtime": "claude",
+  "scenario": "ssiv",
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-execution-ci5o7iu6",
+  "status": "completed",
+  "resumed": false,
+  "draft": {
+    "elapsed_seconds": 531.375,
+    "request_hash": "0f50621b5f424b24272060108f47b0cd05b7d431712b29854ade5bc2ac2fc254",
+    "recovered_rejected_plan": false,
+    "cached": false,
+    "artifact_writer": "runtime",
+    "native_plan_existed": true,
+    "confirmation_choices": [
+      "确认①：按草稿检索（推荐）——以 SSIV QuerySpec（x=地区就业调整 d，y=地区结果 y）直接检索 A/B/D。",
+      "确认②：保留原 SSIV 设计（推荐）——主结果用冲击层面 IV（ssiv_shock_level）+ Rotemberg 权重与冲击平衡诊断；份额外生性/机械相关作敏感性或待补。",
+      "确认③：按当前台账定稿（推荐）——ledger.md 十列台账定稿，保留预趋势待补、留一模板未实现、相对效应限定等待解决项。",
+      "确认④：按方案接入数据（推荐）——采用 plan.json（main=ssiv_shock_level；diagnostics=ssiv_rotemberg, ssiv_shock_balance）与 data_request.md 的数据清单。"
+    ],
+    "tool_names": [
+      "Skill",
+      "mcp__paper2case__list_taxonomy",
+      "Write",
+      "mcp__paper2case__search_same_question",
+      "mcp__paper2case__search_isomorphic_threats",
+      "mcp__paper2case__get_base_rates",
+      "mcp__paper2case__get_base_rates",
+      "mcp__paper2case__get_base_rates",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__get_card",
+      "mcp__paper2case__list_diagnostics",
+      "Write",
+      "Write",
+      "Write",
+      "StructuredOutput"
+    ],
+    "actual_model": "claude-opus-4-8",
+    "default_model_selector": null
+  },
+  "plan_path": "${LOCALAPPDATA}/Temp/p2c-execution-ci5o7iu6/paper2case_outputs/study/plan.json",
+  "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-ci5o7iu6/paper2case_outputs/study/report.md",
+  "elapsed_seconds": 703.422,
+  "cumulative_elapsed_seconds": 703.422,
+  "execution_elapsed_seconds": 172.047,
+  "execution_cached": false,
+  "execution_request_hash": "7a3a921a7fee57574d0d00c28ec1987c2a3a468c05b2486555bb5c8a9442fd78",
+  "confirmation_choice_5": "确认⑤（评测模式自动选推荐项）：选 ①「确认映射并运行（推荐）」。映射核对无误：unit→unit/cluster、time→time（单期=3）、y→outcome[0]、d→endog、x0→predetermined_vars、shares.csv(unit×shock,share)→shares_file、shocks.csv(shock,g)→shocks_file，缺失率0、两张辅助表结构正确；据此依次运行 00_setup、10_main 及两项诊断。",
+  "conclusion": "步骤8–9已真实执行完毕并由 check_results 自动回填。render_do_files 校验通过后，依次 run_stata 运行 01_datacheck（passed：缺失率0、n_units=300、n_periods=1 单期横截面、structure_ok=1）、00_setup（passed，无缺失包）、10_main、21_diag_ssiv_rotemberg、22_diag_ssiv_shock_balance（均 passed），再调用 check_results（status=checked，inputs_unchanged=true）生成 report.md 并回填 ledger.md。自动判定（未改动数值/规则）：主模板 ssiv_shock_level[y] beta=1.8、se=0.0143、fs_f=169.87、eff_n_shocks=29.76，pass_rule eff_n_shocks≥20 passed；ssiv_shock_balance joint_p≈1.0，joint_p≥0.10 passed → SSIV-SHOCKS 通过；ssiv_rotemberg 仅报告(na，top5 权重和0.667/负权重和-0.0045/α_sum=1/加权IV β=1.8) → SSIV-SHARES 待定；SSIV-INFERENCE、SSIV-INCOMPLETE-SHARES 记为“已处理（估计量或设定）”；IV-WEAK、SSIV-MECHANICAL、ANY-MISSING-INTERCEPT 待定。限制：诊断通过≠识别成立——eff_n_shocks/balance 通过不证明冲击外生，单期推断依赖冲击近似独立这一未验证假设；“已处理”不等于检验通过或识别成立；SSIV-SHARES 预趋势需处理前面板（ssiv_pretrend 待补数据）、SSIV-MECHANICAL 模板 implemented=false 未绕过；ANY-MISSING-INTERCEPT 属解读层，结论须限定为跨地区相对/LATE 效应；全部为模拟演示数据，不作实证结论。results/、logs/、执行前台账与 data/ 原件（SHA-256 已核）均保留，未写任何非模板代码。",
+  "execution_tools": [
+    "Skill",
+    "Read",
+    "Read",
+    "Read",
+    "Read",
+    "mcp__paper2case__render_do_files",
+    "mcp__paper2case__run_stata",
+    "Read",
+    "Read",
+    "Read",
+    "Read",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__run_stata",
+    "mcp__paper2case__check_results",
+    "Read",
+    "Read",
+    "StructuredOutput"
+  ],
+  "actual_execution_model": "claude-opus-4-8",
+  "process_summaries": [
+    {
+      "key": "setup",
+      "status": "passed",
+      "elapsed_seconds": 0.936,
+      "resumed": false
+    },
+    {
+      "key": "datacheck",
+      "status": "passed",
+      "elapsed_seconds": 1.823,
+      "resumed": false
+    },
+    {
+      "key": "ssiv_shock_level",
+      "status": "passed",
+      "elapsed_seconds": 3.517,
+      "resumed": false
+    },
+    {
+      "key": "ssiv_rotemberg",
+      "status": "passed",
+      "elapsed_seconds": 2.564,
+      "resumed": false
+    },
+    {
+      "key": "ssiv_shock_balance",
+      "status": "passed",
+      "elapsed_seconds": 7.587,
+      "resumed": false
+    }
+  ],
+  "statuses": {
+    "SSIV-INFERENCE": "已处理（估计量或设定）；ssiv_shock_level：使用 BHJ 冲击层面的 robust 标准误；以冲击近似独立为条件；不以 pass_rule 判定，不证明识别假设",
+    "ANY-MISSING-INTERCEPT": "待定；无可自动判定的模板结果",
+    "SSIV-INCOMPLETE-SHARES": "已处理（估计量或设定）；ssiv_shock_level：在 ssaggregate 残差化时控制各地区的基期份额和；不以 pass_rule 判定，不证明识别假设",
+    "SSIV-SHARES": "待定；ssiv_rotemberg[y] na top5_weight_sum=0.66704191, neg_weight_sum=-0.0044574448, top5_list=na, alpha_sum=1, weighted_iv_beta=1.8",
+    "IV-WEAK": "待定；无可自动判定的模板结果",
+    "SSIV-MECHANICAL": "待定；无可自动判定的模板结果",
+    "SSIV-SHOCKS": "通过；ssiv_shock_level[y] passed beta=1.8, se=0.014308668, eff_n_shocks=29.763436, fs_f=169.87454; ssiv_shock_balance[y] passed joint_p=0.99999998"
+  },
+  "required_execution_calls_observed": true,
+  "all_stata_jobs_passed": true,
+  "exceeds_1200_seconds": false,
+  "report_sha256": "a15adea9a0d4e65fdb1f640a3595e972da980bf21c1c341d06995e7eb9157cbc"
+}

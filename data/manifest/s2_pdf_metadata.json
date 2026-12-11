@@ -1,0 +1,141 @@
+{
+  "acemoglu2001institutions": {
+    "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+    "authors": "Daron Acemoglu; Simon Johnson; James A. Robinson",
+    "year": 2000,
+    "venue": "NBER Working Paper 7771",
+    "metadata_pages": [
+      1
+    ],
+    "version": "June 2000 working paper; cover text encoding damaged; metadata visually checked",
+    "pdf_sha256": "4bfc8b943a19aa8295aa52764bb1c1221ce91de42a2b35e97c467a10a38d1280",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "albouy2012institutions": {
+    "title": "The Colonial Origins of Comparative Development: An Investigation of the Settler Mortality Data",
+    "authors": "David Albouy",
+    "year": 2006,
+    "venue": "UC Berkeley CIDER Working Paper",
+    "metadata_pages": [
+      1,
+      2
+    ],
+    "version": "Revised May 2006; eScholarship cover publication date 2006-05-01",
+    "pdf_sha256": "4144f7261c330ee3c237855be66b9efef136fc2e11a9b67d4933c3ed16fba070",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "acemoglu2012institutions": {
+    "title": "The Colonial Origins of Comparative Development: An Empirical Investigation: Reply",
+    "authors": "Daron Acemoglu; Simon Johnson; James A. Robinson",
+    "year": 2012,
+    "venue": "American Economic Review",
+    "doi": "10.1257/aer.102.6.3077",
+    "metadata_pages": [
+      1
+    ],
+    "version": "AER 102(6):3077-3110, October 2012",
+    "pdf_sha256": "5c4f73bb5d5fc10f8b12fe9650830a767a06e1071669220e1d59083a214c0f44",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "miguel2004conflict": {
+    "title": "Economic Shocks and Civil Conflict: An Instrumental Variables Approach",
+    "authors": "Edward Miguel; Shanker Satyanath; Ernest Sergenti",
+    "year": 2004,
+    "venue": "Journal of Political Economy",
+    "metadata_pages": [
+      1
+    ],
+    "version": "JPE 112(4), 2004",
+    "pdf_sha256": "c907bff85acf9715c050a3bf0fd534f3d50d2c72ae1cb0a310f4b6461249e7ce",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "ciccone2011conflict": {
+    "title": "Economic Shocks and Civil Conflict: A Comment",
+    "authors": "Antonio Ciccone",
+    "year": 2011,
+    "venue": "American Economic Journal: Applied Economics",
+    "doi": "10.1257/app.3.4.215",
+    "metadata_pages": [
+      1
+    ],
+    "version": "AEJ Applied 3(4):215-227, October 2011",
+    "pdf_sha256": "6bb7c1813e97f317ecc0681be7513126e8559004246a48eaa4df213b94e5343b",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "miguel2011conflict": {
+    "title": "Re-examining Economic Shocks and Civil Conflict",
+    "authors": "Edward Miguel; Shanker Satyanath",
+    "year": 2011,
+    "venue": "American Economic Journal: Applied Economics",
+    "doi": "10.1257/app.3.4.228",
+    "metadata_pages": [
+      1
+    ],
+    "version": "AEJ Applied 3(4):228-232, October 2011",
+    "pdf_sha256": "993560f3feafe57a97731411ecbcf0229faeb650e7d853dade50c4c2acc1f428",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "donohue2001crime": {
+    "title": "The Impact of Legalized Abortion on Crime",
+    "authors": "John J. Donohue III; Steven D. Levitt",
+    "year": 2000,
+    "venue": "NBER Working Paper 8004",
+    "metadata_pages": [
+      1
+    ],
+    "version": "November 2000 working paper; cover text encoding damaged; metadata visually checked",
+    "pdf_sha256": "254571d34fd7d28aca31beae4157f51e868cd5b007acc669f9e1aaf40b710cc0",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "foote2008crime": {
+    "title": "The Impact of Legalized Abortion on Crime: Comment",
+    "authors": "Christopher L. Foote; Christopher F. Goetz",
+    "year": 2008,
+    "venue": "Federal Reserve Bank of Boston Working Paper 05-15",
+    "metadata_pages": [
+      1
+    ],
+    "version": "This version: January 31, 2008; revised WP 05-15",
+    "pdf_sha256": "10f7d3157af7825f12b4113b6d7bc57f1edb8942c51f2b026f573fcba9d9c5e5",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "donohue2008crime": {
+    "title": "Measurement Error, Legalized Abortion, the Decline in Crime: A Response to Foote and Goetz (2005)",
+    "authors": "John J. Donohue III; Steven D. Levitt",
+    "year": 2006,
+    "venue": "",
+    "metadata_pages": [
+      1
+    ],
+    "version": "January 2006 working paper",
+    "pdf_sha256": "8b6347b555f207c1c92c3ae9cee01db58b1e42c4034dd3991033eac818dfc034",
+    "metadata_method": "checked PDF title/cover page"
+  },
+  "levitt1997police": {
+    "title": "Using Electoral Cycles in Police Hiring to Estimate the Effect of Police on Crime",
+    "authors": "Steven D. Levitt",
+    "year": 1997,
+    "venue": "American Economic Review",
+    "source_version": "AER 87(3), 270-290; JSTOR scan with user-supplied OCR",
+    "pdf_sha256": "70d3dc091dd6e6794e6937d55a3208b61c73c79f4609f3b03843fa9ae74f5db2",
+    "verified_by": "reviews/T10_review.md (2026-11-18 OCR approval); cover/title/author read locally"
+  },
+  "mccrary2002police": {
+    "title": "Using Electoral Cycles in Police Hiring to Estimate the Effect of Police on Crime: Comment",
+    "authors": "Justin McCrary",
+    "year": 2002,
+    "venue": "American Economic Review",
+    "source_version": "AER 92(4), 1236-1243",
+    "pdf_sha256": "69d7e27904901973573f2730b654b5ab3cc70fbeac1e923ef97cfc2de2802f96",
+    "verified_by": "reviews/T10_review.md (2026-11-18 OCR approval); cover/title/author read locally"
+  },
+  "levitt2002police": {
+    "title": "Using Electoral Cycles in Police Hiring to Estimate the Effects of Police on Crime: Reply",
+    "authors": "Steven D. Levitt",
+    "year": 2002,
+    "venue": "American Economic Review",
+    "source_version": "AER 92(4), 1244-1250",
+    "pdf_sha256": "6089639e1d8861ba23c811ab9417989fb087c8acd0868fd9aa469849a6f956a9",
+    "verified_by": "reviews/T10_review.md (2026-11-18 OCR approval); cover/title/author read locally"
+  }
+}

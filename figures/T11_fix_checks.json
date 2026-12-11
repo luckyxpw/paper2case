@@ -1,0 +1,65 @@
+{
+  "workspace": "${PROJECT_ROOT}",
+  "svg": {
+    "text_elements": 30,
+    "forbidden_token_counts": {
+      "foreignObject": 0,
+      "switch": 0,
+      "Text is not SVG": 0
+    },
+    "copies_identical": true,
+    "embedded_diagram": true,
+    "width": "1136px",
+    "height": "1140px",
+    "geometry_labels_and_links_match_T11": true
+  },
+  "rendering": {
+    "mupdf_version": "1.28.2",
+    "drawio_version": "32.6.10",
+    "baseline": "figures/T11_fix_baseline_mupdf.png",
+    "mupdf": "figures/T11_fix_native_mupdf.png",
+    "drawio": "figures/T11_fix_native_drawio.png",
+    "visual_review": "Both final renders inspected: Chinese, filenames, arrows and checkpoints visible; no clipping or overlaps."
+  },
+  "pytest": {
+    "passed": 440,
+    "seconds": 236.02
+  },
+  "protected_files": {
+    "uv.lock": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "6728f2479c579d8bd0e033149482322ced8ec888c7e176ea291a27500b72dfa7"
+    },
+    "pyproject.toml": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "aa3f13857cf8552ab7ff80d60f2c9e69ba3315239570f6d661ba21dc68976ff3"
+    },
+    "docs/PLAN_v1.md": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "c5af28d69d30fb4e5aafcf4bfdbd63f6a82d76f9ef049580eb83d851b455c36d"
+    },
+    "docs/STATUS.md": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "340b18834f5b8c631b4b9de98500c39a7bea26b7efbb4e039582f5af8d53f909"
+    },
+    "specs/threat_taxonomy_v1.yaml": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8"
+    },
+    "specs/diagnostics_v1.yaml": {
+      "matches_review_commit_normalized_newlines": true,
+      "sha256": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6"
+    }
+  },
+  "llm_calls": 0,
+  "usage": {
+    "lines": 379,
+    "sha256": "17bde8d24a3dfea8c14e43190b0da54be4931c34e055d71fa31cff6ab2ed76eb"
+  },
+  "uv_local_python_dry_run": {
+    "exit_code": 0,
+    "offline": true
+  },
+  "tag_old_commit": "fb17a19babf84c7e358534110db97b92176efd32",
+  "tag_old_object": "30344697314615fb29fb9d45a64cb48f40f42375"
+}

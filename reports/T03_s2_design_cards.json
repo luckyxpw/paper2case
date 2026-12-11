@@ -1,0 +1,286 @@
+[
+  {
+    "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+    "authors": [
+      "Daron Acemoglu",
+      "Simon Johnson",
+      "James A. Robinson"
+    ],
+    "year": 2000,
+    "venue": "NBER Working Paper 7771",
+    "doi": null,
+    "research_question": "What is the causal effect of institutions (property-rights protection / constraints on government expropriation) on current cross-country differences in income per capita, given that institutions are plausibly endogenous to economic outcomes?",
+    "x_concept": "Quality of institutions, specifically protection of property rights and constraints against government expropriation in a country today",
+    "y_concept": "Long-run economic performance, measured as current income per capita",
+    "x_variable": "Average Protection Against Expropriation Risk, 1985-1995, from Political Risk Services (0-10 scale, higher = more protection), instrumented by the log of settler mortality rates faced by European colonizers between the 17th and 19th centuries",
+    "y_variable": "Log GDP per capita (PPP basis) in 1995, from the World Bank's World Development Indicators",
+    "jel_source": "inferred",
+    "x_jel": [
+      "P14",
+      "O43",
+      "H11"
+    ],
+    "y_jel": [
+      "O40",
+      "O11",
+      "N10"
+    ],
+    "unit_of_analysis": "Country (cross-section)",
+    "sample_scope": "64 former European colonies (base sample) for which settler mortality, institutions, and GDP data are available; outcomes measured in 1995, institutions averaged 1985-1995, instrument constructed from 17th-19th century mortality records of soldiers, bishops, and sailors.",
+    "design": "IV",
+    "design_subtype": "historical_iv",
+    "variation_source": "Cross-country variation in the mortality rates faced by potential European settlers at the time of colonization (driven largely by the disease environment, e.g. malaria and yellow fever), which shaped whether Europeans settled and built property-rights-protecting institutions (\"Neo-Europes\") or set up extractive states, with these early institutional choices persisting into the present.",
+    "main_spec": "Two-stage least squares (2SLS) estimation of log yi = µ + αRi + Xi'γ + εi, where Ri (protection against expropriation risk, 1985-1995) is treated as endogenous and instrumented by log settler mortality (log Mi) via Ri = ζ + β log Mi + Xi'δ + vi; baseline specification uses the 64-country sample of former colonies with no additional controls, with further columns adding latitude, excluding Neo-Europes or Africa, and adding continent dummies.",
+    "key_result": "The 2SLS coefficient on protection against expropriation is 0.95 (s.e.=0.16) in the baseline specification, larger than the corresponding OLS estimate of 0.52, implying a 171 log point gap between countries at the 25th and 75th percentiles of the institutions distribution versus an actual 185 log point gap, so differences in institutions account for roughly three-quarters of cross-country income differences; the result is robust to dropping Neo-Europes or Africa, adding latitude/continent dummies, controlling for colonizer identity, legal origin, religion, climate, current disease environment, and European descent, and passes overidentification tests using early institutions and settlement shares as additional instruments.",
+    "evidence": [
+      {
+        "quote": "We use data on the mortality rates of soldiers, bishops, and sailors stationed in the colonies between the 17th and 19th centuries, largely based on the work of the historian Philip Curtin.",
+        "page": 4,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Our most parsimonious speciﬁcation is to regress current performance on current in-stitutions, and instrument the latter by settler mortality rates.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The ﬁrst-stage relationship between this measure of institutions and settler mortality is strong.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Using this speciﬁcation, we ﬁnd that institutions are a major determinant of per capita income.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The ﬁrst column is for the whole sample, and column 2 is for our base sample, limited to the 64 countries that were ex-colonies and for which we have settler mortality, institutions and GDP data.",
+        "page": 13,
+        "verified": false,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We use a variety of variables to capture institutional diﬀerences. Our main variable, reported in the second row,  is an index of protection against expropriation.",
+        "page": 14,
+        "verified": false,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Column 1 displays the strong ﬁrst-stage relationship between (log) settler mortality and current institutions in our base sample, also shown in Table 3.",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "This estimate is highly signiﬁcant with a standard error of 0.16, and in fact larger than the OLS estimates reported in Table 2.",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Therefore, these estimates suggest that over three-quarters of the income per capita diﬀerences across countries is due to diﬀerences in institutions.",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:acemoglu2001institutions",
+    "paper_id": "acemoglu2001institutions",
+    "source": "self",
+    "ccie_paper_id": "w7771",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:53:00.144036Z",
+      "manifest_year": 2000
+    }
+  },
+  {
+    "title": "Economic Shocks and Civil Conflict: An Instrumental Variables Approach",
+    "authors": [
+      "Edward Miguel",
+      "Shanker Satyanath",
+      "Ernest Sergenti"
+    ],
+    "year": 2004,
+    "venue": "Journal of Political Economy",
+    "doi": null,
+    "research_question": "Does economic growth causally affect the likelihood of civil conflict in sub-Saharan Africa, once the endogeneity of growth to conflict and omitted-variable bias are addressed?",
+    "x_concept": "Exogenous shocks to per capita economic growth, instrumented by rainfall growth variation",
+    "y_concept": "Incidence (and onset) of civil conflict",
+    "x_variable": "Annual per capita GDP growth rate (current and one-year lagged), instrumented with current and lagged proportional rainfall growth",
+    "y_variable": "Binary indicator for civil conflict in country-year (PRIO/Uppsala ≥25 battle deaths, and alternatively ≥1,000 deaths), plus conflict onset indicator",
+    "jel_source": "inferred",
+    "x_jel": [
+      "O47",
+      "O55"
+    ],
+    "y_jel": [
+      "D74",
+      "O55"
+    ],
+    "unit_of_analysis": "Country-year",
+    "sample_scope": "41 sub-Saharan African countries, 1981–1999 (743 country-year observations)",
+    "design": "IV",
+    "design_subtype": "weather_iv",
+    "variation_source": "Year-to-year proportional changes in national rainfall (current and one-year lagged), exploiting sub-Saharan Africa's heavy reliance on rain-fed, non-irrigated agriculture, used as instruments for per capita GDP growth in a two-stage least squares framework.",
+    "main_spec": "Second-stage IV-2SLS regression of the civil conflict indicator on current and lagged per capita GDP growth (instrumented by current and lagged rainfall growth), with country fixed effects, country-specific linear time trends, and Huber robust standard errors clustered at the country level; some specifications add country control variables (log GDP per capita, democracy, ethnolinguistic and religious fractionalization, oil-exporter status, log mountainous terrain, log population).",
+    "key_result": "IV-2SLS fixed-effects estimates show a one-percentage-point decline in GDP growth raises the probability of civil conflict (≥25 battle deaths) by over two percentage points; a five-percentage-point negative growth shock increases conflict incidence by more than 12 percentage points the following year, an increase of nearly one-half relative to the average incidence—substantially larger in magnitude than the corresponding (statistically insignificant) OLS estimates.",
+    "evidence": [
+      {
+        "quote": "We use rainfall variation as an instrumental variable for economic\ngrowth in 41 African countries during 1981–99.",
+        "page": 1,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Weather shocks are plausible instruments for growth in gross domestic product in economies that largely rely on rain-fed agriculture, that is, neither have extensive irrigation systems nor are heavily industrialized.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Using the comprehensive new database of conﬂicts developed by the International Peace Research Institute of Oslo, Norway, and the University of Uppsala, Sweden, we ﬁnd that GDP growth is signiﬁcantly negatively related to the incidence of civil conﬂict in sub-Saharan Africa during the period 1981–99 across a range of regression speciﬁcations, including some with country ﬁxed effects.",
+        "page": 3,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The relationship between GDP growth and the incidence of civil wars is extremely strong: a ﬁve-percentage-point drop in annual eco-\nnomic growth increases the likelihood of a civil conﬂict (at least 25 deaths per year) in the following year by over 12 percentage points—which amounts to an increase of more than one-half in the likelihood of civil war.",
+        "page": 3,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The ﬁrst-stage relationship between rainfall and income growth is strongly positive: current and lagged rainfall growth are both signiﬁ-\ncantly related to income growth at over 95 percent conﬁdence (re-\ngression 1 in table 2), and this relationship is robust to the inclusion of country controls (regression 2) and ﬁxed effects (regression 3).",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "An instrumental variable estimate including country controls yields point estimates of  2.25 (standard error 1.07) on lagged growth, which is signiﬁcant at 95 percent conﬁdence, and  0.41 (standard error 1.48) on current growth (regression 5 of table 4).",
+        "page": 15,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The size of the estimated impact of lagged economic growth on con-\nﬂict is huge: when we focus on the IV-2SLS ﬁxed-effects speciﬁcation as our benchmark, the point estimate indicates that a one-percentage-\npoint decline in GDP increases the likelihood of civil conﬂict by over two percentage points.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Thus a ﬁve-percentage-point decline in lagged growth—which is somewhat less than one standard deviation in annual per capita growth (table 1)—leads to a greater than 12-percentage-point increase in the incidence of civil war, an increase of nearly one-half of the average likelihood of conﬂict.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:miguel2004conflict",
+    "paper_id": "miguel2004conflict",
+    "source": "self",
+    "ccie_paper_id": null,
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:53:05.388903Z",
+      "manifest_year": 2004
+    }
+  },
+  {
+    "title": "The Impact of Legalized Abortion on Crime",
+    "authors": [
+      "John J. Donohue III",
+      "Steven D. Levitt"
+    ],
+    "year": 2000,
+    "venue": "NBER Working Paper 8004",
+    "doi": null,
+    "research_question": "Did the legalization of abortion in the early 1970s (via Roe v. Wade and earlier state reforms) contribute to the sharp decline in U.S. crime rates observed since the early 1990s, by altering the size and composition of birth cohorts that later reached high-crime ages?",
+    "x_concept": "State-level legalized abortion exposure of birth cohorts in the early-to-mid 1970s and early 1980s",
+    "y_concept": "State per-capita crime rates (violent crime, property crime, murder) and age-specific arrest rates in the 1980s-1990s",
+    "x_variable": "\"Effective\" abortion rate: a weighted average of lagged state abortion rates per 1,000 live births, with weights equal to the share of national arrests (for a given crime category) attributable to each age cohort; in Table VII, the actual (non-weighted) state abortion rate per 1,000 live births for a cohort's birth year",
+    "y_variable": "Natural log of violent crime, property crime, and murder per capita at the state-year level; natural log of age-specific arrest rates per capita (under/over age 25) and raw arrest counts by state-year-single age",
+    "jel_source": "inferred",
+    "x_jel": [
+      "J13",
+      "I18",
+      "K36"
+    ],
+    "y_jel": [
+      "K42",
+      "K14"
+    ],
+    "unit_of_analysis": "State-year (annual state-level panel) for the main crime regressions; state-birth-cohort-year for the single-year-of-age arrest analysis",
+    "sample_scope": "50 U.S. states plus the District of Columbia; annual panel 1985-1997 for the main crime regressions (663 state-year observations), 1985-1996 for age-specific arrest regressions, and single-year-of-age arrest data for ages 15-24 over 1985-1996; abortion exposure measured from legalization beginning in 1970 (five early-legalizing states) and 1973 (Roe v. Wade) through the early 1980s",
+    "design": "DID",
+    "design_subtype": "continuous_treatment; triple_diff; staggered",
+    "variation_source": "Cross-state and over-time variation in lagged state abortion rates following staggered legalization (five states in 1970 versus the rest of the nation after Roe v. Wade in 1973), combined with the assumed 15-20 year lag before abortion-affected cohorts reach high-crime ages, generating variation in the state-year \"effective abortion rate\" used as the continuous treatment; additional identification comes from comparing arrest-rate responses of cohorts born after legalization to those born before, within the same state and year.",
+    "main_spec": "ln(crime per capita)_st = b1*EffectiveAbortion_st + X_st*b + state fixed effects + year fixed effects + error, estimated by weighted least squares (weights = state population) with a Bhargava et al. (1982) panel correction for serial correlation; X includes lagged log prisoners and police per capita, state unemployment rate, log per-capita income, poverty rate, lagged AFDC generosity, a shall-issue concealed-handgun-law indicator, and per-capita beer consumption. A parallel specification (equation 3) uses ln(arrests) by state-year-single-age-cohort with state (or state-age), year-cohort, and state-year interaction controls.",
+    "key_result": "The effective abortion rate coefficient is negative and highly significant in all crime categories; an increase in the effective abortion rate of 100 per 1,000 live births is associated with reductions of about 12 percent in murder, 13 percent in violent crime, and 9 percent in property crime, with results robust across numerous sensitivity checks (dropping outlier states, migration correction, region-year interactions, unweighted regressions). Arrest-by-age results show the abortion-rate effect is concentrated among cohorts born after legalization (ages under 25) and is statistically indistinguishable from zero for older cohorts, reinforcing a causal interpretation; the authors estimate legalized abortion may account for roughly half of the overall crime decline between 1991 and 1997.",
+    "evidence": [
+      {
+        "quote": "Third, our more formal analysis shows that higher rates of abortion in a state in the 1970s and early 1980s are strongly linked to lower crime over the period from 1985 to 1997.",
+        "page": 6,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "According to our estimates, as shown on Table II, states with high rates of abortion have experienced a roughly 30 percent drop in crime relative to low-abortion regions since 1985.",
+        "page": 6,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "First, there is no relationship between abortion rates in the mid-1970s and crime changes between 1972 and 1985 (prior to the point when the abortion-affected cohorts have reached the age of significant criminal involvement).",
+        "page": 6,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "As noted earlier in the paper, five states (Alaska, California, Hawaii, New York, and Washington) legalized or quasi-legalized abortion around 1970; in the remaining states, abortion did not become legal until 1973.",
+        "page": 21,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "In what follows, we explore this relationship more systematically by using a panel data analysis to relate state abortion rates after Roe v. Wade to state-level changes in crime over the period from 1985 through 1997.",
+        "page": 24,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "All regressions are weighted least squares with weights based on state populations.",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "An increase in the effective abortion rate of 100 per 1000 live births (the mean effective abortion rate in 1997 for violent crime is 180 with a standard deviation of 96 across states) is associated with a reduction of 12 percent in murder, 13 percent in violent crime, and 9 percent in property crime.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The basic specification used to explain state arrest rates by age category are identical to the crime regressions in the preceding section, except that the dependent variable is the (natural log of the) arrest rate per capita for those under age 25 rather than the overall crime rate for all ages, and 1997 is excluded from the sample because the necessary arrest data is not yet available.",
+        "page": 31,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:donohue2001crime",
+    "paper_id": "donohue2001crime",
+    "source": "self",
+    "ccie_paper_id": null,
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:54:47.192209Z",
+      "manifest_year": 2000
+    }
+  }
+]

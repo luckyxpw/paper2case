@@ -1,0 +1,16 @@
+{
+  "initialize_seconds": 2.629,
+  "total_seconds": 2.637,
+  "tools": [
+    "search_same_question",
+    "search_isomorphic_threats",
+    "get_base_rates",
+    "grep_kb",
+    "list_taxonomy",
+    "get_card",
+    "list_diagnostics",
+    "render_do_files",
+    "run_stata",
+    "check_results"
+  ]
+}

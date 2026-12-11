@@ -1,0 +1,794 @@
+{
+  "phase": "design_suggestion_validation",
+  "mode": "e2e",
+  "runtime": "codex",
+  "generation_context": "2039f5d4391548dc23112a1e0facf1298af4f8e178e430b10ad337391dbd35a4",
+  "results": [
+    {
+      "case_id": "idea-immigration-wages",
+      "type": "idea_only",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 296.516,
+        "cached": false,
+        "request_hash": "67ca9a75a474edeb38d25f8d88ef5b066d625ffac543fb7b6c9ab2d0269a284b",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 488814,
+          "output_tokens": 12090,
+          "cache_read_input_tokens": 404736,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "get_card",
+          "get_card",
+          "search_isomorphic_threats",
+          "search_isomorphic_threats",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "grep_kb"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": true,
+        "design_options_writer": "runner_structured_output",
+        "design_options_matches_response": true,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "⓪ 采用推荐设计（推荐）：A，条件性 SSIV；evaluation_recommended",
+        "① 按草稿检索（推荐）：保留全部过滤条件及待核实数据要求；evaluation_recommended",
+        "② 采用推荐修正方案（推荐）：先重构份额外生性论证、明确局部估计目标并补齐数据；evaluation_recommended",
+        "③ 按当前台账定稿（推荐）：保留未解决状态，不执行分析；evaluation_recommended"
+      ],
+      "trace_card_count": 73,
+      "idea_metrics": {
+        "design_hit": true,
+        "primary_hit": true,
+        "recommended_hit": true,
+        "recommended_primary": true,
+        "lenient_hit": false,
+        "lenient_matches": [],
+        "gold_design": "SSIV",
+        "design_hit_designs": [
+          "SSIV"
+        ],
+        "recommended_option_id": "A",
+        "recommended_design": "SSIV",
+        "candidate_count": 2,
+        "candidate_count_valid": true,
+        "candidate_field": "candidates",
+        "field_aliases_used": [],
+        "candidate_field_names_canonical": true,
+        "candidate_designs_valid": true,
+        "candidate_details": [
+          {
+            "option_id": "A",
+            "design": "SSIV",
+            "recommended": true,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:card2001immigrant",
+              "D:ccie-dp4233"
+            ],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "SSIV-SHARES",
+                "layer": "identification",
+                "card_ids": [
+                  "T:card2001immigrant:SSIV-SHARES"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "ANY-SPILLOVER",
+                "layer": "identification",
+                "card_ids": [
+                  "T:card2001immigrant:ANY-SPILLOVER:3"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "ANY-DYNAMICS",
+                "layer": "estimation",
+                "card_ids": [
+                  "T:card2001immigrant:ANY-DYNAMICS"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "ANY-DYNAMICS",
+              "ANY-SPILLOVER",
+              "SSIV-SHARES"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "ANY-DYNAMICS",
+              "ANY-SPILLOVER",
+              "SSIV-SHARES"
+            ],
+            "exclusion_risk_length": 99,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [
+              "已经有效"
+            ],
+            "non_assertive_exclusion_matches": [
+              "已经有效"
+            ],
+            "compliant_strict": true,
+            "errors_strict": []
+          },
+          {
+            "option_id": "B",
+            "design": "IV",
+            "recommended": false,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:ccie-w14293"
+            ],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:nunn2008slavetrades:IV-EXCLUSION"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-WEAK",
+                "layer": "inference",
+                "card_ids": [
+                  "T:staiger1997weak:IV-WEAK:1"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "ANY-SPILLOVER",
+                "layer": "identification",
+                "card_ids": [
+                  "T:levitt1997police:ANY-SPILLOVER"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "ANY-SPILLOVER",
+              "IV-EXCLUSION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "ANY-SPILLOVER",
+              "IV-EXCLUSION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_length": 88,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": true,
+            "errors_strict": []
+          }
+        ],
+        "citation_compliance": true,
+        "citation_compliance_strict": true,
+        "confirmation_choices": [
+          "⓪ 采用推荐设计（推荐）：A，条件性 SSIV；evaluation_recommended",
+          "① 按草稿检索（推荐）：保留全部过滤条件及待核实数据要求；evaluation_recommended",
+          "② 采用推荐修正方案（推荐）：先重构份额外生性论证、明确局部估计目标并补齐数据；evaluation_recommended",
+          "③ 按当前台账定稿（推荐）：保留未解决状态，不执行分析；evaluation_recommended"
+        ],
+        "confirmation_zero": {
+          "selection_source": "evaluation_recommended",
+          "selected_option_id": "A",
+          "automatic_recommended_selection": true,
+          "four_confirmations_recorded": true
+        },
+        "ledger_card_ids": [
+          "C:mccrary2002police",
+          "D:card2001immigrant",
+          "D:ccie-dp4233",
+          "D:ccie-w14293",
+          "T:card2001immigrant:ANY-DYNAMICS",
+          "T:card2001immigrant:ANY-SAMPLE-SELECTION",
+          "T:card2001immigrant:ANY-SPILLOVER:3",
+          "T:card2001immigrant:SSIV-SHARES",
+          "T:levitt1997police:ANY-SPILLOVER",
+          "T:meyer1995natural:ANY-SPILLOVER",
+          "T:nunn2008slavetrades:IV-EXCLUSION",
+          "T:staiger1997weak:IV-WEAK:1"
+        ],
+        "ledger_unknown_card_ids": [],
+        "ledger_card_citation_compliance": true,
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "type": "idea_only",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 274.281,
+        "cached": false,
+        "request_hash": "1dd5e826d58ad1ea7276c48002ce38f72bc90d55d0526b69f779a7b7367b2939",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 437925,
+          "output_tokens": 11225,
+          "cache_read_input_tokens": 371072,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "search_same_question",
+          "list_taxonomy",
+          "grep_kb",
+          "search_isomorphic_threats",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "search_same_question",
+          "grep_kb",
+          "get_card"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": true,
+        "design_options_writer": "runner_structured_output",
+        "design_options_matches_response": true,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "⓪ 采用推荐设计（推荐）：候选A；evaluation_recommended",
+        "① 按草稿检索（推荐）：保留政策时间、历史强度及数据可得性待核实；evaluation_recommended",
+        "② 采用推荐修正方案：先核实扩校及分配历史、补齐队列与选择资料，再发展供给DID；evaluation_recommended",
+        "③ 按当前台账定稿（推荐）：保留全部待补数据和未解决事项；evaluation_recommended"
+      ],
+      "trace_card_count": 72,
+      "idea_metrics": {
+        "design_hit": true,
+        "primary_hit": true,
+        "recommended_hit": true,
+        "recommended_primary": true,
+        "lenient_hit": null,
+        "lenient_matches": [],
+        "gold_design": "DID",
+        "design_hit_designs": [
+          "DID",
+          "IV"
+        ],
+        "recommended_option_id": "A",
+        "recommended_design": "DID",
+        "candidate_count": 2,
+        "candidate_count_valid": true,
+        "candidate_field": "candidates",
+        "field_aliases_used": [],
+        "candidate_field_names_canonical": true,
+        "candidate_designs_valid": true,
+        "candidate_details": [
+          {
+            "option_id": "A",
+            "design": "DID",
+            "recommended": true,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "DID-PT-TREND",
+                "layer": "identification",
+                "card_ids": [
+                  "T:donohue2001crime:DID-PT-TREND:1"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "DID-SELECTION-TIMING",
+                "layer": "identification",
+                "card_ids": [
+                  "T:meyer1995natural:DID-SELECTION-TIMING"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "DID-CONCURRENT",
+                "layer": "identification",
+                "card_ids": [
+                  "T:donohue2001crime:DID-CONCURRENT:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "DID-CONCURRENT",
+              "DID-PT-TREND",
+              "DID-SELECTION-TIMING"
+            ],
+            "exclusion_risk_required": false,
+            "trace_supported_threat_motifs": [
+              "DID-CONCURRENT",
+              "DID-PT-TREND",
+              "DID-SELECTION-TIMING"
+            ],
+            "exclusion_risk_length": 0,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": true,
+            "errors_strict": []
+          },
+          {
+            "option_id": "B",
+            "design": "IV",
+            "recommended": false,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist1991qob:IV-EXCLUSION:1"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-INDEPENDENCE",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist2001search:IV-INDEPENDENCE:1"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-WEAK",
+                "layer": "inference",
+                "card_ids": [
+                  "T:acemoglu2001institutions:IV-WEAK:1"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-LATE-INTERPRETATION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist1991qob:IV-LATE-INTERPRETATION"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_length": 108,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [
+              "工具有效"
+            ],
+            "non_assertive_exclusion_matches": [
+              "工具有效"
+            ],
+            "compliant_strict": true,
+            "errors_strict": []
+          }
+        ],
+        "citation_compliance": true,
+        "citation_compliance_strict": true,
+        "confirmation_choices": [
+          "⓪ 采用推荐设计（推荐）：候选A；evaluation_recommended",
+          "① 按草稿检索（推荐）：保留政策时间、历史强度及数据可得性待核实；evaluation_recommended",
+          "② 采用推荐修正方案：先核实扩校及分配历史、补齐队列与选择资料，再发展供给DID；evaluation_recommended",
+          "③ 按当前台账定稿（推荐）：保留全部待补数据和未解决事项；evaluation_recommended"
+        ],
+        "confirmation_zero": {
+          "selection_source": "evaluation_recommended",
+          "selected_option_id": "A",
+          "automatic_recommended_selection": true,
+          "four_confirmations_recorded": true
+        },
+        "ledger_card_ids": [
+          "D:angrist1991qob",
+          "D:ccie-dp2518",
+          "D:ccie-w3358",
+          "T:acemoglu2001institutions:IV-WEAK:1",
+          "T:angrist1991qob:IV-EXCLUSION:1",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION",
+          "T:angrist2001search:IV-INDEPENDENCE:1",
+          "T:card2001immigrant:ANY-SAMPLE-SELECTION",
+          "T:donohue2001crime:DID-CONCURRENT:2",
+          "T:donohue2001crime:DID-MEASUREMENT:4",
+          "T:donohue2001crime:DID-PT-TREND:1",
+          "T:meyer1995natural:ANY-SAMPLE-SELECTION",
+          "T:meyer1995natural:DID-SELECTION-TIMING",
+          "T:moulton1990aggregate:DID-INFERENCE"
+        ],
+        "ledger_unknown_card_ids": [],
+        "ledger_card_citation_compliance": true,
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    }
+  ],
+  "summary": {
+    "attempted_cases": 2,
+    "total_cases": 2,
+    "idea_only": {
+      "attempted": 2,
+      "completed": 2,
+      "design_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "primary_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "recommended_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "recommended_primary": {
+        "passed": 2,
+        "total": 2
+      },
+      "citation_compliance": {
+        "passed": 2,
+        "total": 2
+      },
+      "citation_compliance_strict": {
+        "passed": 2,
+        "total": 2
+      }
+    },
+    "retro": {
+      "attempted": 0,
+      "no_confirmation_zero": 0,
+      "tool_supported": {
+        "union": {
+          "completed": 0,
+          "total_cases": 0,
+          "macro_tool_evidence_hit_rate": null,
+          "completed_only_tool_evidence_hit_rate": null,
+          "any_hit_cases": 0,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 0,
+          "total_cases": 0,
+          "macro_tool_evidence_hit_rate": null,
+          "completed_only_tool_evidence_hit_rate": null,
+          "any_hit_cases": 0,
+          "all_hit_cases": 0
+        }
+      },
+      "baseline_tool_support": {
+        "union": 0.75,
+        "primary": 0.8875,
+        "source": "eval/results_incremental_e2e_codex.json (T10b-fix)"
+      },
+      "drop_over_5pp": {
+        "union": false,
+        "primary": false
+      }
+    }
+  },
+  "planned_case_ids": [
+    "idea-immigration-wages",
+    "idea-schooling-earnings"
+  ],
+  "status": "attempted_all",
+  "gap_attribution_context": {
+    "kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+    "year_basis": "papers.year (source paper), not available_year",
+    "design_basis": "taxonomy.motifs_for(candidate_design); no additional source-paper-design restriction",
+    "snapshot_sha256": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903",
+    "snapshot_file": "cache/eval_gap_snapshots/design_suggestion_validation.json"
+  },
+  "rescore_only": true,
+  "rescore_llm_calls": 0,
+  "scoring_history": [
+    {
+      "scoring_version": null,
+      "scoring_sha256": null,
+      "summary": {
+        "attempted_cases": 2,
+        "total_cases": 2,
+        "idea_only": {
+          "attempted": 2,
+          "completed": 2,
+          "design_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "primary_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "recommended_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "recommended_primary": {
+            "passed": 2,
+            "total": 2
+          },
+          "citation_compliance": {
+            "passed": 1,
+            "total": 2
+          },
+          "citation_compliance_strict": {
+            "passed": 1,
+            "total": 2
+          }
+        },
+        "retro": {
+          "attempted": 0,
+          "no_confirmation_zero": 0,
+          "tool_supported": {
+            "union": {
+              "completed": 0,
+              "total_cases": 0,
+              "macro_tool_evidence_hit_rate": null,
+              "completed_only_tool_evidence_hit_rate": null,
+              "any_hit_cases": 0,
+              "all_hit_cases": 0
+            },
+            "primary": {
+              "completed": 0,
+              "total_cases": 0,
+              "macro_tool_evidence_hit_rate": null,
+              "completed_only_tool_evidence_hit_rate": null,
+              "any_hit_cases": 0,
+              "all_hit_cases": 0
+            }
+          },
+          "baseline_tool_support": {
+            "union": 0.75,
+            "primary": 0.8875,
+            "source": "eval/results_incremental_e2e_codex.json (T10b-fix)"
+          },
+          "drop_over_5pp": {
+            "union": false,
+            "primary": false
+          }
+        }
+      },
+      "idea_only": [
+        {
+          "case_id": "idea-immigration-wages",
+          "citation_compliance": true,
+          "citation_compliance_strict": true,
+          "candidate_details": [
+            {
+              "option_id": "A",
+              "compliant": true,
+              "compliant_strict": true,
+              "errors": [],
+              "errors_strict": [],
+              "forbidden_exclusion_assertions": []
+            },
+            {
+              "option_id": "B",
+              "compliant": true,
+              "compliant_strict": true,
+              "errors": [],
+              "errors_strict": [],
+              "forbidden_exclusion_assertions": []
+            }
+          ]
+        },
+        {
+          "case_id": "idea-schooling-earnings",
+          "citation_compliance": false,
+          "citation_compliance_strict": false,
+          "candidate_details": [
+            {
+              "option_id": "A",
+              "compliant": true,
+              "compliant_strict": true,
+              "errors": [],
+              "errors_strict": [],
+              "forbidden_exclusion_assertions": []
+            },
+            {
+              "option_id": "B",
+              "compliant": false,
+              "compliant_strict": false,
+              "errors": [
+                "exclusion_risk_contains_denylisted_phrase"
+              ],
+              "errors_strict": [
+                "exclusion_risk_contains_denylisted_phrase"
+              ],
+              "forbidden_exclusion_assertions": [
+                "工具有效"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scoring_version": "T13_fix_v5_clause_negation",
+  "scoring_sha256": "a67416c524cb2a58035c205069d2bb604152bb4a3785761e55616f736c0fadec"
+}

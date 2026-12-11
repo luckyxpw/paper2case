@@ -1,0 +1,100 @@
+{
+  "task": "T09-fix",
+  "status": "complete",
+  "review": "reviews/T09_review.md",
+  "review_commit": "08278c9",
+  "completed_demos": 4,
+  "required_demos": 4,
+  "latency_status": "completed",
+  "new_quota_rejections": 0,
+  "usage_before": 170,
+  "usage_after": 177,
+  "new_events": [
+    {
+      "run_id": "T09_draft_v1:claude:mpdta",
+      "request_hash": "963b408aea90bc8e4f5ab09535cecca3d510912656e54e47457bbfa52ca91087",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T09_execute_v1:claude:mpdta",
+      "request_hash": "32d4ff1bd88965058d774e8b1c98673ed80190a043c389bf769d613239635672",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T09_plan_repair_v1:claude:mpdta",
+      "request_hash": "470d6638ed45cb968a515c5982cfbe4c9cc386dd19031350f0a3505656f7bd77",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T09_execute_v1:claude:mpdta",
+      "request_hash": "74289f0af2b2dbf1c072b427dddd058ff41f3dac4f4c6ace16c952bf4f86a0be",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T09_draft_v1:claude:ssiv",
+      "request_hash": "0f50621b5f424b24272060108f47b0cd05b7d431712b29854ade5bc2ac2fc254",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T09_execute_v1:claude:ssiv",
+      "request_hash": "7a3a921a7fee57574d0d00c28ec1987c2a3a468c05b2486555bb5c8a9442fd78",
+      "success": true,
+      "error_type": null
+    },
+    {
+      "run_id": "T06_runtime_v1:claude:T09_get_card_latency",
+      "request_hash": "f5415b11fe8b803c803ea233d629ee6acf294759e1a7a360ced0330216556886",
+      "success": true,
+      "error_type": null
+    }
+  ],
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/diagnostics_v1.yaml": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8"
+  },
+  "codex_stata_recomputed": false,
+  "runtimes": [
+    {
+      "runtime": "codex",
+      "scenario": "mpdta",
+      "status": "completed",
+      "elapsed_seconds": 474.124,
+      "execution_elapsed_seconds": 107.75,
+      "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/report.md",
+      "report_sha256": "5e2569b21dd8026e5033315817d2076020fcbea550c0cc23722167359841730f"
+    },
+    {
+      "runtime": "codex",
+      "scenario": "ssiv",
+      "status": "completed",
+      "elapsed_seconds": 461.907,
+      "execution_elapsed_seconds": 101.297,
+      "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-fgtlpj4e/paper2case_outputs/study/report.md",
+      "report_sha256": "c97afc41c5a26ab6d957c4b9e5f5287df266452dcb6b4c8dd6b3db467b933e0c"
+    },
+    {
+      "runtime": "claude",
+      "scenario": "mpdta",
+      "status": "completed",
+      "elapsed_seconds": 1192.798,
+      "execution_elapsed_seconds": 286.516,
+      "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-3ek_59ub/paper2case_outputs/study/report.md",
+      "report_sha256": "8c0976f37c60acbce43799582895e52e5dee3bc0d08f74184683846e47536c80"
+    },
+    {
+      "runtime": "claude",
+      "scenario": "ssiv",
+      "status": "completed",
+      "elapsed_seconds": 703.422,
+      "execution_elapsed_seconds": 172.047,
+      "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-ci5o7iu6/paper2case_outputs/study/report.md",
+      "report_sha256": "a15adea9a0d4e65fdb1f640a3595e972da980bf21c1c341d06995e7eb9157cbc"
+    }
+  ]
+}

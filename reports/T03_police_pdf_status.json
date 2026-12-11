@@ -1,0 +1,8 @@
+{
+  "paper_id": "levitt1997police",
+  "still_excluded": "verified_by_user=false",
+  "pages": 46,
+  "pdf_sha256": "ce1ee1fdafc64f09220276e4efad5050d876abec5d6a176991e60d965a91c147",
+  "pages_with_text": 46,
+  "note": "PDF was replaced during execution; it is not an image-only negative test now. Synthetic image-only PDF tests enforce the no-OCR error."
+}

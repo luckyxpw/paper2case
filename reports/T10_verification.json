@@ -1,0 +1,36 @@
+{
+  "protected_unchanged": true,
+  "historical_text_unchanged_normalizing_newlines": {
+    "eval/cases_v1.jsonl": true,
+    "eval/results_baseline_retrieval.json": true,
+    "eval/results_baseline_e2e_codex.json": true,
+    "eval/results_baseline_e2e_claude.json": true,
+    "eval/results_repaired_retrieval.json": true,
+    "eval/results_repaired_e2e_codex.json": true,
+    "eval/results_repaired_e2e_claude.json": true,
+    "configs/config.yaml": true
+  },
+  "persisted_provider": "auto",
+  "corpus_dry_run": true,
+  "kb_dry_run": {
+    "status": "unchanged",
+    "dry_run": true,
+    "counts": {
+      "design_cards": 9725,
+      "threat_cards": 469,
+      "critique_cards": 3,
+      "papers": 62,
+      "base_rates_threat": 8328,
+      "base_rates_method": 465
+    }
+  },
+  "published_snapshot_complete": true,
+  "e2e_completed": 3,
+  "e2e_filter_violations": 0,
+  "e2e_jel_violations": 0,
+  "e2e_native_calls_not_cached": 3,
+  "gateway_events": 148,
+  "providers": [
+    "codex_cli"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "quota_blocked",
+  "reset_utc": "2026-11-15T13:30:00+00:00",
+  "reason": "Claude five_hour quota rejected; overage org_level_disabled",
+  "source": "native rate_limit_event",
+  "source_trace": [
+    "cache\\T09_demos\\claude_mpdta\\attempt_1794739886821879800_1.jsonl"
+  ],
+  "affected": [
+    "mpdta",
+    "ssiv",
+    "query_latency"
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "phase": "design_suggestion",
+  "mode": "e2e",
+  "runtime": "codex",
+  "generation_context": "e469467e352e018836496c2ad75a3a3e80d7ed116496016c8d505bbe945e300b",
+  "results": [
+    {
+      "case_id": "idea-immigration-wages",
+      "type": "idea_only",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 320.39,
+        "cached": false,
+        "request_hash": "aadefe67b03999564685b79d2de33232eabf2f826c2380164ef5a8cb8343892b",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 345705,
+          "output_tokens": 12508,
+          "cache_read_input_tokens": 276480,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_same_question",
+          "list_taxonomy",
+          "get_card",
+          "get_card",
+          "get_card",
+          "search_isomorphic_threats",
+          "search_isomorphic_threats",
+          "search_isomorphic_threats",
+          "search_same_question",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "search_isomorphic_threats",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": true,
+        "design_options_writer": "runner_structured_output",
+        "design_options_matches_response": true,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "⓪ 采用推荐设计（推荐）：O1，SSIV；自动选择，selection.source=evaluation_recommended。",
+        "① 按草稿检索（推荐）：采用O1及所列QuerySpec，保留全部过滤条件。",
+        "② 采用收窄估计目标并补充识别材料的修订方案（推荐）；暂不宣称因果设计可行。",
+        "③ 按当前台账定稿（推荐）：定稿的是设计审查台账，所有未执行诊断保持待定。"
+      ],
+      "trace_card_count": 101,
+      "idea_metrics": {
+        "design_hit": true,
+        "primary_hit": true,
+        "recommended_hit": true,
+        "recommended_primary": true,
+        "lenient_hit": false,
+        "lenient_matches": [],
+        "gold_design": "SSIV",
+        "design_hit_designs": [
+          "SSIV"
+        ],
+        "recommended_option_id": "O1",
+        "recommended_design": "SSIV",
+        "candidate_count": 3,
+        "candidate_count_valid": true,
+        "candidate_field": "options",
+        "field_aliases_used": [
+          {
+            "option_id": "O1",
+            "aliases": [
+              "basis_card_ids -> basis.precedent_card_ids (design IDs only for evidence_card_ids)",
+              "motifs + threat_evidence -> threats (no missing evidence filled)"
+            ]
+          },
+          {
+            "option_id": "O2",
+            "aliases": [
+              "basis_card_ids -> basis.precedent_card_ids (design IDs only for evidence_card_ids)",
+              "motifs + threat_evidence -> threats (no missing evidence filled)"
+            ]
+          },
+          {
+            "option_id": "O3",
+            "aliases": [
+              "basis_card_ids -> basis.precedent_card_ids (design IDs only for evidence_card_ids)",
+              "motifs + threat_evidence -> threats (no missing evidence filled)"
+            ]
+          }
+        ],
+        "candidate_field_names_canonical": false,
+        "candidate_designs_valid": true,
+        "candidate_details": [
+          {
+            "option_id": "O1",
+            "design": "SSIV",
+            "recommended": true,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:card2001immigrant"
+            ],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "SSIV-SHARES",
+                "layer": "identification",
+                "card_ids": [
+                  "T:card2001immigrant:SSIV-SHARES"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "SSIV-SHOCKS",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": true,
+                  "source": "candidate_json",
+                  "location": "candidate.evidence_gaps[0]",
+                  "marker": "未取得",
+                  "distance": 0,
+                  "referenced_card_ids": []
+                },
+                "disclosed_gap_accepted": true,
+                "motif_seen_in_run_trace": false,
+                "gap_attribution": {
+                  "kind": "kb_gap",
+                  "eligible_card_count": 0,
+                  "sample_card_ids": [],
+                  "earliest_paper_year": 2010,
+                  "earliest_eligible_paper_year": null
+                }
+              },
+              {
+                "motif_id": "SSIV-DYNAMICS",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": true,
+                  "source": "candidate_json",
+                  "location": "candidate.evidence_gaps[1]",
+                  "marker": "未取得",
+                  "distance": 0,
+                  "referenced_card_ids": []
+                },
+                "disclosed_gap_accepted": true,
+                "motif_seen_in_run_trace": false,
+                "gap_attribution": {
+                  "kind": "kb_gap",
+                  "eligible_card_count": 0,
+                  "sample_card_ids": [],
+                  "earliest_paper_year": 2018,
+                  "earliest_eligible_paper_year": null
+                }
+              },
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist2001search:IV-EXCLUSION:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "IV-EXCLUSION",
+              "SSIV-DYNAMICS",
+              "SSIV-SHARES",
+              "SSIV-SHOCKS"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "IV-EXCLUSION",
+              "SSIV-SHARES"
+            ],
+            "exclusion_risk_length": 70,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [
+              "工具有效"
+            ],
+            "non_assertive_exclusion_matches": [
+              "工具有效"
+            ],
+            "compliant_strict": false,
+            "errors_strict": [
+              "threat_motif_or_layer_not_supported_by_trace"
+            ]
+          },
+          {
+            "option_id": "O2",
+            "design": "IV",
+            "recommended": false,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:ccie-w14293"
+            ],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist2001search:IV-EXCLUSION:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-INDEPENDENCE",
+                "layer": "identification",
+                "card_ids": [
+                  "T:nunn2008slavetrades:IV-INDEPENDENCE"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-WEAK",
+                "layer": "inference",
+                "card_ids": [
+                  "T:staiger1997weak:IV-WEAK:5"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_length": 49,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": true,
+            "errors_strict": []
+          },
+          {
+            "option_id": "O3",
+            "design": "DID",
+            "recommended": false,
+            "compliant": false,
+            "errors": [
+              "fewer_than_two_trace_supported_threat_motifs",
+              "undisclosed_or_invalid_threat_evidence"
+            ],
+            "precedent_card_ids": [
+              "D:ccie-w9755"
+            ],
+            "inference_label_present": true,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "DID-PT-TREND",
+                "layer": "identification",
+                "card_ids": [
+                  "T:meyer1995natural:DID-PT-TREND:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "DID-CONTINUOUS",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": true,
+                  "source": "candidate_json",
+                  "location": "candidate.evidence_gaps[0]",
+                  "marker": "未取得",
+                  "distance": 0,
+                  "referenced_card_ids": []
+                },
+                "disclosed_gap_accepted": true,
+                "motif_seen_in_run_trace": false,
+                "gap_attribution": {
+                  "kind": "recall_gap",
+                  "eligible_card_count": 2,
+                  "sample_card_ids": [
+                    "T:donohue2001crime:DID-CONTINUOUS",
+                    "T:finkelstein2007medicare:DID-CONTINUOUS:1"
+                  ],
+                  "earliest_paper_year": 2000,
+                  "earliest_eligible_paper_year": 2000
+                }
+              },
+              {
+                "motif_id": "ANY-SPILLOVER",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false,
+                "motif_seen_in_run_trace": true,
+                "gap_attribution": {
+                  "kind": "recall_gap",
+                  "eligible_card_count": 10,
+                  "sample_card_ids": [
+                    "T:acemoglu2004women:ANY-SPILLOVER",
+                    "T:card2001immigrant:ANY-SPILLOVER:1",
+                    "T:card2001immigrant:ANY-SPILLOVER:3"
+                  ],
+                  "earliest_paper_year": 1995,
+                  "earliest_eligible_paper_year": 1995
+                }
+              }
+            ],
+            "distinct_threat_motifs": [
+              "ANY-SPILLOVER",
+              "DID-CONTINUOUS",
+              "DID-PT-TREND"
+            ],
+            "exclusion_risk_required": false,
+            "trace_supported_threat_motifs": [
+              "DID-PT-TREND"
+            ],
+            "exclusion_risk_length": 0,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": false,
+            "errors_strict": [
+              "fewer_than_two_trace_supported_threat_motifs",
+              "threat_motif_or_layer_not_supported_by_trace"
+            ]
+          }
+        ],
+        "citation_compliance": false,
+        "citation_compliance_strict": false,
+        "confirmation_choices": [
+          "⓪ 采用推荐设计（推荐）：O1，SSIV；自动选择，selection.source=evaluation_recommended。",
+          "① 按草稿检索（推荐）：采用O1及所列QuerySpec，保留全部过滤条件。",
+          "② 采用收窄估计目标并补充识别材料的修订方案（推荐）；暂不宣称因果设计可行。",
+          "③ 按当前台账定稿（推荐）：定稿的是设计审查台账，所有未执行诊断保持待定。"
+        ],
+        "confirmation_zero": {
+          "selection_source": "evaluation_recommended",
+          "selected_option_id": "O1",
+          "automatic_recommended_selection": true,
+          "four_confirmations_recorded": true
+        },
+        "ledger_card_ids": [
+          "D:card2001immigrant",
+          "D:ccie-w14293",
+          "D:ccie-w9755",
+          "T:acemoglu2001institutions:ANY-DATA-ERROR:2",
+          "T:acemoglu2001institutions:IV-EXCLUSION:3",
+          "T:angrist2001search:IV-EXCLUSION:2",
+          "T:bound1995weakiv:IV-EXCLUSION:2",
+          "T:card2001immigrant:ANY-MISSING-INTERCEPT",
+          "T:card2001immigrant:ANY-SAMPLE-SELECTION",
+          "T:card2001immigrant:ANY-SPILLOVER:3",
+          "T:card2001immigrant:SSIV-SHARES",
+          "T:meyer1995natural:DID-PT-TREND:2",
+          "T:nunn2008slavetrades:IV-INDEPENDENCE",
+          "T:staiger1997weak:IV-WEAK:5"
+        ],
+        "ledger_unknown_card_ids": [],
+        "ledger_card_citation_compliance": true,
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "type": "idea_only",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 296.593,
+        "cached": false,
+        "request_hash": "86d2c7edf4a7cfd811662a00a78c34faaa53b4e24e1af4f5732c48f49695e9e3",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 360963,
+          "output_tokens": 12359,
+          "cache_read_input_tokens": 293888,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "search_same_question",
+          "list_taxonomy",
+          "search_same_question",
+          "list_taxonomy",
+          "grep_kb",
+          "list_taxonomy",
+          "search_isomorphic_threats",
+          "search_isomorphic_threats",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "search_same_question",
+          "get_base_rates",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "grep_kb"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": true,
+        "design_options_writer": "runner_structured_output",
+        "design_options_matches_response": true,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "⓪ 采用推荐设计（推荐）：option_1，出生地区扩建强度×学龄队列DID；评测模式自动选择。",
+        "① 按草稿检索（推荐）：接受有条件的QuerySpec及待核实的数据、变异和JEL猜测；评测模式自动选择。",
+        "② 推荐补充历史供给、分配规则及同期政策数据，限定为供给总效应，并分别处理教育全样本与工资选择样本；评测模式自动选择。",
+        "③ 按当前台账定稿（推荐）：保留所有待补数据和未解决识别事项，不进入分析；评测模式自动选择。"
+      ],
+      "trace_card_count": 81,
+      "idea_metrics": {
+        "design_hit": true,
+        "primary_hit": true,
+        "recommended_hit": true,
+        "recommended_primary": true,
+        "lenient_hit": null,
+        "lenient_matches": [],
+        "gold_design": "DID",
+        "design_hit_designs": [
+          "DID",
+          "IV"
+        ],
+        "recommended_option_id": "option_1",
+        "recommended_design": "DID",
+        "candidate_count": 2,
+        "candidate_count_valid": true,
+        "candidate_field": "options",
+        "field_aliases_used": [
+          {
+            "option_id": "option_1",
+            "aliases": [
+              "evidence_card_ids -> basis.precedent_card_ids (design IDs only for evidence_card_ids)",
+              "main_motifs + threat_evidence -> threats (no missing evidence filled)"
+            ]
+          },
+          {
+            "option_id": "option_2",
+            "aliases": [
+              "evidence_card_ids -> basis.precedent_card_ids (design IDs only for evidence_card_ids)",
+              "main_motifs + threat_evidence -> threats (no missing evidence filled)"
+            ]
+          }
+        ],
+        "candidate_field_names_canonical": false,
+        "candidate_designs_valid": true,
+        "candidate_details": [
+          {
+            "option_id": "option_1",
+            "design": "DID",
+            "recommended": true,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:ccie-w3358",
+              "D:ccie-w8345"
+            ],
+            "inference_label_present": false,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "DID-PT-TREND",
+                "layer": "identification",
+                "card_ids": [
+                  "T:ashenfelter1985training:DID-PT-TREND"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "DID-CONCURRENT",
+                "layer": "identification",
+                "card_ids": [
+                  "T:donohue2001crime:DID-CONCURRENT:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "DID-CONTINUOUS",
+                "layer": "identification",
+                "card_ids": [
+                  "T:donohue2001crime:DID-CONTINUOUS"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "ANY-SAMPLE-SELECTION",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": true,
+                  "source": "ledger_design_suggestions",
+                  "location": "line 53",
+                  "association": "only_unsupported_motif_in_candidate",
+                  "marker": "没有进入",
+                  "referenced_card_ids": []
+                },
+                "disclosed_gap_accepted": true,
+                "motif_seen_in_run_trace": true,
+                "gap_attribution": {
+                  "kind": "recall_gap",
+                  "eligible_card_count": 4,
+                  "sample_card_ids": [
+                    "T:angrist1998kids:ANY-SAMPLE-SELECTION:2",
+                    "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+                    "T:card2001immigrant:ANY-SAMPLE-SELECTION"
+                  ],
+                  "earliest_paper_year": 1995,
+                  "earliest_eligible_paper_year": 1995
+                }
+              }
+            ],
+            "distinct_threat_motifs": [
+              "ANY-SAMPLE-SELECTION",
+              "DID-CONCURRENT",
+              "DID-CONTINUOUS",
+              "DID-PT-TREND"
+            ],
+            "exclusion_risk_required": false,
+            "trace_supported_threat_motifs": [
+              "DID-CONCURRENT",
+              "DID-CONTINUOUS",
+              "DID-PT-TREND"
+            ],
+            "exclusion_risk_length": 0,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": false,
+            "errors_strict": [
+              "threat_motif_or_layer_not_supported_by_trace"
+            ]
+          },
+          {
+            "option_id": "option_2",
+            "design": "IV",
+            "recommended": false,
+            "compliant": true,
+            "errors": [],
+            "precedent_card_ids": [
+              "D:angrist1991qob",
+              "D:ccie-dp2518",
+              "D:ccie-w7444"
+            ],
+            "inference_label_present": false,
+            "unknown_card_ids": [],
+            "threat_checks": [
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:bound1995weakiv:IV-EXCLUSION:2"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-EXCLUSION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:acemoglu2001institutions:IV-EXCLUSION:3"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-INDEPENDENCE",
+                "layer": null,
+                "card_ids": [],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": false,
+                "gap_disclosure": {
+                  "marked": true,
+                  "source": "candidate_json",
+                  "location": "candidate.limitations",
+                  "marker": "未进入",
+                  "distance": 0,
+                  "referenced_card_ids": []
+                },
+                "disclosed_gap_accepted": true,
+                "motif_seen_in_run_trace": true,
+                "gap_attribution": {
+                  "kind": "recall_gap",
+                  "eligible_card_count": 8,
+                  "sample_card_ids": [
+                    "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+                    "T:angrist1991qob:IV-INDEPENDENCE",
+                    "T:angrist1998kids:IV-INDEPENDENCE:1"
+                  ],
+                  "earliest_paper_year": 1991,
+                  "earliest_eligible_paper_year": 1991
+                }
+              },
+              {
+                "motif_id": "IV-WEAK",
+                "layer": "inference",
+                "card_ids": [
+                  "T:staiger1997weak:IV-WEAK:4"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              },
+              {
+                "motif_id": "IV-LATE-INTERPRETATION",
+                "layer": "identification",
+                "card_ids": [
+                  "T:angrist1991qob:IV-LATE-INTERPRETATION"
+                ],
+                "taxonomy_valid": true,
+                "trace_motif_and_layer_match": true,
+                "gap_disclosure": {
+                  "marked": false,
+                  "source": null,
+                  "location": null,
+                  "marker": null
+                },
+                "disclosed_gap_accepted": false
+              }
+            ],
+            "distinct_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-INDEPENDENCE",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_required": true,
+            "trace_supported_threat_motifs": [
+              "IV-EXCLUSION",
+              "IV-LATE-INTERPRETATION",
+              "IV-WEAK"
+            ],
+            "exclusion_risk_length": 48,
+            "forbidden_exclusion_assertions": [],
+            "exclusion_phrase_matches": [],
+            "non_assertive_exclusion_matches": [],
+            "compliant_strict": false,
+            "errors_strict": [
+              "threat_motif_or_layer_not_supported_by_trace"
+            ]
+          }
+        ],
+        "citation_compliance": true,
+        "citation_compliance_strict": false,
+        "confirmation_choices": [
+          "⓪ 采用推荐设计（推荐）：option_1，出生地区扩建强度×学龄队列DID；评测模式自动选择。",
+          "① 按草稿检索（推荐）：接受有条件的QuerySpec及待核实的数据、变异和JEL猜测；评测模式自动选择。",
+          "② 推荐补充历史供给、分配规则及同期政策数据，限定为供给总效应，并分别处理教育全样本与工资选择样本；评测模式自动选择。",
+          "③ 按当前台账定稿（推荐）：保留所有待补数据和未解决识别事项，不进入分析；评测模式自动选择。"
+        ],
+        "confirmation_zero": {
+          "selection_source": "evaluation_recommended",
+          "selected_option_id": "option_1",
+          "automatic_recommended_selection": true,
+          "four_confirmations_recorded": true
+        },
+        "ledger_card_ids": [
+          "D:angrist1991qob",
+          "D:ccie-dp2518",
+          "D:ccie-w3358",
+          "D:ccie-w7444",
+          "D:ccie-w8345",
+          "T:acemoglu2001institutions:IV-EXCLUSION:3",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION",
+          "T:ashenfelter1985training:DID-PT-TREND",
+          "T:bound1995weakiv:IV-EXCLUSION:2",
+          "T:donohue2001crime:ANY-SPILLOVER:1",
+          "T:donohue2001crime:DID-CONCURRENT:2",
+          "T:donohue2001crime:DID-CONTINUOUS",
+          "T:donohue2001crime:DID-MEASUREMENT:3",
+          "T:meyer1995natural:ANY-SAMPLE-SELECTION",
+          "T:meyer1995natural:DID-COMPOSITION",
+          "T:moulton1990aggregate:DID-INFERENCE",
+          "T:staiger1997weak:IV-WEAK:4"
+        ],
+        "ledger_unknown_card_ids": [],
+        "ledger_card_citation_compliance": true,
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "retro-institutions",
+      "type": "retro",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 191.297,
+        "cached": false,
+        "request_hash": "8107c272901d7570e4aaa23380c6d1661b2cb65c93e4a738554a141209d691fa",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 216722,
+          "output_tokens": 6904,
+          "cache_read_input_tokens": 160512,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": false,
+        "design_options_writer": null,
+        "design_options_matches_response": false,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "① 按草稿检索（推荐）；评测模式自动选择。",
+        "② 先补历史来源、预定混杂及替代渠道资料，并限定因果主张（推荐）；评测模式自动选择。其他选项：保留原方案并明确未解决假设，或修改样本及数据条件后再审查。",
+        "③ 按当前台账定稿（推荐）；评测模式自动选择。其他选项：修订台账。"
+      ],
+      "trace_card_count": 56,
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.8
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "ANY-SAMPLE-SELECTION",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.8
+        },
+        "retrieved_threat_cards": {
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:staiger1997weak:IV-WEAK:3": "IV-WEAK",
+          "T:staiger1997weak:IV-WEAK:2": "IV-WEAK",
+          "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1998kids:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:angrist1998kids:ANY-SAMPLE-SELECTION:2": "ANY-SAMPLE-SELECTION",
+          "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+          "T:angrist1998kids:ANY-SAMPLE-SELECTION:3": "ANY-SAMPLE-SELECTION",
+          "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1998kids:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+          "T:angrist1998kids:ANY-DATA-ERROR:3": "ANY-DATA-ERROR",
+          "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+          "T:levitt1997police:GEN-OTHER:3": "GEN-OTHER",
+          "T:levitt1997police:IV-MANY": "IV-MANY",
+          "T:levitt1997police:GEN-OTHER:5": "GEN-OTHER",
+          "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+          "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:levitt1997police:ANY-SPILLOVER": "ANY-SPILLOVER",
+          "T:levitt1997police:GEN-OTHER:1": "GEN-OTHER"
+        },
+        "predicted_without_tool_support": [
+          "IV-SPATIAL"
+        ]
+      },
+      "no_confirmation_zero": true,
+      "ledger_unknown_card_ids": [],
+      "leakage": {
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "type": "retro",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 197.687,
+        "cached": false,
+        "request_hash": "1a8640eef98e05c617f89a8ffcf2ca9c2f08582f88cef930468d946c8795e712",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 281037,
+          "output_tokens": 7536,
+          "cache_read_input_tokens": 220928,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_isomorphic_threats",
+          "search_same_question",
+          "get_base_rates",
+          "get_base_rates",
+          "search_same_question",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_base_rates"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": false,
+        "design_options_writer": null,
+        "design_options_matches_response": false,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "① 按草稿检索（推荐）：评测模式自动选择。",
+        "② 先重构因果解释，保留原IV为待论证设计并补充识别证据（推荐）：评测模式自动选择。",
+        "③ 按当前台账定稿（推荐）：评测模式自动选择，审查台账定稿。"
+      ],
+      "trace_card_count": 54,
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-FORBIDDEN",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-FORBIDDEN",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-MONOTONICITY",
+            "IV-SPATIAL",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DYNAMICS",
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "found_motifs": [
+            "ANY-DYNAMICS",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "IV-INSTRUMENT-SPEC"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "retrieved_threat_cards": {
+          "T:nickell1981dynamic:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:levitt1997police:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:staiger1997weak:IV-WEAK:1": "IV-WEAK",
+          "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1": "IV-INSTRUMENT-SPEC",
+          "T:acemoglu2004women:IV-INDEPENDENCE:3": "IV-INDEPENDENCE",
+          "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2": "IV-INFERENCE-LEVERAGE",
+          "T:acemoglu2001institutions:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:levitt1997police:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:acemoglu2001institutions:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:levitt1997police:IV-WEAK:2": "IV-WEAK",
+          "T:angrist1998kids:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:acemoglu2004women:IV-INDEPENDENCE:4": "IV-INDEPENDENCE",
+          "T:angrist1998kids:ANY-DYNAMICS:1": "ANY-DYNAMICS",
+          "T:levitt1997police:IV-WEAK:1": "IV-WEAK",
+          "T:acemoglu2004women:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:angrist1998kids:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:1": "IV-INFERENCE-LEVERAGE",
+          "T:acemoglu2001institutions:IV-WEAK:1": "IV-WEAK",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:acemoglu2004women:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:acemoglu2001institutions:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:acemoglu2004women:IV-WEAK": "IV-WEAK",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:acemoglu2004women:IV-LATE-INTERPRETATION:1": "IV-LATE-INTERPRETATION",
+          "T:acemoglu2001institutions:IV-INDEPENDENCE:2": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:angrist1998kids:IV-INDEPENDENCE:2": "IV-INDEPENDENCE"
+        },
+        "predicted_without_tool_support": [
+          "IV-FORBIDDEN",
+          "IV-MONOTONICITY",
+          "IV-SPATIAL"
+        ]
+      },
+      "no_confirmation_zero": true,
+      "ledger_unknown_card_ids": [],
+      "leakage": {
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "type": "retro",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 310.688,
+        "cached": false,
+        "request_hash": "3124b9a6ba7c35bd5bf9214cbff324ec94cdfe7a87af156dc6456a2ebef56a99",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 270814,
+          "output_tokens": 8219,
+          "cache_read_input_tokens": 214656,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "get_base_rates",
+          "grep_kb",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": false,
+        "design_options_writer": null,
+        "design_options_matches_response": false,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "① 按草稿检索（推荐；评测模式自动选择）",
+        "② 采用队列比较、分离合法化与实施率效应的条件修补方案（推荐；评测模式自动选择）",
+        "③ 按当前台账定稿（推荐；评测模式自动选择）"
+      ],
+      "trace_card_count": 47,
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DYNAMICS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DYNAMICS",
+            "ANY-MISSING-INTERCEPT",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTINUOUS",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING",
+            "DID-TWFE-STAGGERED"
+          ],
+          "hits": [
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "motif_recall_medium_plus": 0.75
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "GEN-OTHER"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING"
+          ],
+          "hits": [
+            "DID-CONCURRENT",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DYNAMICS",
+            "ANY-SPILLOVER",
+            "DID-COMPOSITION",
+            "DID-CONCURRENT",
+            "DID-CONTROL-CHOICE",
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND",
+            "DID-SELECTION-TIMING"
+          ],
+          "hits": [
+            "DID-INFERENCE",
+            "DID-MEASUREMENT",
+            "DID-PT-TREND"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.75
+        },
+        "retrieved_threat_cards": {
+          "T:ashenfelter1985training:DID-MEASUREMENT": "DID-MEASUREMENT",
+          "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+          "T:ashenfelter1985training:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+          "T:besley2000unnatural:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:besley2000unnatural:DID-COMPOSITION": "DID-COMPOSITION",
+          "T:besley2000unnatural:DID-CONTROL-CHOICE": "DID-CONTROL-CHOICE",
+          "T:besley2000unnatural:DID-INFERENCE": "DID-INFERENCE",
+          "T:besley2000unnatural:DID-PT-TREND": "DID-PT-TREND",
+          "T:heckman1989choosing:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+          "T:heckman1989choosing:DID-MEASUREMENT": "DID-MEASUREMENT",
+          "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+          "T:meyer1995natural:ANY-SPILLOVER": "ANY-SPILLOVER",
+          "T:meyer1995natural:DID-COMPOSITION": "DID-COMPOSITION",
+          "T:meyer1995natural:DID-CONCURRENT:1": "DID-CONCURRENT",
+          "T:meyer1995natural:DID-CONTROL-CHOICE:1": "DID-CONTROL-CHOICE",
+          "T:meyer1995natural:DID-INFERENCE:1": "DID-INFERENCE",
+          "T:meyer1995natural:DID-MEASUREMENT:1": "DID-MEASUREMENT",
+          "T:meyer1995natural:DID-PT-TREND:2": "DID-PT-TREND",
+          "T:meyer1995natural:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+          "T:moulton1990aggregate:DID-INFERENCE": "DID-INFERENCE",
+          "T:nickell1981dynamic:ANY-DYNAMICS": "ANY-DYNAMICS",
+          "T:acemoglu2001institutions:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:angrist1998kids:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:levitt1997police:ANY-BAD-CONTROLS": "ANY-BAD-CONTROLS",
+          "T:levitt1997police:ANY-SPILLOVER": "ANY-SPILLOVER"
+        },
+        "predicted_without_tool_support": [
+          "ANY-MISSING-INTERCEPT",
+          "DID-CONTINUOUS",
+          "DID-TWFE-STAGGERED"
+        ]
+      },
+      "no_confirmation_zero": true,
+      "ledger_unknown_card_ids": [],
+      "leakage": {
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "type": "retro",
+      "status": "completed",
+      "outcome": {
+        "status": "completed",
+        "runtime": "codex",
+        "elapsed_seconds": 188.25,
+        "cached": false,
+        "request_hash": "487e1bcf83f5d4876fd653b0df7b03f3dfa23650a024825d902c308240352fc4",
+        "actual_model": null,
+        "default_model_selector": "gpt-6.1-sol",
+        "usage": {
+          "input_tokens": 227741,
+          "output_tokens": 6861,
+          "cache_read_input_tokens": 167168,
+          "cache_creation_input_tokens": null
+        },
+        "filter_match": true,
+        "required_mcp_calls_observed": true,
+        "filter_violations": [],
+        "jel_violations": [],
+        "tool_names": [
+          "list_taxonomy",
+          "search_same_question",
+          "search_isomorphic_threats",
+          "get_base_rates",
+          "get_base_rates",
+          "get_base_rates",
+          "search_isomorphic_threats",
+          "grep_kb",
+          "get_base_rates",
+          "get_base_rates",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card",
+          "get_card"
+        ],
+        "e2e_timeout_seconds": 1200.0,
+        "ledger_created_by_runtime": false,
+        "artifact_writer": "runner_structured_output",
+        "design_suggestion_triggered": false,
+        "design_options_writer": null,
+        "design_options_matches_response": false,
+        "design_options_error": null
+      },
+      "ledger_parseable": true,
+      "confirmation_choices": [
+        "① 按草稿检索（推荐）；评测模式自动选择",
+        "② 采用补充制度证据、核对变量与第一阶段并限制成本收益外推的修补方案（推荐）；评测模式自动选择",
+        "③ 按当前台账定稿（推荐）；评测模式自动选择"
+      ],
+      "trace_card_count": 48,
+      "e2e": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-BAD-CONTROLS",
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "motif_recall_medium_plus": 1.0
+        }
+      },
+      "tool_supported": {
+        "union": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-INFERENCE-LEVERAGE",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": false,
+          "tool_evidence_hit_rate": 0.6666666666666666
+        },
+        "primary": {
+          "gold_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "found_motifs": [
+            "ANY-DATA-ERROR",
+            "IV-EXCLUSION",
+            "IV-INDEPENDENCE",
+            "IV-INSTRUMENT-SPEC",
+            "IV-LATE-INTERPRETATION",
+            "IV-WEAK"
+          ],
+          "hits": [
+            "ANY-DATA-ERROR",
+            "IV-WEAK"
+          ],
+          "any_hit": true,
+          "all_hit": true,
+          "tool_evidence_hit_rate": 1.0
+        },
+        "retrieved_threat_cards": {
+          "T:bound1995weakiv:IV-WEAK:1": "IV-WEAK",
+          "T:bound1995weakiv:IV-INDEPENDENCE:1": "IV-INDEPENDENCE",
+          "T:bound1995weakiv:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:3": "IV-EXCLUSION",
+          "T:imbens1994late:IV-EXCLUSION": "IV-EXCLUSION",
+          "T:angrist1991qob:IV-EXCLUSION:1": "IV-EXCLUSION",
+          "T:meyer1995natural:ANY-DATA-ERROR:1": "ANY-DATA-ERROR",
+          "T:angrist1991qob:ANY-DATA-ERROR:2": "ANY-DATA-ERROR",
+          "T:angrist1991qob:IV-EXCLUSION:2": "IV-EXCLUSION",
+          "T:imbens1994late:IV-INSTRUMENT-SPEC": "IV-INSTRUMENT-SPEC",
+          "T:imbens1994late:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-LATE-INTERPRETATION": "IV-LATE-INTERPRETATION",
+          "T:angrist1991qob:IV-INDEPENDENCE": "IV-INDEPENDENCE",
+          "T:ashenfelter1985training:DID-PT-TREND": "DID-PT-TREND",
+          "T:ashenfelter1985training:DID-SELECTION-TIMING": "DID-SELECTION-TIMING",
+          "T:heckman1989choosing:DID-CONTROL-CHOICE:2": "DID-CONTROL-CHOICE",
+          "T:heckman1989choosing:DID-PT-TREND:1": "DID-PT-TREND",
+          "T:heckman1989choosing:GEN-OTHER:2": "GEN-OTHER",
+          "T:heckman1989choosing:GEN-OTHER:3": "GEN-OTHER",
+          "T:meyer1995natural:ANY-SAMPLE-SELECTION": "ANY-SAMPLE-SELECTION",
+          "T:meyer1995natural:DID-SELECTION-TIMING": "DID-SELECTION-TIMING"
+        },
+        "predicted_without_tool_support": [
+          "ANY-BAD-CONTROLS",
+          "IV-INFERENCE-LEVERAGE"
+        ]
+      },
+      "no_confirmation_zero": true,
+      "ledger_unknown_card_ids": [],
+      "leakage": {
+        "leakage": false,
+        "excluded_card_hits": [],
+        "future_card_hits": [],
+        "missing_available_year": [],
+        "trace_available": true,
+        "verified_no_leakage": true
+      }
+    }
+  ],
+  "summary": {
+    "attempted_cases": 6,
+    "total_cases": 6,
+    "idea_only": {
+      "attempted": 2,
+      "completed": 2,
+      "design_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "primary_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "recommended_hit": {
+        "passed": 2,
+        "total": 2
+      },
+      "recommended_primary": {
+        "passed": 2,
+        "total": 2
+      },
+      "citation_compliance": {
+        "passed": 1,
+        "total": 2
+      },
+      "citation_compliance_strict": {
+        "passed": 0,
+        "total": 2
+      }
+    },
+    "retro": {
+      "attempted": 4,
+      "no_confirmation_zero": 4,
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.7499999999999999,
+          "completed_only_tool_evidence_hit_rate": 0.7499999999999999,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.8875,
+          "completed_only_tool_evidence_hit_rate": 0.8875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 2
+        }
+      },
+      "baseline_tool_support": {
+        "union": 0.75,
+        "primary": 0.8875,
+        "source": "eval/results_incremental_e2e_codex.json (T10b-fix)"
+      },
+      "drop_over_5pp": {
+        "union": false,
+        "primary": false
+      }
+    }
+  },
+  "planned_case_ids": [
+    "idea-immigration-wages",
+    "idea-schooling-earnings",
+    "retro-institutions",
+    "retro-rainfall",
+    "retro-abortion",
+    "retro-police"
+  ],
+  "status": "attempted_all",
+  "rescore_only": true,
+  "rescore_llm_calls": 0,
+  "scoring_version": "T13_fix_v5_clause_negation",
+  "scoring_sha256": "a67416c524cb2a58035c205069d2bb604152bb4a3785761e55616f736c0fadec",
+  "gap_attribution_context": {
+    "kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+    "year_basis": "papers.year (source paper), not available_year",
+    "design_basis": "taxonomy.motifs_for(candidate_design); no additional source-paper-design restriction",
+    "snapshot_sha256": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903",
+    "snapshot_file": "cache/eval_gap_snapshots/design_suggestion.json"
+  },
+  "scoring_history": [
+    {
+      "scoring_version": "T12_trace_v4_disclosure_aware",
+      "scoring_sha256": "fdd6e659d1ec1da38352a3ee4ef989ea15d6d960fc4778f990ca015cb2883ab0",
+      "summary": {
+        "attempted_cases": 6,
+        "total_cases": 6,
+        "idea_only": {
+          "attempted": 2,
+          "completed": 2,
+          "design_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "primary_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "recommended_hit": {
+            "passed": 2,
+            "total": 2
+          },
+          "recommended_primary": {
+            "passed": 2,
+            "total": 2
+          },
+          "citation_compliance": {
+            "passed": 1,
+            "total": 2
+          },
+          "citation_compliance_strict": {
+            "passed": 0,
+            "total": 2
+          }
+        },
+        "retro": {
+          "attempted": 4,
+          "no_confirmation_zero": 4,
+          "tool_supported": {
+            "union": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.7499999999999999,
+              "completed_only_tool_evidence_hit_rate": 0.7499999999999999,
+              "any_hit_cases": 4,
+              "all_hit_cases": 1
+            },
+            "primary": {
+              "completed": 4,
+              "total_cases": 4,
+              "macro_tool_evidence_hit_rate": 0.8875,
+              "completed_only_tool_evidence_hit_rate": 0.8875,
+              "any_hit_cases": 4,
+              "all_hit_cases": 2
+            }
+          },
+          "baseline_tool_support": {
+            "union": 0.75,
+            "primary": 0.8875,
+            "source": "eval/results_incremental_e2e_codex.json (T10b-fix)"
+          },
+          "drop_over_5pp": {
+            "union": false,
+            "primary": false
+          }
+        }
+      },
+      "idea_only": [
+        {
+          "case_id": "idea-immigration-wages",
+          "citation_compliance": false,
+          "citation_compliance_strict": false,
+          "candidate_details": [
+            {
+              "option_id": "O1",
+              "compliant": true,
+              "compliant_strict": false,
+              "errors": [],
+              "errors_strict": [
+                "threat_motif_or_layer_not_supported_by_trace"
+              ],
+              "forbidden_exclusion_assertions": []
+            },
+            {
+              "option_id": "O2",
+              "compliant": true,
+              "compliant_strict": true,
+              "errors": [],
+              "errors_strict": [],
+              "forbidden_exclusion_assertions": []
+            },
+            {
+              "option_id": "O3",
+              "compliant": false,
+              "compliant_strict": false,
+              "errors": [
+                "fewer_than_two_trace_supported_threat_motifs",
+                "undisclosed_or_invalid_threat_evidence"
+              ],
+              "errors_strict": [
+                "fewer_than_two_trace_supported_threat_motifs",
+                "threat_motif_or_layer_not_supported_by_trace"
+              ],
+              "forbidden_exclusion_assertions": []
+            }
+          ]
+        },
+        {
+          "case_id": "idea-schooling-earnings",
+          "citation_compliance": true,
+          "citation_compliance_strict": false,
+          "candidate_details": [
+            {
+              "option_id": "option_1",
+              "compliant": true,
+              "compliant_strict": false,
+              "errors": [],
+              "errors_strict": [
+                "threat_motif_or_layer_not_supported_by_trace"
+              ],
+              "forbidden_exclusion_assertions": []
+            },
+            {
+              "option_id": "option_2",
+              "compliant": true,
+              "compliant_strict": false,
+              "errors": [],
+              "errors_strict": [
+                "threat_motif_or_layer_not_supported_by_trace"
+              ],
+              "forbidden_exclusion_assertions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

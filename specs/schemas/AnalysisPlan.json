@@ -1,0 +1,381 @@
+{
+  "$defs": {
+    "AnalysisRoles": {
+      "additionalProperties": false,
+      "properties": {
+        "unit": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "time": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Time"
+        },
+        "outcome": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Outcome",
+          "type": "array"
+        },
+        "treat": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Treat"
+        },
+        "first_treat": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Treat"
+        },
+        "dose": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dose"
+        },
+        "instrument": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+            "type": "string"
+          },
+          "title": "Instrument",
+          "type": "array"
+        },
+        "endog": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Endog"
+        },
+        "controls": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+            "type": "string"
+          },
+          "title": "Controls",
+          "type": "array"
+        },
+        "cluster": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cluster"
+        },
+        "weight": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weight"
+        },
+        "shares_file": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shares File"
+        },
+        "shocks_file": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shocks File"
+        },
+        "share_vars": {
+          "items": {
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+            "type": "string"
+          },
+          "title": "Share Vars",
+          "type": "array"
+        },
+        "shock_var": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,31}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shock Var"
+        }
+      },
+      "required": [
+        "outcome"
+      ],
+      "title": "AnalysisRoles",
+      "type": "object"
+    },
+    "DataRequirement": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "minLength": 1,
+          "title": "Role",
+          "type": "string"
+        },
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "level": {
+          "minLength": 1,
+          "title": "Level",
+          "type": "string"
+        },
+        "required": {
+          "title": "Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "role",
+        "description",
+        "level",
+        "required"
+      ],
+      "title": "DataRequirement",
+      "type": "object"
+    },
+    "MainAnalysis": {
+      "additionalProperties": false,
+      "properties": {
+        "template_id": {
+          "minLength": 1,
+          "title": "Template Id",
+          "type": "string"
+        },
+        "params": {
+          "additionalProperties": true,
+          "title": "Params",
+          "type": "object"
+        }
+      },
+      "required": [
+        "template_id"
+      ],
+      "title": "MainAnalysis",
+      "type": "object"
+    },
+    "MotifId": {
+      "enum": [
+        "DID-PT-TREND",
+        "DID-PT-PRETEST",
+        "DID-CONCURRENT",
+        "DID-ANTICIPATION",
+        "DID-SELECTION-TIMING",
+        "DID-TWFE-STAGGERED",
+        "DID-ES-CONTAMINATION",
+        "ANY-SPILLOVER",
+        "DID-COMPOSITION",
+        "DID-FUNCTIONAL-FORM",
+        "DID-CONTINUOUS",
+        "DID-INFERENCE",
+        "DID-CONTROL-CHOICE",
+        "DID-MEASUREMENT",
+        "ANY-BAD-CONTROLS",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-REUSED",
+        "IV-WEAK",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-LATE-INTERPRETATION",
+        "IV-COVARIATE-WEIGHTING",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-OLS-GAP",
+        "IV-FORBIDDEN",
+        "ANY-DATA-ERROR",
+        "IV-INSTRUMENT-SPEC",
+        "IV-MECHANICAL",
+        "IV-SPATIAL",
+        "IV-SPECIFICATION-SEARCH",
+        "SSIV-SHARES",
+        "SSIV-SHOCKS",
+        "SSIV-INFERENCE",
+        "SSIV-INCOMPLETE-SHARES",
+        "SSIV-MECHANICAL",
+        "SSIV-DYNAMICS",
+        "SSIV-NONRANDOM-EXPOSURE",
+        "ANY-MISSING-INTERCEPT",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-DYNAMICS",
+        "GEN-OTHER"
+      ],
+      "title": "MotifId",
+      "type": "string"
+    },
+    "PlannedDiagnostic": {
+      "additionalProperties": false,
+      "properties": {
+        "diag_id": {
+          "minLength": 1,
+          "title": "Diag Id",
+          "type": "string"
+        },
+        "motif_ids": {
+          "items": {
+            "$ref": "#/$defs/MotifId"
+          },
+          "minItems": 1,
+          "title": "Motif Ids",
+          "type": "array"
+        },
+        "params": {
+          "additionalProperties": true,
+          "title": "Params",
+          "type": "object"
+        },
+        "why": {
+          "minLength": 1,
+          "title": "Why",
+          "type": "string"
+        }
+      },
+      "required": [
+        "diag_id",
+        "motif_ids",
+        "why"
+      ],
+      "title": "PlannedDiagnostic",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "slug": {
+      "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$",
+      "title": "Slug",
+      "type": "string"
+    },
+    "design": {
+      "enum": [
+        "DID",
+        "IV",
+        "SSIV"
+      ],
+      "title": "Design",
+      "type": "string"
+    },
+    "design_subtype": {
+      "minLength": 1,
+      "title": "Design Subtype",
+      "type": "string"
+    },
+    "estimand": {
+      "minLength": 1,
+      "title": "Estimand",
+      "type": "string"
+    },
+    "roles": {
+      "$ref": "#/$defs/AnalysisRoles"
+    },
+    "main": {
+      "$ref": "#/$defs/MainAnalysis"
+    },
+    "diagnostics": {
+      "items": {
+        "$ref": "#/$defs/PlannedDiagnostic"
+      },
+      "title": "Diagnostics",
+      "type": "array"
+    },
+    "data_requirements": {
+      "items": {
+        "$ref": "#/$defs/DataRequirement"
+      },
+      "title": "Data Requirements",
+      "type": "array"
+    }
+  },
+  "required": [
+    "slug",
+    "design",
+    "design_subtype",
+    "estimand",
+    "roles",
+    "main",
+    "data_requirements"
+  ],
+  "title": "AnalysisPlan",
+  "type": "object"
+}

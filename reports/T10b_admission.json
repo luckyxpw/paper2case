@@ -1,0 +1,1005 @@
+{
+  "version": 1,
+  "excluded_papers": {},
+  "papers": [
+    {
+      "paper_id": "goodmanbacon2021timing",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 28,
+          "total": 28,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "roth2023trending",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 52,
+          "total": 53,
+          "ratio": 0.9811320754716981
+        }
+      }
+    },
+    {
+      "paper_id": "andrews2019weakiv",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 42,
+          "total": 42,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "borusyak2025ssguide",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 51,
+          "total": 51,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "stevenson2006divorce",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 28,
+          "total": 28,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "gentzkow2011newspapers",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 40,
+          "total": 40,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "angrist1991qob",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 18,
+          "total": 18,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dobbie2018bail",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 33,
+          "total": 33,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "autor2013china",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 8,
+          "total": 8,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 58,
+          "total": 58,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "card2001immigrant",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 34,
+          "total": 34,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "acemoglu2001institutions",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 48,
+          "total": 48,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "albouy2012institutions",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 55,
+          "total": 55,
+          "ratio": 1.0
+        },
+        "critique": {
+          "passed": 4,
+          "total": 4,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "acemoglu2012institutions",
+      "reasons": [],
+      "stages": {
+        "critique": {
+          "passed": 4,
+          "total": 4,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "miguel2004conflict",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 8,
+          "total": 8,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 35,
+          "total": 35,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "ciccone2011conflict",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 11,
+          "total": 11,
+          "ratio": 1.0
+        },
+        "critique": {
+          "passed": 2,
+          "total": 2,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "miguel2011conflict",
+      "reasons": [],
+      "stages": {
+        "critique": {
+          "passed": 2,
+          "total": 2,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "donohue2001crime",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 8,
+          "total": 8,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 55,
+          "total": 55,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "foote2008crime",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 25,
+          "total": 25,
+          "ratio": 1.0
+        },
+        "critique": {
+          "passed": 4,
+          "total": 4,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "donohue2008crime",
+      "reasons": [],
+      "stages": {
+        "critique": {
+          "passed": 3,
+          "total": 3,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "bertrand2004trustdid",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 31,
+          "total": 31,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dechaisemartin2020twfe",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 17,
+          "total": 17,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "callaway2021multiperiod",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 35,
+          "total": 35,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "sun2021eventstudy",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 22,
+          "total": 22,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "borusyak2024eventstudy",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 40,
+          "total": 40,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "roth2022pretest",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 8,
+          "total": 8,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "rambachan2023paralleltrends",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "roth2023functionalform",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "callaway2024continuous",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 29,
+          "total": 29,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "bound1995weakiv",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 22,
+          "total": 22,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "lee2022tf",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 14,
+          "total": 14,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "conley2012plausibly",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 15,
+          "total": 15,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "young2022consistency",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 25,
+          "total": 25,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "blandhol2022tslslate",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 16,
+          "total": 16,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "mellon2024rain",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 16,
+          "total": 16,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "kelly2019persistence",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 4,
+          "total": 4,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "goldsmithpinkham2020bartik",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 40,
+          "total": 40,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "borusyak2022shiftshare",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 33,
+          "total": 33,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "adao2019shiftshare",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 50,
+          "total": 50,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "jaeger2018immigration",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 23,
+          "total": 23,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "borusyak2023nonrandom",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 27,
+          "total": 27,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "cengiz2019minwage",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 41,
+          "total": 41,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "bailey2015chc",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 49,
+          "total": 49,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "hoynes2009foodstamps",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 34,
+          "total": 34,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "benzarti2019vat",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 57,
+          "total": 57,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "galiani2005water",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 28,
+          "total": 28,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "finkelstein2007medicare",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 55,
+          "total": 55,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "acemoglu2008medicare",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 73,
+          "total": 73,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "nunn2011potato",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 48,
+          "total": 48,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "acemoglu2004women",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 37,
+          "total": 37,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "nunn2008slavetrades",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 28,
+          "total": 28,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "nunn2014foodaid",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 55,
+          "total": 55,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "card2009immigration",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 35,
+          "total": 35,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "acemoglu2020robots",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 43,
+          "total": 43,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "topalova2010india",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 50,
+          "total": 50,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "autor2020politics",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 43,
+          "total": 44,
+          "ratio": 0.9772727272727273
+        }
+      }
+    },
+    {
+      "paper_id": "ashenfelter1985training",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 12,
+          "total": 12,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "besley2000unnatural",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 15,
+          "total": 15,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "heckman1989choosing",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 25,
+          "total": 25,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "staiger1997weak",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 24,
+          "total": 24,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "angrist2001search",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 29,
+          "total": 29,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "moulton1990aggregate",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 3,
+          "total": 3,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "nickell1981dynamic",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 3,
+          "total": 3,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "imbens1994late",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 13,
+          "total": 13,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dobkin2018hospital",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 8,
+          "total": 8,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 31,
+          "total": 31,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "lovenheim2019bargaining",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 47,
+          "total": 47,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "duflo2001inpres",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 28,
+          "total": 28,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "angrist1998kids",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 35,
+          "total": 35,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "maestas2013disability",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 9,
+          "total": 9,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 40,
+          "total": 40,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "kovak2013trade",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 37,
+          "total": 37,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dixcarneiro2017trade",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 38,
+          "total": 38,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "meyer1995natural",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 49,
+          "total": 49,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "levitt1997police",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 33,
+          "total": 33,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "mccrary2002police",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 13,
+          "total": 13,
+          "ratio": 1.0
+        },
+        "critique": {
+          "passed": 2,
+          "total": 2,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "levitt2002police",
+      "reasons": [],
+      "stages": {
+        "critique": {
+          "passed": 1,
+          "total": 1,
+          "ratio": 1.0
+        }
+      }
+    }
+  ],
+  "gen_other_count": 36,
+  "retained_threats": 582,
+  "gen_other_share": 0.061855670103092786,
+  "gen_other_share_before_quarantine": 0.061855670103092786,
+  "gen_other_passed": true
+}

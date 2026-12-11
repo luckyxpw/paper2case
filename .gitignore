@@ -1,0 +1,32 @@
+/data/raw/
+/data/text/
+/cache/
+/kb/*.duckdb
+/kb/*.duckdb.*
+/kb/index/
+# PLAN 1.5(d): ship the two full CCIE derivatives; raw/limited artifacts stay local.
+/kb/cards_design_ccie*.parquet
+!/kb/cards_design_ccie.parquet
+/kb/base_rates_method*.parquet
+!/kb/base_rates_method.parquet
+/data/manifest/candidates_s3*.csv
+/reports/T01_ccie_local*.md
+/reports/T01_ccie_dictionary*.json
+/reports/T01_ccie_audit*.json
+.env
+.env.*
+!.env.example
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+.coverage
+/htmlcov/
+
+# Raw CCIE retrieval examples remain local.
+/reports/T05_*_local.*

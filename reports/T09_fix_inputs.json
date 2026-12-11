@@ -1,0 +1,57 @@
+{
+  "same_research_descriptions_as_codex": true,
+  "baseline_commit": "2c9e694",
+  "scenarios": [
+    {
+      "scenario": "mpdta",
+      "description_sha256": "273b4b1ac1e9d3da9f038bf5b7e04838d7d69db04146eff68cff068fff16626e",
+      "identical_data_files": true,
+      "data_sha256": {
+        "mpdta.dta": "114e742ed979adb595e5642eda0262f00bd27f3570caa1ceecffa92d898326ae"
+      },
+      "main_templates": {
+        "codex": "did_cs",
+        "claude": "did_cs"
+      },
+      "controls": {
+        "codex": [],
+        "claude": []
+      },
+      "bjs_horizons": {
+        "codex": [
+          0,
+          1
+        ],
+        "claude": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "scenario": "ssiv",
+      "description_sha256": "86866fef1af5c33c7920510a7e3342b2b825d74c05877dc1a4f6918617ccd41a",
+      "identical_data_files": true,
+      "data_sha256": {
+        "shares.csv": "4f70391b92d6703acce1f29620d7e230ecf717362460b79779cc033fe25dab7d",
+        "shocks.csv": "a626d5d28677f225e9a3dc1137d521fdedc782f098735307c50bdb1d5448ed4d",
+        "ssiv.csv": "88ba46db97429a8b7f843b065900cfa486ab079e33ee71a4e8d870b180868c75"
+      },
+      "main_templates": {
+        "codex": "ssiv_shock_level",
+        "claude": "ssiv_shock_level"
+      },
+      "controls": {
+        "codex": [
+          "x0"
+        ],
+        "claude": []
+      },
+      "bjs_horizons": {
+        "codex": null,
+        "claude": null
+      }
+    }
+  ]
+}

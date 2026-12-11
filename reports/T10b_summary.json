@@ -1,0 +1,268 @@
+{
+  "status": "completed",
+  "counts_before": {
+    "design_cards": 9725,
+    "threat_cards": 469,
+    "critique_cards": 3,
+    "papers": 62,
+    "base_rates_threat": 8328,
+    "base_rates_method": 465
+  },
+  "counts_after": {
+    "design_cards": 9732,
+    "threat_cards": 582,
+    "critique_cards": 4,
+    "base_rates_threat": 9856,
+    "base_rates_method": 465,
+    "papers": 74
+  },
+  "native_events": 54,
+  "calls_by_provider": {
+    "codex_cli": 54
+  },
+  "calls_by_stage": {
+    "design": 12,
+    "threats": 36,
+    "critique": 6
+  },
+  "errors": {},
+  "reuse_checks": {
+    "cards_design_self.parquet": {
+      "unchanged_cards": 23,
+      "changed": []
+    },
+    "cards_threat.parquet": {
+      "unchanged_cards": 469,
+      "changed": []
+    },
+    "cards_threat_lowconf.parquet": {
+      "unchanged_cards": 313,
+      "changed": []
+    },
+    "cards_critique.parquet": {
+      "unchanged_cards": 3,
+      "changed": []
+    }
+  },
+  "ocr_evidence": [
+    {
+      "paper_id": "meyer1995natural",
+      "reasons": [],
+      "stages": {
+        "threats": {
+          "passed": 49,
+          "total": 49,
+          "ratio": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "levitt1997police",
+      "reasons": [],
+      "stages": {
+        "design": {
+          "passed": 10,
+          "total": 10,
+          "ratio": 1.0
+        },
+        "threats": {
+          "passed": 33,
+          "total": 33,
+          "ratio": 1.0
+        }
+      }
+    }
+  ],
+  "providers": {
+    "cards_design_self.parquet": {
+      "claude_cli": 9,
+      "codex_cli": 23
+    },
+    "cards_threat.parquet": {
+      "codex_cli": 582
+    },
+    "cards_critique.parquet": {
+      "codex_cli": 4
+    }
+  },
+  "availability": [
+    {
+      "case_id": "retro-institutions",
+      "eligible_b_cards": 52,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-SPILLOVER",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-WEAK"
+      ],
+      "union_ceiling": 0.8333333333333334
+    },
+    {
+      "case_id": "retro-rainfall",
+      "eligible_b_cards": 85,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-SPILLOVER",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-FORBIDDEN",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-OLS-GAP",
+        "IV-WEAK"
+      ],
+      "union_ceiling": 1.0
+    },
+    {
+      "case_id": "retro-abortion",
+      "eligible_b_cards": 31,
+      "eligible_b_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-SPILLOVER",
+        "DID-ANTICIPATION",
+        "DID-COMPOSITION",
+        "DID-CONCURRENT",
+        "DID-CONTROL-CHOICE",
+        "DID-FUNCTIONAL-FORM",
+        "DID-INFERENCE",
+        "DID-MEASUREMENT",
+        "DID-PT-TREND",
+        "DID-SELECTION-TIMING",
+        "GEN-OTHER"
+      ],
+      "union_ceiling": 1.0
+    },
+    {
+      "case_id": "retro-police",
+      "eligible_b_cards": 24,
+      "eligible_b_motifs": [
+        "ANY-DATA-ERROR",
+        "ANY-DYNAMICS",
+        "ANY-SAMPLE-SELECTION",
+        "ANY-SPILLOVER",
+        "GEN-OTHER",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-MANY",
+        "IV-MONOTONICITY",
+        "IV-WEAK"
+      ],
+      "union_ceiling": 0.6666666666666666
+    }
+  ],
+  "shared_e2e_union_before": 0.7222222222222222,
+  "shared_e2e_union_after": 0.7777777777777777,
+  "shared_e2e_primary_before": 0.85,
+  "shared_e2e_primary_after": 0.85,
+  "completed_at": "2026-11-18T05:48:53.358039+00:00",
+  "wall_since_review_commit_seconds": 5963.358039,
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "7af4b92402d2b16f307080b6f07fbfb60db3b1f50ecb3c67e02e9c9e0507b8b6"
+  },
+  "tests": {
+    "exit_code": 0,
+    "wall_seconds": 137.938,
+    "summary": "431 passed in 134.16s (0:02:14)"
+  },
+  "offline_primary_gold_review": {
+    "source": "reviews/T10b_review.md",
+    "date": "2026-11-18",
+    "model_calls": 0,
+    "runtime_calls": 0,
+    "four_case_comparison": [
+      {
+        "mode": "retrieval",
+        "condition": "reviewed_as_is",
+        "gold": "union",
+        "before": 0.41666666666666663,
+        "after": 0.41666666666666663
+      },
+      {
+        "mode": "retrieval",
+        "condition": "reviewed_as_is",
+        "gold": "primary",
+        "before": 0.5458333333333334,
+        "after": 0.5875
+      },
+      {
+        "mode": "retrieval",
+        "condition": "reviewed_no_motifs",
+        "gold": "union",
+        "before": 0.20833333333333331,
+        "after": 0.20833333333333331
+      },
+      {
+        "mode": "retrieval",
+        "condition": "reviewed_no_motifs",
+        "gold": "primary",
+        "before": 0.23333333333333334,
+        "after": 0.275
+      },
+      {
+        "mode": "retrieval",
+        "condition": "automatic_as_is",
+        "gold": "union",
+        "before": 0.41666666666666663,
+        "after": 0.41666666666666663
+      },
+      {
+        "mode": "retrieval",
+        "condition": "automatic_as_is",
+        "gold": "primary",
+        "before": 0.4916666666666667,
+        "after": 0.575
+      },
+      {
+        "mode": "retrieval",
+        "condition": "automatic_no_motifs",
+        "gold": "union",
+        "before": 0.20833333333333331,
+        "after": 0.20833333333333331
+      },
+      {
+        "mode": "retrieval",
+        "condition": "automatic_no_motifs",
+        "gold": "primary",
+        "before": 0.23333333333333334,
+        "after": 0.275
+      },
+      {
+        "mode": "e2e",
+        "condition": "e2e",
+        "gold": "union",
+        "before": 0.7499999999999999,
+        "after": 0.7499999999999999
+      },
+      {
+        "mode": "e2e",
+        "condition": "e2e",
+        "gold": "primary",
+        "before": 0.8041666666666666,
+        "after": 0.8875
+      }
+    ]
+  }
+}

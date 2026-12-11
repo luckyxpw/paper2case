@@ -1,0 +1,94 @@
+{
+  "task": "T12-fix",
+  "date": "2026-11-21",
+  "strict_scores_unchanged": true,
+  "original_journals_unchanged": true,
+  "original_generation_context": "e469467e352e018836496c2ad75a3a3e80d7ed116496016c8d505bbe945e300b",
+  "validation_generation_context": "2039f5d4391548dc23112a1e0facf1298af4f8e178e430b10ad337391dbd35a4",
+  "old_kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+  "original_gap_context": {
+    "kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+    "year_basis": "papers.year (source paper), not available_year",
+    "design_basis": "taxonomy.motifs_for(candidate_design); no additional source-paper-design restriction",
+    "snapshot_sha256": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903",
+    "snapshot_file": "cache/eval_gap_snapshots/design_suggestion.json"
+  },
+  "validation_gap_context": {
+    "kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+    "year_basis": "papers.year (source paper), not available_year",
+    "snapshot_sha256": "2926d3ddde586f04e3c76bfa8505b4343d92fc9423660c042ce7d1ffad0f1903",
+    "snapshot_file": "cache/eval_gap_snapshots/design_suggestion_validation.json",
+    "design_basis": "taxonomy.motifs_for(candidate_design); no additional source-paper-design restriction"
+  },
+  "validation_provider_invocations": 2,
+  "validation_attempts_per_case": 1,
+  "skill_unchanged": true,
+  "installed_skill_matches": true,
+  "pytest": {
+    "passed": 532,
+    "junit_suite_seconds": 264.12
+  },
+  "validation_usage": {
+    "input_tokens": 926739,
+    "output_tokens": 23315,
+    "cache_read_input_tokens": 775808
+  },
+  "original_summary": {
+    "attempted": 2,
+    "completed": 2,
+    "design_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "primary_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "recommended_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "recommended_primary": {
+      "passed": 2,
+      "total": 2
+    },
+    "citation_compliance": {
+      "passed": 1,
+      "total": 2
+    },
+    "citation_compliance_strict": {
+      "passed": 0,
+      "total": 2
+    }
+  },
+  "validation_summary": {
+    "attempted": 2,
+    "completed": 2,
+    "design_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "primary_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "recommended_hit": {
+      "passed": 2,
+      "total": 2
+    },
+    "recommended_primary": {
+      "passed": 2,
+      "total": 2
+    },
+    "citation_compliance": {
+      "passed": 1,
+      "total": 2
+    },
+    "citation_compliance_strict": {
+      "passed": 1,
+      "total": 2
+    }
+  },
+  "risk_rule_note": "Unchanged v3 risk detector flags a clearly negative cannot-claim phrase in the Duflo validation IV candidate; report the potential lexical false positive without changing this trial score.",
+  "old_v1_1_0_commit": "a225a8b6dcdbe68e996e4ae413e01d958799d517"
+}

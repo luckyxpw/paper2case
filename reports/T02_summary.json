@@ -1,0 +1,92 @@
+{
+  "manifest_rows": 10,
+  "text_papers": 10,
+  "self_cards": 6,
+  "evidence_passed": 48,
+  "evidence_total": 51,
+  "evidence_ratio": 0.9411764705882353,
+  "token_totals": {
+    "input_tokens": 23,
+    "output_tokens": 47906,
+    "cache_read_input_tokens": 367785,
+    "cache_creation_input_tokens": 294565
+  },
+  "input_processing_tokens": 662373,
+  "pilot_worker_seconds": 506.95799999999997,
+  "pilot_batches_wall_seconds": 307.778,
+  "resume": {
+    "pilot_ids": [
+      "stevenson2006divorce",
+      "gentzkow2011newspapers",
+      "angrist1991qob",
+      "dobbie2018bail",
+      "autor2013china",
+      "card2001immigrant"
+    ],
+    "manifest_rows": 10,
+    "self_cards": 6,
+    "design_counts": {
+      "DID": 2,
+      "IV": 2,
+      "SSIV": 2
+    },
+    "all_six_resumed": true,
+    "additional_usage_events": 0,
+    "self_parquet_unchanged": true,
+    "resume_wall_seconds": 0.76
+  },
+  "forecast": {
+    "design_targets": {
+      "DID": 43,
+      "IV": 30,
+      "SSIV": 15
+    },
+    "design_mean_seconds": {
+      "DID": 110.6315,
+      "IV": 80.2795,
+      "SSIV": 62.568
+    },
+    "empirical_effective_parallelism": 1.862261424658716,
+    "full_design_serial_seconds": 8104.059500000001,
+    "full_design_wall_seconds": 4351.730317071449,
+    "remaining_design_wall_seconds": 4079.5032316111424,
+    "full_pdf_target": 130,
+    "pdf_mean_seconds": 3.3717,
+    "full_text_seconds": 438.321,
+    "full_T02_seconds": 4790.0513170714485,
+    "remaining_T02_seconds": 4484.107231611142,
+    "quota_wait_seconds": null,
+    "buffer_multiplier_assumption": 1.25,
+    "projected_input_processing_tokens_88": 9714804,
+    "projected_output_tokens_88": 702621
+  },
+  "unverified_evidence": [
+    {
+      "paper_id": "autor2013china",
+      "included": true,
+      "quote": "The change in import exposure is instrumented by the variable          as described above.",
+      "cited_page": 14,
+      "matched_page": 14,
+      "score": 72.84,
+      "verified": false
+    },
+    {
+      "paper_id": "card2001immigrant",
+      "included": true,
+      "quote": "Rows D-F of table 6 present IV estimates that use the supply-push component of recent immigrant inflows as an instrument for the population shares. ... The IV estimates are uniformly more negative than the corresponding OLS estimates (compare rows D and E to rows A and C, respectively), which suggests the presence of skill-group-specific local demand shocks that are correlated with local population shares.",
+      "cited_page": 31,
+      "matched_page": 31,
+      "score": 83.704,
+      "verified": false
+    },
+    {
+      "paper_id": "gentzkow2011newspapers",
+      "included": true,
+      "quote": "Our estimating equation is, then, (2) Delta yct = beta Delta nct + Delta gamma st + delta Delta xct + lambda Delta zct + Delta epsilon ct, where county fixed effects drop out due to the differencing.",
+      "cited_page": 11,
+      "matched_page": 11,
+      "score": 67.337,
+      "verified": false
+    }
+  ]
+}

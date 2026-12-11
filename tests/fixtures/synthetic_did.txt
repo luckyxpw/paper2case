@@ -1,0 +1,85 @@
+[Page 1]
+SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. This text is invented, contains no real
+research findings, and is released for unrestricted use as a software fixture.
+All people, places, policy details, data and numerical results below are fictional.
+
+Title: A Fictional Payroll Credit and Employment in Imaginary Towns
+Authors: Ada Example; Lin Sample
+Year: 2024
+Venue: Synthetic Methods Working Notes
+DOI: not assigned
+
+Abstract. This fabricated paper describes a difference-in-differences design for
+studying a fictional payroll tax credit. The research question is whether the
+credit increases employment in small manufacturing establishments. The treatment
+concept is a reduction in employers' payroll tax costs; the outcome concept is
+employment. The measured treatment variable is the interaction between a treated
+town indicator and an indicator for years from 2018 onward. The outcome variable
+is the number of full-time-equivalent employees at each establishment. This is
+a canonical two-group, two-period difference-in-differences design. There is one
+common treatment date and no staggered adoption.
+
+The imagined policy applies to Cedar and Maple, two fictional towns selected by
+a preannounced administrative boundary rule. Birch and Elm are untreated towns
+used as controls. None of these names identifies a real study location. The tax
+credit begins on January 1, 2018. A balanced establishment panel covers 2015 to
+2020. For the principal comparison we average 2015-2017 as the pre-policy period
+and 2018-2020 as the post-policy period. The unit of analysis is an establishment.
+The synthetic panel includes 400 establishments in four towns, with observations
+for each establishment in each of the six calendar years. Both entry and exit
+are absent by construction in this invented example.
+
+Institutional background. In the imaginary administrative system, eligibility
+was announced well before the observation window. Cedar and Maple qualify under
+a boundary rule written before 2015. Birch and Elm remain ineligible throughout
+the example. The fictional authority does not allow establishments to change
+their town of registration during the panel. This detail is included to make
+the assignment rule explicit, not to establish the validity of a real policy
+evaluation. No claim about real-world parallel trends follows from this text.
+
+JEL classifications: H20 for the treatment, J21 for the outcome. Keywords:
+payroll credit, employment, synthetic example, difference-in-differences.
+
+[Page 2]
+SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. The following specification and findings
+remain purely illustrative; no observation or estimate was collected from people.
+
+Empirical specification. The principal specification is
+employment_it = alpha_i + lambda_t + beta * (treated_i * post_t) + error_it.
+It includes establishment fixed effects and calendar-year fixed effects. We
+report standard errors clustered by town. We state explicitly that four towns
+are too few clusters for conventional asymptotic inference, and consequently
+this software fixture is not evidence for a substantive conclusion. The main
+table is an invented table and does not support a real policy recommendation.
+
+The identifying variation is the policy eligibility boundary interacted with
+the common 2018 implementation date. There are no instrumental variables, no
+shift-share instrument, no randomization and no regression discontinuity design
+in this example. The boundary is described only as the source of assignment for
+the DID treatment indicator; the paper does not estimate a discontinuity at it.
+The argument for a DID interpretation compares the change in the average number
+of employees between treated and untreated establishments over the same periods.
+
+The fictional main coefficient is positive: two additional full-time-equivalent
+employees per establishment after the payroll credit, relative to the control
+change. This number is fabricated solely to test extraction of a stated direction
+and magnitude. The paper makes no claim that two employees is a credible estimate
+of any actual causal effect, and no extraction result should present it as one.
+In particular, the magnitude is not derived from a simulation or a statistical
+calculation performed by this fixture; it is simply a sentence in a test input.
+
+The example discusses identification limitations explicitly. Parallel trends
+must hold for untreated potential employment outcomes over the comparison period.
+We describe a fictional plot of pre-policy employment levels and emphasize that
+visual similarity and insignificant pre-trend coefficients do not prove the
+assumption. We also describe potential concurrent policy changes and spillovers,
+but do not quantify them or claim that they have been ruled out. A researcher
+would need actual institutional information, a larger number of towns, and a
+credible inference procedure before using a similar design in practice.
+
+For reproducible software testing, quotations must be copied verbatim from these
+pages, page numbers must refer to the explicit Page 1 and Page 2 markers, and
+evidence verification is not performed by the language model. Any extracted
+evidence should therefore have verified=false and origin=paper_text. The source
+document itself supplies all the information needed for a design card. External
+search, local file inspection, code execution, and other tools are unnecessary.

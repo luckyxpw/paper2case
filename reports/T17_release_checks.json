@@ -1,0 +1,186 @@
+{
+  "task": "T17",
+  "status": "stopped_at_privacy_gate",
+  "public_release_complete": false,
+  "source_head": "5d39ca20e2ec234f544219c5b1c3c66f43311963",
+  "source_archive_sha256": "3af26d0ddf675c55064b0a47fd6b02ef14128a872e26d2ef70fc8451457416c6",
+  "release_root_relative": "../paper2case_release",
+  "file_count": 440,
+  "total_bytes": 20697392,
+  "excluded_files": [
+    "AGENTS.md",
+    "docs/CODEX_PROMPTS.md",
+    "docs/STATUS.md",
+    "reviews/T02_fix_review.md",
+    "reviews/T02_pre_review.md",
+    "reviews/T02_review.md",
+    "reviews/T03_pre_review.md",
+    "reviews/T03_review.md",
+    "reviews/T04_review.md",
+    "reviews/T05_review.md",
+    "reviews/T06_review.md",
+    "reviews/T07_review.md",
+    "reviews/T08_review.md",
+    "reviews/T09_fix_review.md",
+    "reviews/T09_review.md",
+    "reviews/T10_pre_review.md",
+    "reviews/T10_review.md",
+    "reviews/T10b_fix_review.md",
+    "reviews/T10b_review.md",
+    "reviews/T11_fix2_review.md",
+    "reviews/T11_fix_review.md",
+    "reviews/T11_pre_review.md",
+    "reviews/T11_review.md",
+    "reviews/T12_cases_review.md",
+    "reviews/T12_pre_review.md",
+    "reviews/T12_review.md",
+    "reviews/T13_fix_review.md",
+    "reviews/T13_pre_review.md",
+    "reviews/T13_review.md",
+    "reviews/T14_pre_review.md",
+    "reviews/T14_review.md",
+    "reviews/T15_pre_review.md",
+    "reviews/T15b_pre_review.md",
+    "reviews/T16_pre_review.md",
+    "reviews/T16_pre_review_addendum.md",
+    "reviews/T16_review.md",
+    "reviews/T17_pre_review.md"
+  ],
+  "history_copied": false,
+  "release_commit_count": 0,
+  "release_branch": "main",
+  "release_tag_created": false,
+  "model_calls": 0,
+  "protected_hashes_unchanged": true,
+  "usage_sha256_unchanged": true,
+  "developer_pytest": {
+    "passed": 586,
+    "seconds": 66.264
+  },
+  "wheel_license_expression": "MIT",
+  "wheel_license_file_present": true,
+  "dependencies_changed": false,
+  "scan_string_segments": 414361,
+  "triage": {
+    "privacy_gate_passed": false,
+    "confirmed_findings": [
+      {
+        "file": "docs/待下载论文清单_S1_S3.docx",
+        "part": "word/document.xml",
+        "line": 1,
+        "kind": "machine_path",
+        "value_sha256": "f3595bef189f32ae05117abe796b5a8145e71a4e998a387364635ec4c491bcf8"
+      },
+      {
+        "file": "reports/T08_cli_smoke.json",
+        "part": "text",
+        "line": 18,
+        "kind": "email",
+        "masked_value": "s*** [at] stata.com"
+      },
+      {
+        "file": "reports/T08_package_versions.json",
+        "part": "text",
+        "line": 264,
+        "kind": "email",
+        "masked_value": "s*** [at] duke.edu"
+      },
+      {
+        "file": "reports/T08_stata_diagnostics.md",
+        "part": "text",
+        "line": 327,
+        "kind": "email",
+        "masked_value": "s*** [at] duke.edu"
+      }
+    ],
+    "false_positive_candidates": [
+      {
+        "file": "figures/T03_agreement.png",
+        "part": "text",
+        "line": 1252,
+        "kind": "email",
+        "masked_value": "c*** [at] 35.vt",
+        "resolution": "Not a textual PNG metadata email; UTF-8 decoding of compressed image bytes produced a spurious match",
+        "png_chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR",
+          "pHYs",
+          "tEXt"
+        ]
+      },
+      {
+        "file": "figures/usage_flow_drawio.png",
+        "part": "text",
+        "line": 2832,
+        "kind": "email",
+        "masked_value": "2*** [at] haz.dv",
+        "resolution": "Not a textual PNG metadata email; UTF-8 decoding of compressed image bytes produced a spurious match",
+        "png_chunks": [
+          "IDAT",
+          "IEND",
+          "IHDR"
+        ]
+      },
+      {
+        "file": "tests/test_llm_cli.py",
+        "part": "text",
+        "line": 321,
+        "kind": "possible_api_key",
+        "value_sha256": "fe9ada85045b75bb647e89006adcdf44c5457478b588ef51f7d414b799cade45",
+        "resolution": "Explicit synthetic key literal in mocked CLI diagnostic test",
+        "function": "test_failed_cli_diagnostics_do_not_persist_credentials"
+      }
+    ],
+    "credential_literal_checks": [
+      {
+        "file": "src/p2c/ingest/china_candidates.py",
+        "part": "text",
+        "line": 184,
+        "name": "api_key",
+        "literal_length": 20,
+        "classification": "code_url_parameter_guard_not_a_credential",
+        "value_sha256": "c0f0bb037946b3c48b0b8693068a792bb1ebe2aab794198571a5a5d402ed19d1"
+      },
+      {
+        "file": "tests/test_config.py",
+        "part": "text",
+        "line": 46,
+        "name": "api_key",
+        "literal_length": 27,
+        "classification": "placeholder_or_regex",
+        "value_sha256": "6e0743daaa616625594179d298bfc59e2749d50cde024ad1fec689b98463ea39"
+      },
+      {
+        "file": "tests/test_llm.py",
+        "part": "text",
+        "line": 220,
+        "name": "api_key",
+        "literal_length": 13,
+        "classification": "placeholder_or_regex",
+        "value_sha256": "d101499dc8b0fc3c4c17eed2fca52bb0e6c7c642f244f1a995136b9cb56ec6de"
+      }
+    ],
+    "docx_paragraph_numbers": [
+      4
+    ],
+    "identity": {
+      "name_configured": false,
+      "email_configured": false,
+      "is_codex_identity": false,
+      "is_github_noreply": false,
+      "ready": false
+    },
+    "remote_checked": false,
+    "authentication_attempted": false,
+    "push_attempted": false,
+    "stage": "stopped_at_privacy_gate"
+  },
+  "checks_not_run": [
+    "clean_clone_install_and_mcp",
+    "remote_empty_check",
+    "release_commit_and_tag",
+    "push",
+    "remote_clone_pytest"
+  ]
+}

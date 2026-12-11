@@ -1,0 +1,21 @@
+{
+  "pilot_ids": [
+    "stevenson2006divorce",
+    "gentzkow2011newspapers",
+    "angrist1991qob",
+    "dobbie2018bail",
+    "autor2013china",
+    "card2001immigrant"
+  ],
+  "manifest_rows": 10,
+  "self_cards": 6,
+  "design_counts": {
+    "DID": 2,
+    "IV": 2,
+    "SSIV": 2
+  },
+  "all_six_resumed": true,
+  "additional_usage_events": 0,
+  "self_parquet_unchanged": true,
+  "resume_wall_seconds": 0.76
+}

@@ -1,0 +1,16 @@
+{
+  "initial_full_suite": {
+    "exit_code": 1,
+    "wall_seconds": 302.751,
+    "summary": "1 failed, 430 passed in 297.64s (0:04:57)"
+  },
+  "isolated_stata_rerun": "1 passed in 40.09s",
+  "stata_modules_changed": false,
+  "stata_timeout_seconds_unchanged": 180,
+  "cause": "not established; isolated rerun did not reproduce",
+  "final_full_suite": {
+    "exit_code": 0,
+    "wall_seconds": 137.938,
+    "summary": "431 passed in 134.16s (0:02:14)"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "runtime": "codex",
+  "scenario": "mpdta",
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye",
+  "status": "completed",
+  "resumed": false,
+  "elapsed_seconds": 474.124,
+  "failed_attempts": [
+    {
+      "error": "LLM request failed after 1 attempts (b47dd828924c): ValidationError",
+      "elapsed_seconds": 298.109,
+      "last_request_hash": "b47dd828924c68a5ab28576b8db9f0828ba7a4bda34a0ef20b52fe1bb6f840a2"
+    }
+  ],
+  "plan_repair": {
+    "request_hash": "72464e844e507e86c97a5a96d6a0afa943093a57bf4f876b9646b65dd3381dd4",
+    "cached": false,
+    "elapsed_seconds": 68.265,
+    "reason": "Invalid nested plan schema; retained original query/ledger and repaired plan only"
+  },
+  "draft": {
+    "elapsed_seconds": 366.374,
+    "request_hash": "b47dd828924c68a5ab28576b8db9f0828ba7a4bda34a0ef20b52fe1bb6f840a2",
+    "recovered_rejected_plan": true,
+    "cached": false,
+    "artifact_writer": "runner_structured_output",
+    "native_plan_existed": false,
+    "confirmation_choices": [
+      "确认①：自动选择“按草稿检索（推荐）”；其他选项“先修正研究描述”。JEL 为猜测。理想实验是将县随机分配至预定政策实施年份或从未处理组，比较同口径青年就业，估计处理县 ATT；实际设计存在政策时点选择、对照趋势、跨县影响及测量口径待论证等差距。",
+      "确认②：自动选择“采用异质性稳健 DID＋趋势敏感性方案（推荐）”；其他选项“保留原方案”“修改数据条件”。采用 did_cs 主结果、did_bjs 对比、did_honest 事件时间0敏感性分析；真实青年就业口径另需核验。",
+      "确认③：自动选择“按当前台账定稿（推荐）”；其他选项“修订台账”。下方台账审查内容定稿，所有诊断保持待检验；目标路径 ./paper2case_outputs/study/ledger.md，因只读限制尚未写入。",
+      "确认④：自动选择“按方案接入数据（推荐）”；其他选项“修改方案”。总体 ATT 主结果与事件时间0敏感性参数分别标注；县聚类、不加控制，pretrends=2、post_periods=2。本次仅记录选择，暂停数据接入与分析；AnalysisPlan schema 尚未核验。"
+    ],
+    "tool_names": [
+      "list_mcp_resources",
+      "list_mcp_resource_templates",
+      "list_taxonomy",
+      "search_same_question",
+      "search_isomorphic_threats",
+      "get_base_rates",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "get_card",
+      "grep_kb",
+      "list_diagnostics"
+    ],
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol"
+  },
+  "plan_path": "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/plan.json",
+  "report_path": "${LOCALAPPDATA}/Temp/p2c-execution-8bytbzye/paper2case_outputs/study/report.md",
+  "execution_elapsed_seconds": 107.75,
+  "execution_cached": false,
+  "execution_request_hash": "c147c36c771889cb9e3c99e79fdce799267ba1f1ecc43200c1fb6ab93f852dde",
+  "confirmation_choice_5": "按评测模式自动选择并记录：确认映射并运行（推荐）。01_datacheck 返回 passed；部分已有任务经 MCP 指纹验证后恢复。",
+  "conclusion": "已依次调用全部模板，check_results 已生成完整报告并回填台账。CS 总体 ATT=-0.03995；CS、BJS 预趋势规则通过。Honest 未通过：breakdown_mbar=0，Mbar=1 区间[-0.07244,0.03833]，目标仅为事件时间0，不能据此推翻总体 ATT。诊断通过 ≠ 识别成立；青年就业口径、对照可比性及政策层级仍待核验。受文件工具限制，使用所提供方案内容，未独立读取格式引用。",
+  "execution_tools": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates",
+    "render_do_files",
+    "run_stata",
+    "check_results",
+    "run_stata",
+    "run_stata",
+    "run_stata",
+    "run_stata",
+    "check_results"
+  ],
+  "actual_execution_model": null,
+  "process_summaries": [
+    {
+      "key": "setup",
+      "status": "passed",
+      "elapsed_seconds": 2.387,
+      "resumed": false
+    },
+    {
+      "key": "datacheck",
+      "status": "passed",
+      "elapsed_seconds": 0.973,
+      "resumed": true
+    },
+    {
+      "key": "did_cs",
+      "status": "passed",
+      "elapsed_seconds": 6.793,
+      "resumed": false
+    },
+    {
+      "key": "did_bjs",
+      "status": "passed",
+      "elapsed_seconds": 3.616,
+      "resumed": true
+    },
+    {
+      "key": "did_honest",
+      "status": "passed",
+      "elapsed_seconds": 31.785,
+      "resumed": true
+    }
+  ],
+  "statuses": {
+    "DID-TWFE-STAGGERED": "已处理（估计量或设定）；did_cs：用 csdid 分组—时期 ATT 替代交错处理 TWFE 的比较与加权；不以 pass_rule 判定，不证明识别假设",
+    "DID-MEASUREMENT": "待定；无可自动判定的模板结果",
+    "DID-PT-TREND": "未通过；did_cs[lemp] passed att=-0.039951275, att_se=0.012034013, att_p=0.00090061595, pretrend_joint_p=0.16812249, es_coef_by_e=na; did_honest[lemp] failed breakdown_mbar=0, ci_lo_mbar1=-0.072442519, ci_hi_mbar1=0.038326325",
+    "DID-INFERENCE": "待定；无可自动判定的模板结果",
+    "DID-CONTROL-CHOICE": "待定；无可自动判定的模板结果"
+  },
+  "required_execution_calls_observed": true,
+  "all_stata_jobs_passed": true,
+  "exceeds_1200_seconds": false,
+  "report_sha256": "5e2569b21dd8026e5033315817d2076020fcbea550c0cc23722167359841730f",
+  "execution_attempts": [
+    {
+      "request_hash": "65928e1d8388fee2e326a30a9325cecec71c3251c3fe6e2de316e2baa48fa935",
+      "status": "completed",
+      "elapsed_seconds": 155.313
+    }
+  ],
+  "cumulative_elapsed_seconds": 629.437,
+  "resume_measurement": "actual native tool return; original run log retained",
+  "postprocessing": {
+    "review": "reviews/T09_review.md",
+    "stata_recomputed": false,
+    "rule_tests_applied": true,
+    "main_only_estimator_handling": true
+  }
+}

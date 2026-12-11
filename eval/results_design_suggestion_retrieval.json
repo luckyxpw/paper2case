@@ -1,0 +1,199 @@
+{
+  "phase": "design_suggestion",
+  "mode": "retrieval",
+  "runtime": "codex",
+  "generation_context": "831b3a4b7aabd1f1b55a91c4aea1d3d45e2d4b1c2d9681a7b47386faa90a4a7b",
+  "results": [
+    {
+      "case_id": "idea-immigration-wages",
+      "type": "idea_only",
+      "status": "completed",
+      "query": {
+        "x": "immigration immigrant inflows local labor supply",
+        "y": "native wages wage inequality",
+        "x_jel": [
+          "J61"
+        ],
+        "y_jel": [
+          "J31"
+        ],
+        "expansion_terms": [
+          "immigrant labor market",
+          "local labor markets",
+          "wage distribution"
+        ],
+        "k": 30,
+        "as_of_year": 2009,
+        "exclude_paper_ids": [
+          "card2009immigration",
+          "ccie-14683_nber",
+          "ccie-w14683"
+        ]
+      },
+      "query_source": "approved_draft_topical_query",
+      "returned": 30,
+      "eligible_cards": 3001,
+      "design_shares": {
+        "DID": {
+          "count": 16,
+          "fraction": 0.5333333333333333,
+          "self": 0,
+          "ccie_light": 16
+        },
+        "IV": {
+          "count": 13,
+          "fraction": 0.43333333333333335,
+          "self": 1,
+          "ccie_light": 12
+        },
+        "SSIV": {
+          "count": 1,
+          "fraction": 0.03333333333333333,
+          "self": 1,
+          "ccie_light": 0
+        }
+      },
+      "returned_card_ids": [
+        "D:ccie-w11547",
+        "D:card2001immigrant",
+        "D:ccie-w9755",
+        "D:ccie-w13851",
+        "D:ccie-w11610",
+        "D:ccie-w7578",
+        "D:ccie-w2028",
+        "D:ccie-w11672",
+        "D:ccie-dp6736",
+        "D:ccie-w13813",
+        "D:ccie-w14750",
+        "D:ccie-dp6916",
+        "D:ccie-w3444",
+        "D:ccie-w11412",
+        "D:ccie-dp5226",
+        "D:ccie-w7332",
+        "D:ccie-w12956",
+        "D:ccie-w11217",
+        "D:ccie-w8660",
+        "D:ccie-dp1596",
+        "D:ccie-w14789",
+        "D:acemoglu2004women",
+        "D:ccie-dp4023",
+        "D:ccie-w14312",
+        "D:ccie-w15204",
+        "D:ccie-w3123",
+        "D:ccie-w14920",
+        "D:ccie-w11975",
+        "D:ccie-w4728",
+        "D:ccie-w13389"
+      ],
+      "self_cards": [
+        {
+          "card_id": "D:card2001immigrant",
+          "design": "SSIV",
+          "source": "self",
+          "available_year": 2001
+        },
+        {
+          "card_id": "D:acemoglu2004women",
+          "design": "IV",
+          "source": "self",
+          "available_year": 2002
+        }
+      ]
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "type": "idea_only",
+      "status": "completed",
+      "query": {
+        "x": "school construction primary education access",
+        "y": "schooling educational attainment wages earnings",
+        "x_jel": [
+          "I25"
+        ],
+        "y_jel": [
+          "J31"
+        ],
+        "expansion_terms": [
+          "school building",
+          "education expansion",
+          "Indonesia"
+        ],
+        "k": 30,
+        "as_of_year": 2001,
+        "exclude_paper_ids": [
+          "ccie-w8710",
+          "duflo2001inpres"
+        ]
+      },
+      "query_source": "approved_draft_topical_query",
+      "returned": 30,
+      "eligible_cards": 802,
+      "design_shares": {
+        "DID": {
+          "count": 18,
+          "fraction": 0.6,
+          "self": 0,
+          "ccie_light": 18
+        },
+        "IV": {
+          "count": 12,
+          "fraction": 0.4,
+          "self": 1,
+          "ccie_light": 11
+        },
+        "SSIV": {
+          "count": 0,
+          "fraction": 0.0,
+          "self": 0,
+          "ccie_light": 0
+        }
+      },
+      "returned_card_ids": [
+        "D:angrist1991qob",
+        "D:ccie-w7444",
+        "D:ccie-dp2007",
+        "D:ccie-dp2518",
+        "D:ccie-dp1343",
+        "D:ccie-dp2445",
+        "D:ccie-w1595",
+        "D:ccie-dp1679",
+        "D:ccie-w0350",
+        "D:ccie-w3358",
+        "D:ccie-w8587",
+        "D:ccie-dp2875",
+        "D:ccie-w3693",
+        "D:ccie-w2014",
+        "D:ccie-w7989",
+        "D:ccie-w7454",
+        "D:ccie-w8605",
+        "D:ccie-w7655",
+        "D:ccie-dp1895",
+        "D:ccie-w4771",
+        "D:ccie-w8328",
+        "D:ccie-dp2903",
+        "D:ccie-w0174",
+        "D:ccie-w8345",
+        "D:ccie-dp2750",
+        "D:ccie-w0278",
+        "D:ccie-w4732",
+        "D:ccie-dp2012",
+        "D:ccie-w7422",
+        "D:ccie-w0751"
+      ],
+      "self_cards": [
+        {
+          "card_id": "D:angrist1991qob",
+          "design": "IV",
+          "source": "self",
+          "available_year": 1991
+        }
+      ]
+    }
+  ],
+  "summary": null,
+  "planned_case_ids": [
+    "idea-immigration-wages",
+    "idea-schooling-earnings"
+  ],
+  "status": "attempted_all"
+}

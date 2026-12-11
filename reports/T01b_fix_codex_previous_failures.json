@@ -1,0 +1,171 @@
+{
+  "historical_only": true,
+  "superseded_by": "T01b_fix_codex_binary_resolution.md",
+  "previous_codex_smoke": {
+    "provider": "codex_cli",
+    "version": "codex-cli 0.142.4",
+    "status": "failed",
+    "error": "LLM request failed after 1 attempts (c98724a5e0c4): CLIProcessError",
+    "request_hash": "c98724a5e0c49e502bf23e35de591fdb9cd75db0c898a77b1af467bc7c331b3e",
+    "cache_hit": false,
+    "pending_account_validation": true,
+    "user_decision": "Deliver implementation and limitations first; Codex smoke test remains pending validation (historical decision).",
+    "last_failure_metadata": {
+      "cli_version": "codex-cli 0.142.4",
+      "cli_provider": "codex_cli",
+      "actual_model": null,
+      "selected_default_model": "gpt-5.5",
+      "tools_used": false,
+      "item_types": [],
+      "exit_code": 1,
+      "diagnostic_category": "model_unavailable",
+      "diagnostic_messages": [
+        "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.3-codex' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}",
+        "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.3-codex' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}"
+      ]
+    },
+    "failed_attempts": [
+      {
+        "request_hash": "33044b9ef07308d4465bd98957ac4b7dd95f82d64db39e6cb8661ab5d1f082c5",
+        "model": null,
+        "model_selector": null,
+        "attempt": 1,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "tools_used": false,
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable"
+        }
+      },
+      {
+        "request_hash": "33044b9ef07308d4465bd98957ac4b7dd95f82d64db39e6cb8661ab5d1f082c5",
+        "model": null,
+        "model_selector": null,
+        "attempt": 2,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "tools_used": false,
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable"
+        }
+      },
+      {
+        "request_hash": "33044b9ef07308d4465bd98957ac4b7dd95f82d64db39e6cb8661ab5d1f082c5",
+        "model": null,
+        "model_selector": null,
+        "attempt": 3,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "tools_used": false,
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable"
+        }
+      },
+      {
+        "request_hash": "f0ca6d411be1c2f7a0c94df2d467b3c2533a1863ac53372b75beca757c31c830",
+        "model": "gpt-6.1-sol",
+        "model_selector": null,
+        "attempt": 1,
+        "error_type": "CLIToolUseError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "selected_default_model": "gpt-6.1-sol",
+          "tools_used": true,
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable"
+        }
+      },
+      {
+        "request_hash": "f0ca6d411be1c2f7a0c94df2d467b3c2533a1863ac53372b75beca757c31c830",
+        "model": "gpt-6.1-sol",
+        "model_selector": null,
+        "attempt": 1,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "selected_default_model": "gpt-6.1-sol",
+          "tools_used": false,
+          "item_types": [
+            "error"
+          ],
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable",
+          "diagnostic_messages": [
+            "Model metadata for `gpt-6.1-sol` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.",
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}",
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}"
+          ]
+        }
+      },
+      {
+        "request_hash": "c98724a5e0c49e502bf23e35de591fdb9cd75db0c898a77b1af467bc7c331b3e",
+        "model": "gpt-5.5",
+        "model_selector": null,
+        "attempt": 1,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "selected_default_model": "gpt-5.5",
+          "tools_used": false,
+          "item_types": [],
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable",
+          "diagnostic_messages": [
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.5' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}",
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.5' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}"
+          ]
+        }
+      },
+      {
+        "request_hash": "7a39cd6c37bb497a15d1151350f87c3a7a89714ebbc54f6cd196ffb391caab7b",
+        "model": "gpt-5.3-codex",
+        "model_selector": "gpt-5.3-codex",
+        "attempt": 1,
+        "error_type": "CLIProcessError",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cli_metadata": {
+          "cli_version": "codex-cli 0.142.4",
+          "cli_provider": "codex_cli",
+          "actual_model": null,
+          "selected_default_model": "gpt-5.5",
+          "tools_used": false,
+          "item_types": [],
+          "exit_code": 1,
+          "diagnostic_category": "model_unavailable",
+          "diagnostic_messages": [
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.3-codex' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}",
+            "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-5.3-codex' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\"}}"
+          ]
+        }
+      }
+    ]
+  }
+}

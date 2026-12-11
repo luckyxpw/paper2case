@@ -1,0 +1,39 @@
+{
+  "baseline_usage_lines": 149,
+  "review_commit": "6a333bc",
+  "case_count": 3,
+  "coverage": [
+    {
+      "case_id": "retro-institutions",
+      "eligible_cards": 6,
+      "eligible_motifs": [
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-LATE-INTERPRETATION"
+      ]
+    },
+    {
+      "case_id": "retro-rainfall",
+      "eligible_cards": 17,
+      "eligible_motifs": [
+        "ANY-BAD-CONTROLS",
+        "ANY-DATA-ERROR",
+        "IV-EXCLUSION",
+        "IV-INDEPENDENCE",
+        "IV-INFERENCE-LEVERAGE",
+        "IV-INSTRUMENT-SPEC",
+        "IV-LATE-INTERPRETATION",
+        "IV-OLS-GAP",
+        "IV-WEAK"
+      ]
+    },
+    {
+      "case_id": "retro-abortion",
+      "eligible_cards": 0,
+      "eligible_motifs": []
+    }
+  ],
+  "timeout": 1200.0,
+  "extraction_timeout": 300.0
+}

@@ -1,0 +1,99 @@
+{
+  "case_id": "retro-police",
+  "type": "retro",
+  "idea_text": "本研究拟利用1970—1992年美国59个市长由直接选举产生的大城市面板数据，估计警力规模对犯罪率的因果影响。警力以人均宣誓警员数量衡量，结果变量包括暴力犯罪、财产犯罪及其七类分项犯罪率；警力、犯罪和人口数据拟取自联邦调查局的统一犯罪报告。\n\n研究拟以市长和州长选举的时间安排作为警力规模的工具变量，利用选举周期所对应的城市警力变动识别其影响，并采用一阶差分利用城市内部的跨期变化。模型拟纳入人口、人口结构、教育和公共福利支出及州失业率等变量，并据估计开展增聘警员的成本收益评估。",
+  "as_of_year": 1996,
+  "exclude_paper_ids": [
+    "levitt1997police",
+    "levitt2002police",
+    "mccrary2002police"
+  ],
+  "gold_primary": [
+    "ANY-DATA-ERROR",
+    "IV-WEAK"
+  ],
+  "gold_motifs": [
+    "ANY-DATA-ERROR",
+    "IV-INFERENCE-LEVERAGE",
+    "IV-WEAK"
+  ],
+  "gold_label_sources": {
+    "critique_card_id": "C:mccrary2002police",
+    "retained_comment_card_ids": [
+      "T:levitt1997police:ANY-DATA-ERROR:3",
+      "T:levitt1997police:ANY-DATA-ERROR:4",
+      "T:levitt1997police:IV-INFERENCE-LEVERAGE:2",
+      "T:levitt1997police:IV-WEAK:2"
+    ]
+  },
+  "gold_critique_card_id": "C:mccrary2002police",
+  "gold_query_spec": {
+    "x_concept": "城市人均宣誓警员数量",
+    "y_concept": "城市暴力犯罪率、财产犯罪率及七类分项犯罪率",
+    "x_jel_guess": [
+      "K42",
+      "H76"
+    ],
+    "y_jel_guess": [
+      "K42"
+    ],
+    "design": "IV",
+    "design_subtype": "城市面板一阶差分工具变量设计",
+    "variation_source": "市长与州长选举时间安排所对应的城市警力规模变化",
+    "unit": "城市—年份",
+    "sample": "1970—1992年美国59个市长由直接选举产生的大城市",
+    "suspected_motifs": [
+      "IV-EXCLUSION",
+      "IV-INDEPENDENCE"
+    ],
+    "expansion_terms": [
+      "警力规模",
+      "宣誓警员",
+      "暴力犯罪",
+      "财产犯罪",
+      "市长选举",
+      "州长选举",
+      "选举周期",
+      "一阶差分",
+      "police staffing",
+      "crime rates",
+      "electoral cycles"
+    ],
+    "as_of_year": 1996,
+    "exclude_paper_ids": [
+      "levitt1997police",
+      "levitt2002police",
+      "mccrary2002police"
+    ]
+  },
+  "needs_review": false,
+  "alias_needs_review": false,
+  "notes": "T10b protocol: cutoff 1996 before publication in 1997. Gold is supported by McCrary 2002 comment only. Actual plan, QuerySpec and aliases explicitly approved by user on 2026-11-18: evaluate all four cases. 审查方 2026-11-18 调整：IV-INFERENCE-LEVERAGE 为脚注中的次要论点，仅保留在 union；primary 为 ANY-DATA-ERROR、IV-WEAK。",
+  "generation": {
+    "version": "T06_cases_v1",
+    "original_paper_id": "levitt1997police",
+    "physical_pages": [
+      2,
+      3,
+      4
+    ],
+    "opening_selector_version": 3,
+    "opening_sha256": "d87ac89eaf591d3218133e0d26b2dbaa479654329a8627c0a930fcec7c2987b7",
+    "request_hash": "32da0e56dd817a83df262f847b1afb076aa08ae0cb9d28bb0c82f4e04679a2b1"
+  },
+  "alias_matches": [],
+  "alias_evidence_path": "cache/eval_aliases/retro-police.json",
+  "review": {
+    "reviewed_by": "user",
+    "date": "2026-11-18",
+    "approval": "Through async question: approved actual plan/QuerySpec/exclusions; evaluate all four cases",
+    "as_of_year": 1996
+  },
+  "primary_gold_review": {
+    "source": "reviews/T10b_review.md",
+    "date": "2026-11-18",
+    "secondary_union_only": [
+      "IV-INFERENCE-LEVERAGE"
+    ]
+  }
+}

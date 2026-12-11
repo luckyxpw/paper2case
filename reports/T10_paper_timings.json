@@ -1,0 +1,983 @@
+[
+  {
+    "paper_id": "goodmanbacon2021timing",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "roth2023trending",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "andrews2019weakiv",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "borusyak2025ssguide",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "stevenson2006divorce",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "gentzkow2011newspapers",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "angrist1991qob",
+    "role": "applied",
+    "design": "IV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "dobbie2018bail",
+    "role": "applied",
+    "design": "IV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "autor2013china",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "card2001immigrant",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "acemoglu2001institutions",
+    "role": "original",
+    "design": "IV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "albouy2012institutions",
+    "role": "comment",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "acemoglu2012institutions",
+    "role": "reply",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "miguel2004conflict",
+    "role": "original",
+    "design": "IV",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "ciccone2011conflict",
+    "role": "comment",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "miguel2011conflict",
+    "role": "reply",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "donohue2001crime",
+    "role": "original",
+    "design": "DID",
+    "design_reused": true,
+    "design_status": "skipped",
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "foote2008crime",
+    "role": "comment",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": true,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "donohue2008crime",
+    "role": "reply",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [],
+    "new_threat_processing_seconds": 0,
+    "successful_threat_runs_span_seconds": null,
+    "excluded": []
+  },
+  {
+    "paper_id": "bertrand2004trustdid",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 297.789,
+    "successful_threat_runs_span_seconds": 192.86,
+    "excluded": []
+  },
+  {
+    "paper_id": "dechaisemartin2020twfe",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 233.65800000000002,
+    "successful_threat_runs_span_seconds": 164.938,
+    "excluded": []
+  },
+  {
+    "paper_id": "callaway2021multiperiod",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 433.98299999999995,
+    "successful_threat_runs_span_seconds": 290.678,
+    "excluded": []
+  },
+  {
+    "paper_id": "sun2021eventstudy",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 309.905,
+    "successful_threat_runs_span_seconds": 244.621,
+    "excluded": []
+  },
+  {
+    "paper_id": "borusyak2024eventstudy",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 409.735,
+    "successful_threat_runs_span_seconds": 274.666,
+    "excluded": []
+  },
+  {
+    "paper_id": "roth2022pretest",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 216.09699999999998,
+    "successful_threat_runs_span_seconds": 166.027,
+    "excluded": []
+  },
+  {
+    "paper_id": "rambachan2023paralleltrends",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 181.42700000000002,
+    "successful_threat_runs_span_seconds": 129.064,
+    "excluded": []
+  },
+  {
+    "paper_id": "roth2023functionalform",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 195.36599999999999,
+    "successful_threat_runs_span_seconds": 130.174,
+    "excluded": []
+  },
+  {
+    "paper_id": "callaway2024continuous",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 331.37699999999995,
+    "successful_threat_runs_span_seconds": 226.028,
+    "excluded": []
+  },
+  {
+    "paper_id": "bound1995weakiv",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 231.60000000000002,
+    "successful_threat_runs_span_seconds": 187.951,
+    "excluded": []
+  },
+  {
+    "paper_id": "lee2022tf",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 232.53300000000002,
+    "successful_threat_runs_span_seconds": 166.893,
+    "excluded": []
+  },
+  {
+    "paper_id": "conley2012plausibly",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 219.148,
+    "successful_threat_runs_span_seconds": 156.692,
+    "excluded": []
+  },
+  {
+    "paper_id": "young2022consistency",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 274.736,
+    "successful_threat_runs_span_seconds": 187.191,
+    "excluded": []
+  },
+  {
+    "paper_id": "blandhol2022tslslate",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 239.965,
+    "successful_threat_runs_span_seconds": 159.989,
+    "excluded": []
+  },
+  {
+    "paper_id": "mellon2024rain",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 239.719,
+    "successful_threat_runs_span_seconds": 157.317,
+    "excluded": []
+  },
+  {
+    "paper_id": "kelly2019persistence",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 183.89499999999998,
+    "successful_threat_runs_span_seconds": 133.815,
+    "excluded": []
+  },
+  {
+    "paper_id": "goldsmithpinkham2020bartik",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 387.033,
+    "successful_threat_runs_span_seconds": 247.132,
+    "excluded": []
+  },
+  {
+    "paper_id": "borusyak2022shiftshare",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 360.88,
+    "successful_threat_runs_span_seconds": 237.982,
+    "excluded": []
+  },
+  {
+    "paper_id": "adao2019shiftshare",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 663.347,
+    "successful_threat_runs_span_seconds": 416.596,
+    "excluded": []
+  },
+  {
+    "paper_id": "jaeger2018immigration",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 321.966,
+    "successful_threat_runs_span_seconds": 256.714,
+    "excluded": []
+  },
+  {
+    "paper_id": "borusyak2023nonrandom",
+    "role": "method",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 293.139,
+    "successful_threat_runs_span_seconds": 204.622,
+    "excluded": []
+  },
+  {
+    "paper_id": "cengiz2019minwage",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 69.334,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 324.338,
+    "successful_threat_runs_span_seconds": 216.429,
+    "excluded": []
+  },
+  {
+    "paper_id": "bailey2015chc",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 76.063,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 316.22700000000003,
+    "successful_threat_runs_span_seconds": 212.579,
+    "excluded": []
+  },
+  {
+    "paper_id": "hoynes2009foodstamps",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 69.758,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 305.89,
+    "successful_threat_runs_span_seconds": 223.84,
+    "excluded": []
+  },
+  {
+    "paper_id": "benzarti2019vat",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 68.945,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 548.549,
+    "successful_threat_runs_span_seconds": 352.5,
+    "excluded": []
+  },
+  {
+    "paper_id": "galiani2005water",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 78.716,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 317.249,
+    "successful_threat_runs_span_seconds": 206.442,
+    "excluded": []
+  },
+  {
+    "paper_id": "finkelstein2007medicare",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 64.861,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 456.423,
+    "successful_threat_runs_span_seconds": 298.901,
+    "excluded": []
+  },
+  {
+    "paper_id": "acemoglu2008medicare",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 72.168,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 558.546,
+    "successful_threat_runs_span_seconds": 363.564,
+    "excluded": []
+  },
+  {
+    "paper_id": "nunn2011potato",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 68.767,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 345.242,
+    "successful_threat_runs_span_seconds": 220.845,
+    "excluded": []
+  },
+  {
+    "paper_id": "acemoglu2004women",
+    "role": "applied",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 64.67,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 360.50699999999995,
+    "successful_threat_runs_span_seconds": 225.426,
+    "excluded": [
+      "design_conflicts_with_manifest",
+      "threat_design_conflicts_with_source_design"
+    ]
+  },
+  {
+    "paper_id": "nunn2008slavetrades",
+    "role": "applied",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 66.783,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 268.40000000000003,
+    "successful_threat_runs_span_seconds": 179.684,
+    "excluded": []
+  },
+  {
+    "paper_id": "nunn2014foodaid",
+    "role": "applied",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 60.333,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 411.012,
+    "successful_threat_runs_span_seconds": 247.373,
+    "excluded": []
+  },
+  {
+    "paper_id": "card2009immigration",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 78.751,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 332.572,
+    "successful_threat_runs_span_seconds": 213.06,
+    "excluded": []
+  },
+  {
+    "paper_id": "acemoglu2020robots",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 66.69,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 388.28200000000004,
+    "successful_threat_runs_span_seconds": 239.57,
+    "excluded": []
+  },
+  {
+    "paper_id": "topalova2010india",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 72.917,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 432.51199999999994,
+    "successful_threat_runs_span_seconds": 296.363,
+    "excluded": []
+  },
+  {
+    "paper_id": "autor2020politics",
+    "role": "applied",
+    "design": "SSIV",
+    "design_reused": false,
+    "design_status": "extracted",
+    "new_design_seconds": 69.287,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 325.578,
+    "successful_threat_runs_span_seconds": 258.578,
+    "excluded": []
+  },
+  {
+    "paper_id": "ashenfelter1985training",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 207.403,
+    "successful_threat_runs_span_seconds": 140.445,
+    "excluded": []
+  },
+  {
+    "paper_id": "besley2000unnatural",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 248.31799999999998,
+    "successful_threat_runs_span_seconds": 155.689,
+    "excluded": []
+  },
+  {
+    "paper_id": "heckman1989choosing",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 275.26599999999996,
+    "successful_threat_runs_span_seconds": 185.996,
+    "excluded": []
+  },
+  {
+    "paper_id": "staiger1997weak",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 277.054,
+    "successful_threat_runs_span_seconds": 189.466,
+    "excluded": []
+  },
+  {
+    "paper_id": "angrist2001search",
+    "role": "method",
+    "design": "IV",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 300.457,
+    "successful_threat_runs_span_seconds": 192.113,
+    "excluded": []
+  },
+  {
+    "paper_id": "moulton1990aggregate",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 185.885,
+    "successful_threat_runs_span_seconds": 130.25,
+    "excluded": []
+  },
+  {
+    "paper_id": "nickell1981dynamic",
+    "role": "method",
+    "design": "DID",
+    "design_reused": false,
+    "design_status": null,
+    "new_design_seconds": 0,
+    "threats_reused": false,
+    "threat_run_statuses": [
+      "extracted",
+      "extracted",
+      "extracted"
+    ],
+    "new_threat_processing_seconds": 187.11299999999997,
+    "successful_threat_runs_span_seconds": 112.124,
+    "excluded": []
+  }
+]

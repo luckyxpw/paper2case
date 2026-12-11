@@ -1,0 +1,9 @@
+pair_id,original_paper_id,comment_paper_id,reply_paper_id,design,expected_motifs,verified_by_user,notes
+minwage,card1994minwage,neumark2000minwage,card2000minwage,DID,DID-MEASUREMENT;DID-CONTROL-CHOICE,false,
+police,levitt1997police,mccrary2002police,levitt2002police,IV,ANY-DATA-ERROR;IV-WEAK,true,levitt1997police 为 JSTOR 扫描件经用户 OCR（审查方 2026-11-18 核验）
+schools,hoxby2000schools,rothstein2007schools,hoxby2007schools,IV,ANY-DATA-ERROR;IV-SPECIFICATION-SEARCH,false,
+institutions,acemoglu2001institutions,albouy2012institutions,acemoglu2012institutions,IV,ANY-DATA-ERROR;IV-WEAK;IV-EXCLUSION;IV-INDEPENDENCE,true,原文为 WP 版（前 2 页乱码）；albouy 为 UC Berkeley CIDER WP 版（eScholarship）；reply 为 AER 正式版。审查方已核对首页标题
+rainfall,miguel2004conflict,ciccone2011conflict,miguel2011conflict,IV,IV-INSTRUMENT-SPEC;ANY-DYNAMICS,true,原文 JPE 正式版；comment 与 reply 为 AEJ: Applied 正式版。审查方已核对首页标题
+abortion,donohue2001crime,foote2008crime,donohue2008crime,DID,ANY-DATA-ERROR;DID-MEASUREMENT;DID-INFERENCE,true,原文前 2 页乱码；foote 为 Boston Fed WP 05-15 版；donohue2008 为 2006 年 1 月 WP 版（回应 Foote & Goetz 2005）。审查方已核对首页标题
+pregnant,kearney2015pregnant,jaeger2020pregnant,kearney2020pregnant,IV,IV-EXCLUSION;DID-PT-TREND,false,类 shift-share
+border,dube2010minwage,neumark2014minwage,allegretto2017minwage,DID,DID-CONTROL-CHOICE,false,

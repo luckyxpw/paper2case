@@ -1,0 +1,1132 @@
+[
+  {
+    "name": "staggered_did",
+    "label": "Staggered provincial policy and employment",
+    "requests": {
+      "name": "staggered_did",
+      "label": "Staggered provincial policy and employment",
+      "A": {
+        "x": "staggered provincial policy adoption",
+        "y": "employment wages labor supply",
+        "x_jel": [
+          "J18"
+        ],
+        "y_jel": [
+          "J21",
+          "J31"
+        ],
+        "design": "DID",
+        "expansion_terms": [
+          "difference in differences",
+          "event study",
+          "staggered treatment"
+        ],
+        "k": 5
+      },
+      "B": {
+        "design": "DID",
+        "motif_ids": [
+          "DID-TWFE-STAGGERED",
+          "DID-PT-TREND",
+          "DID-ANTICIPATION"
+        ],
+        "threat_text": "heterogeneous treatment effects already treated controls differential pretrends",
+        "query_fields": [
+          "J"
+        ],
+        "k": 8
+      },
+      "D": {
+        "design": "DID",
+        "motif_ids": [
+          "DID-TWFE-STAGGERED",
+          "DID-PT-TREND"
+        ],
+        "field": "J"
+      }
+    },
+    "B": {
+      "results": [
+        {
+          "card_id": "T:roth2023trending:DID-TWFE-STAGGERED",
+          "paper_id": "roth2023trending",
+          "source_paper_id": "roth2023trending",
+          "design": "DID",
+          "available_year": 2023,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "DID-TWFE-STAGGERED",
+          "motif_other_label": null,
+          "layer": "estimation",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "With staggered adoption and heterogeneous treatment effects, static TWFE uses already-treated units as controls. Negative weights can reverse the sign of the estimate, and even positive weights can target an economically unhelpful average.",
+          "mechanism": "Comparisons between already-treated cohorts mix changes in treatment effects with counterfactual outcome changes. Residualizing treatment against unit and time effects can assign negative weights to effects, particularly for early adopters late in the sample.",
+          "response_detail": "Recommend heterogeneity-robust estimators using clean untreated comparisons and explicit target weights: Callaway–Sant’Anna group-time ATTs, Borusyak–Jaravel–Spiess imputation, Sun–Abraham, and related approaches. Select the estimator according to its comparison group and parallel-trends assumptions. Diagnostics include negative-weight shares, heterogeneity needed for sign reversal, Goodman–Bacon ",
+          "linked_critique_ids": [],
+          "score": 2.0,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 1.0,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:goodmanbacon2021timing:DID-TWFE-STAGGERED:4",
+          "paper_id": "goodmanbacon2021timing",
+          "source_paper_id": "goodmanbacon2021timing",
+          "design": "DID",
+          "available_year": 2021,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "DID-TWFE-STAGGERED",
+          "motif_other_label": null,
+          "layer": "estimation",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "passed",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "With staggered treatment, already-treated groups serve as controls for later-treated groups. Changes in those controls' treatment effects contaminate the single-coefficient TWFE estimate, potentially reversing its sign even under common counterfactual trends.",
+          "mechanism": "Later-versus-earlier comparisons subtract changes in the earlier group's treatment effects. The resulting bias depends on timing and comparison weights; it can push estimates away from the sign of the true effect and is smaller when a large untreated group supplies comparisons.",
+          "response_detail": "Recommend stacked comparisons that avoid already-treated controls, reweighting estimators, or suitable event-study specifications, with the paper qualifying that flexible event studies may also face problems. Plot and decompose the constituent comparisons. In the illustration, later-versus-earlier comparisons average 3.51 despite negative effects in other comparisons; removing these components cha",
+          "linked_critique_ids": [],
+          "score": 1.903094,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.9030935100324717,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:gentzkow2011newspapers:DID-PT-TREND:1",
+          "paper_id": "gentzkow2011newspapers",
+          "source_paper_id": "gentzkow2011newspapers",
+          "design": "DID",
+          "available_year": 2011,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "passed",
+          "severity": "low",
+          "fields": [
+            "L",
+            "N"
+          ],
+          "threat_statement": "Partisan newspapers may enter markets already moving toward their preferred party, producing a spurious persuasive effect.",
+          "mechanism": "Newspapers choose affiliations in response to consumer ideology. Republican entry or Democratic exit can consequently coincide with Republican vote-share growth that would have occurred without the newspaper event.",
+          "response_detail": "The authors inspect vote-share changes before and after partisan events, with and without state-year effects. A broad positive trend around Republican net entry essentially disappears after state-year controls, and no distinguishable on-impact effect remains. The controlled presidential vote-share coefficient is 0.0002 with standard error 0.0010; demographic controls and alternative trend specific",
+          "linked_critique_ids": [],
+          "score": 1.404336,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.40433588697425427,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:donohue2001crime:DID-PT-TREND:3",
+          "paper_id": "donohue2001crime",
+          "source_paper_id": "foote2008crime",
+          "design": "DID",
+          "available_year": 2008,
+          "card_kind": "instance",
+          "raised_by": "comment",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "failed",
+          "severity": "high",
+          "fields": [
+            "I",
+            "J",
+            "K"
+          ],
+          "threat_statement": "Cross-state abortion-crime estimates may attribute differential crime declines to abortion when persistent state characteristics jointly determined early abortion and crime levels and their influence on crime subsequently changed. Division-year controls do not remove confounding operating within divisions.",
+          "mechanism": "If common determinants of high abortion and high initial crime lose influence over time, high-abortion states experience larger crime declines without a causal abortion effect. State fixed effects cannot absorb changing effects of these characteristics, and geographic controls can concentrate identification on more strongly confounded within-division variation.",
+          "response_detail": "Pre-1985 average abortion and crime rates are strongly positively correlated; population-weighted R-squared values are .37 for property crime and .62 for violent crime, rising to .60 and .72 within divisions. Adding pre-1985 mean log crime interacted with a linear trend reduces abortion coefficients by 77%, 52%, and 42% for property crime, violent crime, and murder; none remains significant. Resul",
+          "linked_critique_ids": [
+            "C:foote2008crime"
+          ],
+          "is_comment": true,
+          "raised_by_label": "评论者提出的威胁",
+          "score": 1.363022,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.36302201368472875,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:stevenson2006divorce:DID-PT-TREND:2",
+          "paper_id": "stevenson2006divorce",
+          "source_paper_id": "stevenson2006divorce",
+          "design": "DID",
+          "available_year": 2003,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "J",
+            "K"
+          ],
+          "threat_statement": "The suicide decline could reflect pre-existing state trends rather than unilateral divorce reform.",
+          "mechanism": "Differential trends in suicide could be attributed to reform; adding state-specific trends also makes the estimated female suicide response substantially less precise.",
+          "response_detail": "The authors add reform leads and find them individually and jointly insignificant. State-specific trends reduce the estimated average female suicide effect from -8.3% to -5.4% and make it statistically insignificant; the trend specification cannot reject either the baseline response or no effect.",
+          "linked_critique_ids": [],
+          "score": 1.260683,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.2606831277140793,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:gentzkow2011newspapers:DID-PT-TREND:2",
+          "paper_id": "gentzkow2011newspapers",
+          "source_paper_id": "gentzkow2011newspapers",
+          "design": "DID",
+          "available_year": 2011,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "passed",
+          "severity": "low",
+          "fields": [
+            "L",
+            "N"
+          ],
+          "threat_statement": "Population and income growth affect newspaper profitability and may independently affect turnout, creating different underlying turnout trends around newspaper entries and exits.",
+          "mechanism": "Newspapers enter growing markets, while population growth is associated with declining turnout. Unmeasured demographic and income trends therefore tend to understate the positive turnout effect, although the income relationship is less certain.",
+          "response_detail": "The authors control for demographic changes and state-year effects, inspect leads and lags, compare political with nonpolitical newspapers, and allow smooth or population-pattern-restricted trends. Demographic controls raise the presidential turnout estimate from 0.26 to 0.34 percentage points and remove significant trends immediately around events, although an unexplained trend remains 28 years b",
+          "linked_critique_ids": [],
+          "score": 1.165754,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.16575375792006553,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:donohue2001crime:DID-PT-TREND:1",
+          "paper_id": "donohue2001crime",
+          "source_paper_id": "donohue2001crime",
+          "design": "DID",
+          "available_year": 2000,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "mixed",
+          "severity": "high",
+          "fields": [
+            "I",
+            "J",
+            "K"
+          ],
+          "threat_statement": "Early-legalizing and high-abortion states might have had different underlying crime trends, making subsequent relative declines spurious.",
+          "mechanism": "Pre-existing differences in crime trajectories could be attributed to abortion exposure rather than to other persistent state characteristics.",
+          "response_detail": "The authors compare early legalizers' 1976–1982 trends and high- versus low-abortion states' 1973–1985 changes, finding no systematic pre-exposure differences. Adding state-specific trends produces mixed results: the violent-crime coefficient becomes insignificant at -.078 (.080), property crime reverses sign to .143 (.033), and murder becomes more negative at -.379 (.105).",
+          "linked_critique_ids": [
+            "C:foote2008crime"
+          ],
+          "score": 1.0,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.0,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:stevenson2006divorce:DID-PT-TREND:1",
+          "paper_id": "stevenson2006divorce",
+          "source_paper_id": "stevenson2006divorce",
+          "design": "DID",
+          "available_year": 2003,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "DID-PT-TREND",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "alternative_design",
+          "response_outcome": "mixed",
+          "severity": "high",
+          "fields": [
+            "J",
+            "K"
+          ],
+          "threat_statement": "The decline in female intimate homicide may have begun before divorce reform and may reflect an alternative phenomenon.",
+          "mechanism": "A pre-existing decline associated with reform timing would be attributed to unilateral divorce by the baseline panel estimates. A similar decline in non-intimate homicide would also weaken the proposed counterfactual for intimate homicide.",
+          "response_detail": "The authors estimate reform leads and lags, use non-intimate homicide as a placebo, and estimate triple differences comparing intimate with non-intimate homicide. They describe the pre-reform timing as worrying. Non-intimate homicide is negatively but insignificantly associated with reform; the prose reports that the triple-difference female declines are not statistically significant. Other crime ",
+          "linked_critique_ids": [],
+          "score": 1.0,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.0,
+            "motif": 1
+          }
+        }
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "quota": {
+        "instance_results": 6,
+        "generic_results": 2,
+        "required_cross_field": 2,
+        "available_cross_field": 9,
+        "returned_cross_field": 2,
+        "satisfied_to_available_capacity": true
+      }
+    },
+    "D": {
+      "threat_rates": [
+        {
+          "design": "DID",
+          "motif_id": "DID-PT-TREND",
+          "field": "J",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 2,
+          "share": 1.0,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 2,
+            "medium": 0,
+            "low": 0
+          },
+          "n_critiques": 1,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        },
+        {
+          "design": "DID",
+          "motif_id": "DID-TWFE-STAGGERED",
+          "field": "J",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 0,
+          "share": 0.0,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "n_critiques": 0,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        }
+      ],
+      "method_usage": [],
+      "warnings": [
+        "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=1 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=7 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "snapshot_year": 2016,
+      "field_namespace": "JEL_initial",
+      "method_usage_note": "CCIE-derived method-frequency rows are available only in the local report."
+    },
+    "A_summary": {
+      "returned": 5,
+      "self_results": 0
+    }
+  },
+  {
+    "name": "rainfall_iv",
+    "label": "Rainfall instrument for agricultural income and conflict",
+    "requests": {
+      "name": "rainfall_iv",
+      "label": "Rainfall instrument for agricultural income and conflict",
+      "A": {
+        "x": "agricultural income economic growth",
+        "y": "civil conflict",
+        "x_jel": [
+          "O13",
+          "Q14"
+        ],
+        "y_jel": [
+          "D74"
+        ],
+        "design": "IV",
+        "expansion_terms": [
+          "rainfall shocks",
+          "weather instrument",
+          "rainfall growth levels"
+        ],
+        "k": 5
+      },
+      "B": {
+        "design": "IV",
+        "motif_ids": [
+          "IV-INSTRUMENT-SPEC",
+          "IV-EXCLUSION",
+          "ANY-DYNAMICS",
+          "IV-WEAK"
+        ],
+        "threat_text": "rainfall growth mean reversion income conflict persistence instrument construction weak first stage",
+        "query_fields": [
+          "O"
+        ],
+        "k": 8
+      },
+      "D": {
+        "design": "IV",
+        "motif_ids": [
+          "IV-INSTRUMENT-SPEC",
+          "IV-EXCLUSION"
+        ],
+        "field": "O"
+      }
+    },
+    "B": {
+      "results": [
+        {
+          "card_id": "T:miguel2004conflict:IV-INSTRUMENT-SPEC:1",
+          "paper_id": "miguel2004conflict",
+          "source_paper_id": "ciccone2011conflict",
+          "design": "IV",
+          "available_year": 2011,
+          "card_kind": "instance",
+          "raised_by": "comment",
+          "motif_id": "IV-INSTRUMENT-SPEC",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "failed",
+          "severity": "high",
+          "fields": [
+            "O"
+          ],
+          "threat_statement": "MSS interpret negative coefficients on rainfall growth as evidence that low rainfall levels and adverse rainfall shocks increase conflict. Ciccone argues that mean reversion makes rainfall growth an unsuitable measure of transitory rainfall shocks and shows that MSS's negative relationship is driven by high rainfall two years earlier.",
+          "mechanism": "Rainfall growth combines the current rainfall shock with mean reversion following the previous shock. Its coefficients therefore mix effects of rainfall at different lags and can be negative even when adverse rainfall shocks reduce conflict at every lag. The comment states that this problem also applies to MSS's instrumental variables results.",
+          "response_detail": "Ciccone replaces rainfall growth with current and two lagged log rainfall levels, retaining country intercepts and country trends. In MSS's data, the positive second-lag rainfall coefficient is significant at 5 percent for conflict onset and 10 percent for incidence, indicating less conflict following adverse rainfall shocks rather than the claimed increase. Incidence results hold with least squar",
+          "linked_critique_ids": [
+            "C:ciccone2011conflict"
+          ],
+          "is_comment": true,
+          "raised_by_label": "评论者提出的威胁",
+          "score": 2.0,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 1.0,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:miguel2004conflict:IV-INSTRUMENT-SPEC:3",
+          "paper_id": "miguel2004conflict",
+          "source_paper_id": "miguel2004conflict",
+          "design": "IV",
+          "available_year": 2004,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-INSTRUMENT-SPEC",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 0.6666666666666666,
+          "response_type": "robustness_check",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "O"
+          ],
+          "threat_statement": "The statistical strength of the growth-conflict result depends partly on whether rainfall growth or rainfall levels are used as instruments.",
+          "mechanism": "Alternative rainfall transformations capture different identifying variation and yield different first-stage strength and second-stage precision.",
+          "response_detail": "The authors estimate specifications using current and lagged rainfall levels or deviations from country-average rainfall. Results are broadly similar but weaker; with rainfall levels, growth coefficients remain negative but are not always statistically significant.",
+          "linked_critique_ids": [
+            "C:ciccone2011conflict"
+          ],
+          "score": 1.778035,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.7780345078975215,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:miguel2004conflict:ANY-DYNAMICS:1",
+          "paper_id": "miguel2004conflict",
+          "source_paper_id": "ciccone2011conflict",
+          "design": "IV",
+          "available_year": 2011,
+          "card_kind": "instance",
+          "raised_by": "comment",
+          "motif_id": "ANY-DYNAMICS",
+          "motif_other_label": null,
+          "layer": "estimation",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "O"
+          ],
+          "threat_statement": "Using conflict incidence combines conflict outbreak with continuation and implicitly assumes rainfall affects both in the same way. Ciccone also notes that conflict incidence is persistent, motivating an explicit lagged-incidence specification.",
+          "mechanism": "An incidence regression cannot distinguish rainfall's effects on starting a conflict from its effects on continuing one. Adding lagged incidence captures persistence, but least squares with fixed effects and a fixed time dimension is inconsistent, motivating system-GMM.",
+          "response_detail": "Ciccone estimates onset separately and adds lagged conflict incidence to incidence regressions, reporting both least squares and system-GMM. In MSS's sample, conflict is approximately 28 percentage points more likely following a year with conflict. Lagged rainfall growth remains significantly negative, but rainfall-level specifications indicate less conflict following adverse rainfall shocks; acco",
+          "linked_critique_ids": [
+            "C:ciccone2011conflict"
+          ],
+          "is_comment": true,
+          "raised_by_label": "评论者提出的威胁",
+          "score": 1.764483,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.7644831959335818,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:miguel2004conflict:IV-EXCLUSION:3",
+          "paper_id": "miguel2004conflict",
+          "source_paper_id": "miguel2004conflict",
+          "design": "IV",
+          "available_year": 2004,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-EXCLUSION",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "O"
+          ],
+          "threat_statement": "Rainfall could affect conflict through income inequality, rural poverty, or government finances rather than through measured per capita growth alone.",
+          "mechanism": "Rainfall-induced changes in economic conditions that are not captured by aggregate growth could independently influence conflict, preventing the IV coefficient from isolating the effect of per capita growth.",
+          "response_detail": "Using World Bank central-government budget data covering approximately half the sample period, the authors find no significant association between rainfall growth and either total tax revenue or revenue relative to national income. Reliable cross-country data are unavailable for inequality and rural poverty, leaving those channels unresolved.",
+          "linked_critique_ids": [
+            "C:ciccone2011conflict"
+          ],
+          "score": 1.70336,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.7033595603660983,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:dobbie2018bail:IV-WEAK:1",
+          "paper_id": "dobbie2018bail",
+          "source_paper_id": "dobbie2018bail",
+          "design": "IV",
+          "available_year": 2016,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-WEAK",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "passed",
+          "severity": "low",
+          "fields": [
+            "K"
+          ],
+          "threat_statement": "Appeals of initial bail decisions and measurement error in annual judge leniency could weaken the relationship between initial judge assignment and actual release.",
+          "mechanism": "Later decisions by other judges can dilute the initial assignment's effect, while within-year drift and case-specific judge tendencies attenuate the measured first stage. An insufficient first stage would undermine IV estimation and inference.",
+          "response_detail": "The authors retain the first assigned judge to avoid potentially nonrandom subsequent assignments and assess first-stage strength. The reported instrument F-statistic is 569.1; a 10 percentage point increase in measured leniency predicts a 6.9 percentage point increase in three-day release with all controls. The instrument also predicts release within 14 days and ever before trial, supporting pers",
+          "linked_critique_ids": [],
+          "score": 1.48184,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.4818401281458583,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:andrews2019weakiv:IV-WEAK:6",
+          "paper_id": "andrews2019weakiv",
+          "source_paper_id": "andrews2019weakiv",
+          "design": "IV",
+          "available_year": 2019,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "IV-WEAK",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "Rejecting a zero first stage does not establish that instruments are sufficiently strong for conventional estimation or inference. A universal F-statistic cutoff also fails to distinguish bias criteria from inference criteria.",
+          "mechanism": "Conventional inference can fail throughout a neighborhood of nonidentification, not just at a zero first stage. Relevant critical values depend on the chosen distortion criterion and instrument count.",
+          "response_detail": "In homoskedastic models, test the null of weak instruments using Stock-Yogo critical values rather than merely testing a zero first stage. For a 10% relative-bias criterion with 3–30 instruments, 5% critical values range from 9 to 11.52; for a 15% maximal size criterion for nominal 5% t-tests, critical values rise from 8.96 with one instrument to 44.78 with 30. Use Cragg-Donald and the discussed S",
+          "linked_critique_ids": [],
+          "score": 1.404177,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.40417734389549903,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:andrews2019weakiv:IV-WEAK:9",
+          "paper_id": "andrews2019weakiv",
+          "source_paper_id": "andrews2019weakiv",
+          "design": "IV",
+          "available_year": 2019,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "IV-WEAK",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "passed",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "Weak first stages make conventional IV estimates and normal-based inference unreliable. With multiple endogenous regressors, the corresponding problem arises when the first-stage coefficient matrix is nearly rank deficient relative to sampling uncertainty.",
+          "mechanism": "IV estimates depend nonlinearly on estimated first-stage coefficients near zero, so normal reduced-form and first-stage estimates need not yield approximately normal IV estimates. This can produce substantial bias, oversized t-tests, and confidence intervals with inadequate coverage.",
+          "response_detail": "Use identification-robust inference by test inversion. Report Anderson-Rubin confidence sets regardless of first-stage strength in just-identified models; use CLR in homoskedastic overidentified models and a robust procedure efficient under strong identification in non-homoskedastic models. Calibrated simulations produce nominal 5% t-test rejection rates exceeding 30%. Among 34 just-identified emp",
+          "linked_critique_ids": [],
+          "score": 1.357591,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.35759142741073546,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:angrist1991qob:IV-EXCLUSION:2",
+          "paper_id": "angrist1991qob",
+          "source_paper_id": "angrist1991qob",
+          "design": "IV",
+          "available_year": 1991,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-EXCLUSION",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "passed",
+          "severity": "medium",
+          "fields": [
+            "I",
+            "J"
+          ],
+          "threat_statement": "Quarter of birth also determines age, which can affect earnings independently of schooling. Simple Wald estimates for younger men therefore confound schooling returns with life-cycle earnings growth.",
+          "mechanism": "First-quarter births are older but have less schooling. On an upward-sloping age-earnings profile, their age advantage offsets the earnings difference attributable to schooling, biasing the estimated return downward.",
+          "response_detail": "The authors focus primarily on men aged 40–49, whose age-earnings profile is approximately flat, and estimate TSLS specifications with within-year quadratic age controls. For men aged 30–39, the simple Wald return is trivial and insignificant, whereas TSLS returns are positive and significant; adding age and age-squared raises the TSLS estimate further.",
+          "linked_critique_ids": [],
+          "score": 1.153749,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.15374894961976077,
+            "motif": 1
+          }
+        }
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "quota": {
+        "instance_results": 6,
+        "generic_results": 2,
+        "required_cross_field": 2,
+        "available_cross_field": 14,
+        "returned_cross_field": 2,
+        "satisfied_to_available_capacity": true
+      }
+    },
+    "D": {
+      "threat_rates": [
+        {
+          "design": "IV",
+          "motif_id": "IV-EXCLUSION",
+          "field": "O",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 2,
+          "share": 1.0,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 1,
+            "medium": 1,
+            "low": 0
+          },
+          "n_critiques": 1,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        },
+        {
+          "design": "IV",
+          "motif_id": "IV-INSTRUMENT-SPEC",
+          "field": "O",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 2,
+          "share": 1.0,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 1,
+            "medium": 1,
+            "low": 0
+          },
+          "n_critiques": 1,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        }
+      ],
+      "method_usage": [],
+      "warnings": [
+        "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=0 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=3 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=5 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "snapshot_year": 2016,
+      "field_namespace": "JEL_initial",
+      "method_usage_note": "CCIE-derived method-frequency rows are available only in the local report."
+    },
+    "A_summary": {
+      "returned": 5,
+      "self_results": 1
+    }
+  },
+  {
+    "name": "bartik_ssiv",
+    "label": "Import shocks and local labor markets",
+    "requests": {
+      "name": "bartik_ssiv",
+      "label": "Import shocks and local labor markets",
+      "A": {
+        "x": "Chinese import competition trade exposure",
+        "y": "local employment wages labor markets",
+        "x_jel": [
+          "F14",
+          "F16"
+        ],
+        "y_jel": [
+          "J21",
+          "J31"
+        ],
+        "design": "SSIV",
+        "expansion_terms": [
+          "Bartik",
+          "shift share",
+          "industry shares",
+          "China shock"
+        ],
+        "k": 5
+      },
+      "B": {
+        "design": "SSIV",
+        "motif_ids": [
+          "SSIV-SHOCKS",
+          "SSIV-SHARES",
+          "SSIV-INFERENCE",
+          "IV-WEAK"
+        ],
+        "threat_text": "correlated industry shocks endogenous exposure shares shock level inference weak instruments",
+        "query_fields": [
+          "F"
+        ],
+        "k": 8
+      },
+      "D": {
+        "design": "SSIV",
+        "motif_ids": [
+          "SSIV-SHOCKS",
+          "SSIV-SHARES"
+        ],
+        "field": "F"
+      }
+    },
+    "B": {
+      "results": [
+        {
+          "card_id": "T:borusyak2025ssguide:SSIV-INFERENCE",
+          "paper_id": "borusyak2025ssguide",
+          "source_paper_id": "borusyak2025ssguide",
+          "design": "SSIV",
+          "available_year": 2025,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "SSIV-INFERENCE",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "alternative_estimator",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "Conventional inference can be invalid because units with similar exposure shares can have correlated instruments and correlated outcome errors.",
+          "mechanism": "Shared exposure to unobserved industry shocks induces dependence across units that conventional unit-level standard errors may miss. Inference must reflect the assignment and dependence structure of the identifying shifts.",
+          "response_detail": "Use the Adão–Kolesár–Morales exposure-robust variance estimator under mutually uncorrelated or known clustered shifts, or the equivalent shift-level IV regression. The latter preserves the SSIV coefficient and permits clustering, spatial dependence and serial correlation at the shift level; ssaggregate automates the required transformations.",
+          "linked_critique_ids": [],
+          "score": 2.0,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 1.0,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:autor2013china:SSIV-SHARES:4",
+          "paper_id": "autor2013china",
+          "source_paper_id": "autor2013china",
+          "design": "SSIV",
+          "available_year": 2013,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "SSIV-SHARES",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "alternative_design",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [
+            "F",
+            "R"
+          ],
+          "threat_statement": "Local industry employment shares may already respond to anticipated China trade, making contemporaneous exposure weights endogenous.",
+          "mechanism": "Apportioning imports using employment affected by anticipated competition creates simultaneity between local exposure and subsequent employment outcomes.",
+          "response_detail": "The instrument uses industry and regional employment levels from the prior decade rather than start-of-period employment. The authors argue that this mitigates anticipation-related simultaneity; they do not establish that it eliminates it.",
+          "linked_critique_ids": [],
+          "score": 1.612764,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.6127641265874153,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:borusyak2025ssguide:SSIV-SHOCKS:4",
+          "paper_id": "borusyak2025ssguide",
+          "source_paper_id": "borusyak2025ssguide",
+          "design": "SSIV",
+          "available_year": 2025,
+          "card_kind": "generic",
+          "raised_by": "method_paper",
+          "motif_id": "SSIV-SHOCKS",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "diagnostic_test",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [],
+          "threat_statement": "Observed shifts may correlate with outcome confounders rather than approximate an exogenous shock experiment. Using proxies for ideal shifts creates the same problem if the proxy contains confounding variation.",
+          "mechanism": "Identification fails when shifts systematically covary with exposure-weighted outcome unobservables. For example, subsidies concentrated in skill-intensive industries can correlate with immigration-driven labor supply changes in regions specializing in those industries; proxy shifts can likewise contain supply or demand variation unrelated to the intended experiment.",
+          "response_detail": "Specify an ideal shift-level experiment; control for shift-share aggregates of shift-level confounders using the instrument's exposure shares, and for relevant unit-level confounders. Test balance both directly at the shift level and for the instrument at the unit level, including outcome pre-trends, and check sensitivity to controls. In the China-trade illustration, industry balance tests pass an",
+          "linked_critique_ids": [],
+          "score": 1.60119,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.6011900489122692,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:miguel2004conflict:IV-WEAK:1",
+          "paper_id": "miguel2004conflict",
+          "source_paper_id": "miguel2004conflict",
+          "design": "IV",
+          "available_year": 2004,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-WEAK",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "O"
+          ],
+          "threat_statement": "The rainfall instruments are somewhat weak, potentially biasing 2SLS estimates toward OLS.",
+          "mechanism": "Limited first-stage explanatory power can make the IV estimates inherit OLS bias; the authors report a first-stage F-statistic of 4.5 in the fixed-effects specification.",
+          "response_detail": "The authors explored additional rainfall lags, interactions, levels, and interactions with agriculture and rural population shares. These produced weaker first-stage results, so they retained the parsimonious specification. No weak-instrument-robust inference is reported.",
+          "linked_critique_ids": [
+            "C:ciccone2011conflict"
+          ],
+          "score": 1.487221,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.48722083904020924,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:card2001immigrant:SSIV-SHARES",
+          "paper_id": "card2001immigrant",
+          "source_paper_id": "card2001immigrant",
+          "design": "SSIV",
+          "available_year": 2001,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "SSIV-SHARES",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 1.0,
+          "response_type": "argument_only",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [
+            "F",
+            "J"
+          ],
+          "threat_statement": "Historical immigrant settlement shares may remain correlated with current occupation-specific productivity shocks when productivity and source-country occupational specialization persist.",
+          "mechanism": "Persistent demand conditions can influence where the earlier immigrant cohort settled and continue to affect current outcomes. The supply-push instrument then inherits this correlation through its historical settlement shares and is not strictly exogenous.",
+          "response_detail": "The author proposes potentially addressing the problem by finding instruments for earlier immigrants' location choices and constructing supply-push indexes from predicted settlement patterns. No implementation or empirical result for this proposal is reported.",
+          "linked_critique_ids": [],
+          "score": 1.460691,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.46069081107605436,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:autor2013china:SSIV-SHOCKS:4",
+          "paper_id": "autor2013china",
+          "source_paper_id": "autor2013china",
+          "design": "SSIV",
+          "available_year": 2013,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "SSIV-SHOCKS",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 0.6666666666666666,
+          "response_type": "argument_only",
+          "response_outcome": "na",
+          "severity": "medium",
+          "fields": [
+            "F",
+            "R"
+          ],
+          "threat_statement": "Weak US industry productivity growth could drive Chinese import growth in both US and other high-income markets.",
+          "mechanism": "A US productivity shock can reduce US sales and employment while inducing multiple destinations to replace US products with Chinese goods, confounding the instrument with US supply conditions.",
+          "response_detail": "The authors explicitly cannot rule this out. They argue that Chinese productivity growth is an important driver, citing annual manufacturing TFP growth of 8.0 percent in China during 1998–2007 versus 3.9 percent in the United States.",
+          "linked_critique_ids": [],
+          "score": 1.438646,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.4386464820124235,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:autor2013china:SSIV-SHOCKS:3",
+          "paper_id": "autor2013china",
+          "source_paper_id": "autor2013china",
+          "design": "SSIV",
+          "available_year": 2013,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "SSIV-SHOCKS",
+          "motif_other_label": null,
+          "layer": "identification",
+          "agreement": 0.6666666666666666,
+          "response_type": "robustness_check",
+          "response_outcome": "mixed",
+          "severity": "medium",
+          "fields": [
+            "F",
+            "R"
+          ],
+          "threat_statement": "Technology shocks common to high-income countries could displace labor-intensive production and induce Chinese imports, reversing the proposed causal ordering.",
+          "mechanism": "Automation may jointly reduce manufacturing employment and increase Chinese import penetration across instrument countries, making import shocks correlated with an independent cause of employment losses.",
+          "response_detail": "The authors acknowledge that they cannot categorically reject this explanation and offer evidence of China-specific reforms and productive-capacity growth. They also control for initial routine-task employment and occupational offshorability; the fully controlled import coefficient remains -0.596 and highly significant.",
+          "linked_critique_ids": [],
+          "score": 1.246097,
+          "motif_match": true,
+          "is_cross_field": false,
+          "score_components": {
+            "bm25": 0.24609734139403858,
+            "motif": 1
+          }
+        },
+        {
+          "card_id": "T:acemoglu2001institutions:IV-WEAK:1",
+          "paper_id": "acemoglu2001institutions",
+          "source_paper_id": "acemoglu2001institutions",
+          "design": "IV",
+          "available_year": 2000,
+          "card_kind": "instance",
+          "raised_by": "authors",
+          "motif_id": "IV-WEAK",
+          "motif_other_label": null,
+          "layer": "inference",
+          "agreement": 1.0,
+          "response_type": "robustness_check",
+          "response_outcome": "mixed",
+          "severity": "high",
+          "fields": [
+            "H",
+            "O",
+            "P"
+          ],
+          "threat_statement": "Within Africa, settler mortality has a substantially weaker first-stage relationship with the principal institutional measure, and the institutional effect becomes insignificant.",
+          "mechanism": "Limited predictive variation in this subsample undermines precise identification; the result also depends on which institutional proxy is used.",
+          "response_detail": "The authors estimate Africa-only regressions with alternative institutional measures. Effects remain significant for constraints on the executive and the Fraser Institute rule-of-law measure, but not for the other measures. They conclude that the mortality-institutions relationship is weaker within Africa; no weak-instrument-robust inference is reported.",
+          "linked_critique_ids": [
+            "C:albouy2012institutions"
+          ],
+          "score": 1.204859,
+          "motif_match": true,
+          "is_cross_field": true,
+          "score_components": {
+            "bm25": 0.20485919971358021,
+            "motif": 1
+          }
+        }
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "quota": {
+        "instance_results": 6,
+        "generic_results": 2,
+        "required_cross_field": 2,
+        "available_cross_field": 48,
+        "returned_cross_field": 2,
+        "satisfied_to_available_capacity": true
+      }
+    },
+    "D": {
+      "threat_rates": [
+        {
+          "design": "SSIV",
+          "motif_id": "SSIV-SHARES",
+          "field": "F",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 2,
+          "share": 1.0,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 0,
+            "medium": 2,
+            "low": 0
+          },
+          "n_critiques": 0,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        },
+        {
+          "design": "SSIV",
+          "motif_id": "SSIV-SHOCKS",
+          "field": "F",
+          "as_of_year": 2016,
+          "n_papers_design": 2,
+          "n_papers_with_motif": 1,
+          "share": 0.5,
+          "share_unaddressed": 0.0,
+          "severity_dist": {
+            "high": 0,
+            "medium": 1,
+            "low": 0
+          },
+          "n_critiques": 0,
+          "source": "self_instance_cards",
+          "n": 2,
+          "small_sample": true,
+          "available_year": 2016,
+          "warning": "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+        }
+      ],
+      "method_usage": [],
+      "warnings": [
+        "小样本警告：n=2 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=0 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=1 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=3 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。",
+        "小样本警告：n=6 < 10，该基率仅描述当前样本，不宜作为稳定的总体风险概率。"
+      ],
+      "filters": {
+        "as_of_year": null,
+        "exclude_paper_ids": []
+      },
+      "snapshot_year": 2016,
+      "field_namespace": "JEL_initial",
+      "method_usage_note": "CCIE-derived method-frequency rows are available only in the local report."
+    },
+    "A_summary": {
+      "returned": 5,
+      "self_results": 1
+    }
+  }
+]

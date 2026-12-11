@@ -1,0 +1,293 @@
+{
+  "packages": [
+    {
+      "package": "ftools",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/sergiocorreia/ftools/7b3663e49ea5c5b81638c55be29edf416e68e8b7/src",
+        "revision": "7b3663e49ea5c5b81638c55be29edf416e68e8b7"
+      },
+      "file": "cache/stata/ado/plus/f/ftools.ado",
+      "version_headers": [
+        "*! version 2.50.0 09jan2026"
+      ],
+      "sha256": "459666a26fdcc67b798b0a38eab3dcefa6714c4e679745f99eca945f41b3cd88"
+    },
+    {
+      "package": "reghdfe",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/sergiocorreia/reghdfe/c1a7f8a5f166ba09745f25718cbc64951bf1f980/src",
+        "revision": "c1a7f8a5f166ba09745f25718cbc64951bf1f980"
+      },
+      "file": "cache/stata/ado/plus/r/reghdfe.ado",
+      "version_headers": [
+        "*! version 6.12.5 27Dec2023"
+      ],
+      "sha256": "c94f0880f4221858df4a48bc2518cfce89c0d79156442f94679d0c05c17406e9"
+    },
+    {
+      "package": "ranktest",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/r",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/r/ranktest.ado",
+      "version_headers": [
+        "*! ranktest 2.0.04  21sept2020",
+        "*! authors mes & fw; KP stat based on code by fk",
+        "*! see end of file for version comments"
+      ],
+      "sha256": "197ad146f8937e562c2e04b55a2f78d43f293ea90c5886a6d08069c8c77e6657"
+    },
+    {
+      "package": "ivreg2",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/i",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/i/ivreg2.ado",
+      "version_headers": [
+        "*! ivreg2 4.1.12  14aug2024",
+        "*! authors cfb & mes",
+        "*! see end of file for version comments"
+      ],
+      "sha256": "218a4066a075f4a33d2b476c96dad87b554d9b02319181b0f8f3faf1ca6629df"
+    },
+    {
+      "package": "avar",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/a",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/a/avar.ado",
+      "version_headers": [
+        "*! avar 1.0.07  28July2015",
+        "*! authors cfb/mes",
+        "*! shell based on ranktest by fk/mes",
+        "*! see end of file for version comments"
+      ],
+      "sha256": "4ae4a50e90ca94916d54fa130946dab74a9840f2a0a126ffd786e542c1ccc626"
+    },
+    {
+      "package": "drdid",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/friosavila/csdid_drdid/e368c107bbb805c6f057dcf7acba1cf21699a5f1/code",
+        "revision": "e368c107bbb805c6f057dcf7acba1cf21699a5f1"
+      },
+      "file": "cache/stata/ado/plus/d/drdid.ado",
+      "version_headers": [
+        "*! Ver 1.71 bug with weights"
+      ],
+      "sha256": "403882982ee6e45962dd185c8a97152b934f2e18c67f059a0adc4ef19368f329"
+    },
+    {
+      "package": "csdid",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/friosavila/csdid_drdid/e368c107bbb805c6f057dcf7acba1cf21699a5f1/code",
+        "revision": "e368c107bbb805c6f057dcf7acba1cf21699a5f1"
+      },
+      "file": "cache/stata/ado/plus/c/csdid.ado",
+      "version_headers": [
+        "*! v1.71  by FRA. adds weights back"
+      ],
+      "sha256": "6c8a303ae0817d9dd4e628cc159e71817000fa9b971f693fef2b1b7ec43620fe"
+    },
+    {
+      "package": "did_imputation",
+      "source": {
+        "method": "copy",
+        "url": "https://raw.githubusercontent.com/borusyak/did_imputation/767c8d6670a751170910d419bbafd323df92ef08",
+        "revision": "767c8d6670a751170910d419bbafd323df92ef08"
+      },
+      "file": "cache/stata/ado/plus/d/did_imp",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "bacondecomp",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/b",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/b/bacondecom",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "honestdid",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/mcaceresb/stata-honestdid/f56934c399d357fac9f3036fc15ce3adf8968597",
+        "revision": "f56934c399d357fac9f3036fc15ce3adf8968597"
+      },
+      "file": "cache/stata/ado/plus/h/honestdid.ad",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "boottest",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/droodman/boottest/13182315c896438ced53d84a9b9be8f8a854a0e6",
+        "revision": "13182315c896438ced53d84a9b9be8f8a854a0e6"
+      },
+      "file": "cache/stata/ado/plus/b/boottest.ado",
+      "version_headers": [
+        "*! boottest 4.5.5 24 October 2026",
+        "*! Copyright (C) 2015-26 David Roodman"
+      ],
+      "sha256": "9776a7c4d68275668b3e88167a938aa95d69b5c18acbf96b99db9f1f7c9c13ba"
+    },
+    {
+      "package": "ivreghdfe",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/sergiocorreia/ivreghdfe/bfb5577a6dbdfb029ab4ab6a7e93f7257a827b42/src",
+        "revision": "bfb5577a6dbdfb029ab4ab6a7e93f7257a827b42"
+      },
+      "file": "cache/stata/ado/plus/i/ivreghdfe.ad",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "weakivtest",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/w",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/w/weakivtest.",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "weakiv",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/w",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/w/weakiv.ado",
+      "version_headers": [
+        "*! weakiv 2.4.07 1Oct2015",
+        "*! authors Finlay-Magnusson-Schaffer"
+      ],
+      "sha256": "c25de36db9e6647967f1d168cdf24f2411469de197f3fe38253b3de665194716"
+    },
+    {
+      "package": "mvtnorm",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/m",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/m/mvnormalden.ad",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "plausexog",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/p",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/p/plausexog.ad",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "bartik_weight",
+      "source": {
+        "method": "copy",
+        "url": "https://raw.githubusercontent.com/paulgp/bartik-weight/722ceb85484d6a2bf77985edf2403515eacd1770/code",
+        "revision": "722ceb85484d6a2bf77985edf2403515eacd1770"
+      },
+      "file": "cache/stata/ado/plus/b/bartik_w",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "ssaggregate",
+      "source": {
+        "method": "copy",
+        "url": "https://raw.githubusercontent.com/borusyak/shift-share/802724b4d7e2b16645fd3d0d45dd54d8491de349",
+        "revision": "802724b4d7e2b16645fd3d0d45dd54d8491de349"
+      },
+      "file": "cache/stata/ado/plus/s/ssaggregat",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "eventstudyinteract",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/e",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/e/eve",
+      "version_headers": [],
+      "sha256": null
+    },
+    {
+      "package": "ppmlhdfe",
+      "source": {
+        "method": "net",
+        "url": "https://raw.githubusercontent.com/sergiocorreia/ppmlhdfe/b85665d8f674e93c1e07446a9a2b29be7f797910/src",
+        "revision": "b85665d8f674e93c1e07446a9a2b29be7f797910"
+      },
+      "file": "cache/stata/ado/plus/p/ppmlhdfe.ado",
+      "version_headers": [
+        "*! version 2.3.4 11jan2025",
+        "*! Authors: Sergio Correia, Paulo Guimarães, Thomas Zylkin",
+        "*! URL: https://github.com/sergiocorreia/ppmlhdfe"
+      ],
+      "sha256": "edcca5e3dfd2f17e4bfe1425bf0d5a10667a59acc63af7e3d1bc8a1786f3ed84"
+    },
+    {
+      "package": "hdfe",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/h",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/h/hdfe.ado",
+      "version_headers": [
+        "*! reghdfe 3.2.9 21feb2016",
+        "*! Sergio Correia (sergio.correia@duke.edu)"
+      ],
+      "sha256": "3eb14309652a9be9186105ecc97a32f1c1437f3e9eb3bcee8736b7e4d4b73bec"
+    },
+    {
+      "package": "acreg",
+      "source": {
+        "method": "net",
+        "url": "http://fmwww.bc.edu/repec/bocode/a",
+        "revision": "SSC snapshot; record installed ado version"
+      },
+      "file": "cache/stata/ado/plus/a/acreg.ado",
+      "version_headers": [
+        "*! Version December 2020  (1.1.0)",
+        "*! ACREG: Arbitrary Correlation Regression",
+        "*! Authors: F. Colella, R. Lalive, S.O. Sakalli, M. Thoenig"
+      ],
+      "sha256": "588978790e7317472664edaa905fd3cff04188f9c2b6ab696f046da6a551cf0d"
+    }
+  ],
+  "installed_count_on_repeat": 0,
+  "stata": {
+    "status": "passed",
+    "executable": "${STATA_EXE}",
+    "version": "18",
+    "elapsed_seconds": 2.658,
+    "source": "common_directory"
+  },
+  "boottest_recompiled_library_sha256": "6a4938189bfdc7edc7b677446583dd1a79124a26fc5baaa5c11f2d2e513d1a9d"
+}

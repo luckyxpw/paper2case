@@ -1,0 +1,87 @@
+{
+  "task": "T18",
+  "date": "2026-11-26",
+  "review_document_commit": "441fbe8",
+  "processed_reviews": [
+    "reviews/T17_final_review.md",
+    "reviews/T18_pre_review.md"
+  ],
+  "targeted_pytest": {
+    "tests": 92,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 32.433,
+    "passed": 92
+  },
+  "full_pytest": {
+    "tests": 623,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 182.464,
+    "passed": 623
+  },
+  "new_tests": 37,
+  "deepseek_test_cases": 32,
+  "existing_api_transport_schema_bytes_unchanged": true,
+  "transport_schema_sha256": {
+    "DesignExtraction": "69d9263c216f36b8d0f3dbc4ed65e785ca86b28de751181bca6803f0a0d0aed5",
+    "ThreatExtraction": "6c0796181247a1a84fc682bd7244b496d44fed30a7590a5ee161f3f4c0745352",
+    "CritiqueExtraction": "c0ee3d45eb23fadf96ca42edb6bbb12ef3656230d315a1754a7935b9f5658a34"
+  },
+  "existing_api_cache_namespace_unchanged": true,
+  "deepseek_thinking_and_base_url_cache_isolation_tested": true,
+  "default_provider": "auto",
+  "default_model": "",
+  "thinking_default": false,
+  "thinking_enabled_rejected_before_network": true,
+  "doctor_deepseek_fields": [
+    "key_present",
+    "selected"
+  ],
+  "doctor_does_not_change_exit_code": true,
+  "real_smoke": {
+    "status": "skipped",
+    "reason": "DEEPSEEK_API_KEY not present in execution environment",
+    "real_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0
+  },
+  "query_clients_e2e_tested": false,
+  "claude_e2e_launched": false,
+  "protected_files_unchanged": 44,
+  "real_usage_sha256_unchanged": true,
+  "real_usage_lines": 408,
+  "real_model_calls": 0,
+  "new_version_published": false,
+  "pushed": false,
+  "official_documentation_access_date": "2026-11-26",
+  "sources": {
+    "strict": "https://api-docs.deepseek.com/guides/tool_calls/",
+    "thinking": "https://api-docs.deepseek.com/guides/thinking_mode/",
+    "chat_completions": "https://api-docs.deepseek.com/api/create-chat-completion/",
+    "pricing": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "claude_code": "https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code/",
+    "codex_deepseek": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/",
+    "codex_provider": "https://developers.openai.com/codex/config-advanced/#custom-model-providers"
+  },
+  "local_codex_cli_version": "0.142.4",
+  "local_codex_help_checked": true,
+  "artifact_verification": {
+    "sentinel_scan_files": 11,
+    "sentinel_found": false,
+    "report_privacy_passed": true,
+    "codex_toml_example_parses": true,
+    "yaml_examples_validate": true
+  },
+  "report_paths_pytest": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 10.916,
+    "passed": 4
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "verified": {
+          "default": false,
+          "title": "Verified",
+          "type": "boolean"
+        },
+        "origin": {
+          "default": "paper_text",
+          "enum": [
+            "paper_text",
+            "ccie_snippet"
+          ],
+          "title": "Origin",
+          "type": "string"
+        }
+      },
+      "required": [
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "ExtractionMeta": {
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "minLength": 1,
+          "title": "Model",
+          "type": "string"
+        },
+        "run_id": {
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "manifest_year": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manifest Year"
+        }
+      },
+      "required": [
+        "model",
+        "run_id",
+        "created_at"
+      ],
+      "title": "ExtractionMeta",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "authors": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Authors",
+      "type": "array"
+    },
+    "year": {
+      "minimum": 1,
+      "title": "Year",
+      "type": "integer"
+    },
+    "venue": {
+      "title": "Venue",
+      "type": "string"
+    },
+    "doi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Doi"
+    },
+    "research_question": {
+      "title": "Research Question",
+      "type": "string"
+    },
+    "x_concept": {
+      "title": "X Concept",
+      "type": "string"
+    },
+    "y_concept": {
+      "title": "Y Concept",
+      "type": "string"
+    },
+    "x_variable": {
+      "title": "X Variable",
+      "type": "string"
+    },
+    "y_variable": {
+      "title": "Y Variable",
+      "type": "string"
+    },
+    "jel_source": {
+      "default": "inferred",
+      "enum": [
+        "paper",
+        "inferred",
+        "ccie"
+      ],
+      "title": "Jel Source",
+      "type": "string"
+    },
+    "x_jel": {
+      "items": {
+        "type": "string"
+      },
+      "title": "X Jel",
+      "type": "array"
+    },
+    "y_jel": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Y Jel",
+      "type": "array"
+    },
+    "unit_of_analysis": {
+      "title": "Unit Of Analysis",
+      "type": "string"
+    },
+    "sample_scope": {
+      "title": "Sample Scope",
+      "type": "string"
+    },
+    "design": {
+      "enum": [
+        "DID",
+        "IV",
+        "SSIV"
+      ],
+      "title": "Design",
+      "type": "string"
+    },
+    "design_subtype": {
+      "title": "Design Subtype",
+      "type": "string"
+    },
+    "variation_source": {
+      "title": "Variation Source",
+      "type": "string"
+    },
+    "main_spec": {
+      "title": "Main Spec",
+      "type": "string"
+    },
+    "key_result": {
+      "title": "Key Result",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "card_id": {
+      "minLength": 1,
+      "title": "Card Id",
+      "type": "string"
+    },
+    "paper_id": {
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "title": "Paper Id",
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "self",
+        "ccie_light"
+      ],
+      "title": "Source",
+      "type": "string"
+    },
+    "ccie_paper_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ccie Paper Id"
+    },
+    "extraction_meta": {
+      "$ref": "#/$defs/ExtractionMeta"
+    }
+  },
+  "required": [
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "research_question",
+    "x_concept",
+    "y_concept",
+    "x_variable",
+    "y_variable",
+    "unit_of_analysis",
+    "sample_scope",
+    "design",
+    "design_subtype",
+    "variation_source",
+    "main_spec",
+    "key_result",
+    "evidence",
+    "card_id",
+    "paper_id",
+    "source",
+    "extraction_meta"
+  ],
+  "title": "DesignCard",
+  "type": "object"
+}

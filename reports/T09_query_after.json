@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "runtime": "claude",
+  "elapsed_seconds": 436.656,
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-5uvlfvtu",
+  "request_hash": "e223081cea16fbca3d6c2913680fe08da5df0eb9d14073c9cb5aeee468f52c42",
+  "error": "LLM request failed after 1 attempts (e223081cea16): CLIRateLimit",
+  "trace_dir": "cache/eval_runtime/3a8d5e575436b08c",
+  "e2e_timeout_seconds": 1200.0
+}

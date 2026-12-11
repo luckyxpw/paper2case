@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paper2case"
+version = "0.1.0"
+description = "Identification-threat retrieval for DID and IV research designs"
+license = "AGPL-3.0-only"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pydantic>=2.10,<3",
+    "duckdb>=1.1,<2",
+    "pyarrow>=18",
+    "bm25s>=0.2,<1",
+    "rapidfuzz>=3.10,<4",
+    "pymupdf>=1.24,<2",
+    "pyyaml>=6,<7",
+    "typer>=0.15,<1",
+    "mcp>=1.2,<2",
+    "openai>=2,<3",
+    "anthropic>=0.80,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/p2c"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["stata: requires a local Stata 17+ executable and prepared diagnostic dependencies"]

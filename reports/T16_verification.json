@@ -1,0 +1,664 @@
+{
+  "ccie_scanned": 9717,
+  "ccie_china_mentions": 289,
+  "ccie_geo_topic_hits": 75,
+  "ccie_eligible": 71,
+  "ccie_publications_found": 36,
+  "api_raw_records": 1884,
+  "official_raw_records": 54,
+  "pre_dedup_eligible": 609,
+  "merged_unique": 575,
+  "existing_corpus_duplicates": 0,
+  "deduplicated_rows": 34,
+  "exclusion_reasons": {
+    "outside_domain": 567,
+    "before_2005": 2,
+    "non_china_china_shock": 2,
+    "no_china_sample_evidence": 819,
+    "measurement_or_simulation_title": 4,
+    "explicit_design_outside_v1": 6,
+    "china_shock_sample_unclear": 2,
+    "editorial_or_correction": 2
+  },
+  "final_counts": {
+    "en_env_industry": {
+      "total": 50,
+      "designs": {
+        "DID": 33,
+        "IV": 17
+      }
+    },
+    "en_agri_rural": {
+      "total": 50,
+      "designs": {
+        "DID": 15,
+        "IV": 4,
+        "unknown": 31
+      }
+    },
+    "zh_env_industry": {
+      "total": 25,
+      "designs": {
+        "IV": 4,
+        "DID": 13,
+        "SSIV": 1,
+        "unknown": 7
+      }
+    },
+    "zh_agri_rural": {
+      "total": 25,
+      "designs": {
+        "IV": 3,
+        "DID": 7,
+        "unknown": 15
+      }
+    }
+  },
+  "journal_coverage": [
+    {
+      "requested_journal": "Journal of Development Economics",
+      "language": "en",
+      "issn": "0304-3878",
+      "source_id": "https://openalex.org/S101209419",
+      "returned_name": "Journal of Development Economics",
+      "raw_records": 299,
+      "abstract_available": 67,
+      "openalex_raw_records": 274,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Journal of Environmental Economics and Management",
+      "language": "en",
+      "issn": "0095-0696",
+      "source_id": "https://openalex.org/S200872515",
+      "returned_name": "Journal of Environmental Economics and Management",
+      "raw_records": 260,
+      "abstract_available": 81,
+      "openalex_raw_records": 233,
+      "crossref_raw_records": 27
+    },
+    {
+      "requested_journal": "Journal of Public Economics",
+      "language": "en",
+      "issn": "0047-2727",
+      "source_id": "https://openalex.org/S199447588",
+      "returned_name": "Journal of Public Economics",
+      "raw_records": 158,
+      "abstract_available": 29,
+      "openalex_raw_records": 133,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "American Journal of Agricultural Economics",
+      "language": "en",
+      "issn": "0002-9092",
+      "source_id": "https://openalex.org/S91754907",
+      "returned_name": "American Journal of Agricultural Economics",
+      "raw_records": 25,
+      "abstract_available": 24,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Journal of Human Resources",
+      "language": "en",
+      "issn": "0022-166X",
+      "source_id": "https://openalex.org/S62957338",
+      "returned_name": "The Journal of Human Resources",
+      "raw_records": 14,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 14
+    },
+    {
+      "requested_journal": "Review of Economics and Statistics",
+      "language": "en",
+      "issn": "0034-6535",
+      "source_id": "https://openalex.org/S180061323",
+      "returned_name": "The Review of Economics and Statistics",
+      "raw_records": 25,
+      "abstract_available": 19,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "American Economic Journal: Applied Economics",
+      "language": "en",
+      "issn": "1945-7782",
+      "source_id": "https://openalex.org/S42893225",
+      "returned_name": "American Economic Journal Applied Economics",
+      "raw_records": 10,
+      "abstract_available": 10,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 10
+    },
+    {
+      "requested_journal": "American Economic Journal: Economic Policy",
+      "language": "en",
+      "issn": "1945-7731",
+      "source_id": "https://openalex.org/S158011328",
+      "returned_name": "American Economic Journal Economic Policy",
+      "raw_records": 8,
+      "abstract_available": 8,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 8
+    },
+    {
+      "requested_journal": "American Economic Journal: Macroeconomics",
+      "language": "en",
+      "issn": "1945-7707",
+      "source_id": "https://openalex.org/S170166683",
+      "returned_name": "American Economic Journal Macroeconomics",
+      "raw_records": 9,
+      "abstract_available": 9,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 9
+    },
+    {
+      "requested_journal": "American Economic Journal: Microeconomics",
+      "language": "en",
+      "issn": "1945-7669",
+      "source_id": "https://openalex.org/S96919139",
+      "returned_name": "American Economic Journal Microeconomics",
+      "raw_records": 0,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "Quarterly Journal of Economics",
+      "language": "en",
+      "issn": "0033-5533",
+      "source_id": "https://openalex.org/S203860005",
+      "returned_name": "The Quarterly Journal of Economics",
+      "raw_records": 9,
+      "abstract_available": 5,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 9
+    },
+    {
+      "requested_journal": "American Economic Review",
+      "language": "en",
+      "issn": "0002-8282",
+      "source_id": "https://openalex.org/S23254222",
+      "returned_name": "American Economic Review",
+      "raw_records": 25,
+      "abstract_available": 21,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Journal of Political Economy",
+      "language": "en",
+      "issn": "0022-3808",
+      "source_id": "https://openalex.org/S95323914",
+      "returned_name": "Journal of Political Economy",
+      "raw_records": 9,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 9
+    },
+    {
+      "requested_journal": "Review of Economic Studies",
+      "language": "en",
+      "issn": "0034-6527",
+      "source_id": "https://openalex.org/S88935262",
+      "returned_name": "The Review of Economic Studies",
+      "raw_records": 8,
+      "abstract_available": 5,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 8
+    },
+    {
+      "requested_journal": "Economic Journal",
+      "language": "en",
+      "issn": "0013-0133",
+      "source_id": "https://openalex.org/S45992627",
+      "returned_name": "The Economic Journal",
+      "raw_records": 25,
+      "abstract_available": 18,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "World Development",
+      "language": "en",
+      "issn": "0305-750X",
+      "source_id": "https://openalex.org/S85457386",
+      "returned_name": "World Development",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "China Economic Review",
+      "language": "en",
+      "issn": "1043-951X",
+      "source_id": "https://openalex.org/S19645890",
+      "returned_name": "China Economic Review",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Journal of Comparative Economics",
+      "language": "en",
+      "issn": "0147-5967",
+      "source_id": "https://openalex.org/S138645024",
+      "returned_name": "Journal of Comparative Economics",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Food Policy",
+      "language": "en",
+      "issn": "0306-9192",
+      "source_id": "https://openalex.org/S63571384",
+      "returned_name": "Food Policy",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Land Use Policy",
+      "language": "en",
+      "issn": "0264-8377",
+      "source_id": "https://openalex.org/S80485027",
+      "returned_name": "Land Use Policy",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Agricultural Economics",
+      "language": "en",
+      "issn": "0169-5150",
+      "source_id": "https://openalex.org/S154775064",
+      "returned_name": "Agricultural Economics",
+      "raw_records": 25,
+      "abstract_available": 22,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Environmental and Resource Economics",
+      "language": "en",
+      "issn": "0924-6460",
+      "source_id": "https://openalex.org/S86125002",
+      "returned_name": "Environmental and Resource Economics",
+      "raw_records": 25,
+      "abstract_available": 2,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "Economic Development and Cultural Change",
+      "language": "en",
+      "issn": "0013-0079",
+      "source_id": "https://openalex.org/S71670289",
+      "returned_name": "Economic Development and Cultural Change",
+      "raw_records": 25,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 25
+    },
+    {
+      "requested_journal": "经济研究",
+      "language": "zh",
+      "issn": "0577-9154",
+      "source_id": "https://openalex.org/S4306556924",
+      "returned_name": "经济研究",
+      "raw_records": 100,
+      "abstract_available": 89,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0,
+      "official_landing_accessible": true
+    },
+    {
+      "requested_journal": "管理世界",
+      "language": "zh",
+      "issn": "1002-5502",
+      "source_id": "https://openalex.org/S4306556525",
+      "returned_name": "管理世界",
+      "raw_records": 100,
+      "abstract_available": 76,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0,
+      "official_landing_accessible": false
+    },
+    {
+      "requested_journal": "中国农村经济",
+      "language": "zh",
+      "issn": "1002-8870",
+      "source_id": "https://openalex.org/S4306541491",
+      "returned_name": "中国农村经济",
+      "raw_records": 100,
+      "abstract_available": 88,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0,
+      "official_landing_accessible": true
+    },
+    {
+      "requested_journal": "中国工业经济",
+      "language": "zh",
+      "issn": "1006-480X",
+      "source_id": "https://openalex.org/S2764641372",
+      "returned_name": "China Industrial Economy",
+      "raw_records": 100,
+      "abstract_available": 95,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "经济学（季刊）",
+      "language": "zh",
+      "issn": "",
+      "source_id": "https://openalex.org/S2765029228",
+      "returned_name": "China Economic Quarterly",
+      "raw_records": 100,
+      "abstract_available": 68,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "世界经济",
+      "language": "zh",
+      "issn": "1002-9621",
+      "source_id": "https://openalex.org/S4306540996",
+      "returned_name": "世界经济",
+      "raw_records": 100,
+      "abstract_available": 75,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "中国人口·资源与环境",
+      "language": "zh",
+      "issn": "1002-2104",
+      "source_id": "https://openalex.org/S4306541392",
+      "returned_name": "中国人口资源与环境",
+      "raw_records": 100,
+      "abstract_available": 22,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "农业经济问题",
+      "language": "zh",
+      "issn": "1000-6389",
+      "source_id": "https://openalex.org/S4306544099",
+      "returned_name": "农业经济问题",
+      "raw_records": 100,
+      "abstract_available": 88,
+      "openalex_raw_records": 100,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "中国农村观察",
+      "language": "zh",
+      "issn": "1006-4583",
+      "source_id": "https://openalex.org/S4306541492",
+      "returned_name": "中国农村观察",
+      "raw_records": 0,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 0
+    },
+    {
+      "requested_journal": "财经研究",
+      "language": "zh",
+      "issn": "1001-9952",
+      "source_id": "https://openalex.org/S2764941960",
+      "returned_name": "Cai-jing yanjiu",
+      "raw_records": 0,
+      "abstract_available": 0,
+      "openalex_raw_records": 0,
+      "crossref_raw_records": 0,
+      "official_article_records": 54
+    }
+  ],
+  "http_requests": 0,
+  "cache_hits": 267,
+  "model_calls": 0,
+  "source_counts": {
+    "openalex": 42,
+    "both": 33,
+    "ccie": 30,
+    "crossref": 23,
+    "journal": 22
+  },
+  "topics": {
+    "env_industry": {
+      "environment": "environment|pollut|emission|clean air|air quality|water quality|环保|环境规制|排污|污染|环境保护|生态",
+      "energy_carbon": "carbon|energy|coal|electricity|renewable|climate|碳|能源|煤炭|电力|节能",
+      "industrial_policy": "industrial polic|industrial zone|development zone|special economic zone|industrial park|产业政策|产业园|开发区|经济特区",
+      "firm_policy": "(?:productivity|manufactur|firm|investment|innovation|industrial).{0,70}(?:regulat|polic|subsid|reform|tax|tariff)|(?:regulat|polic|subsid|reform|tax|tariff).{0,70}(?:productivity|manufactur|firm|investment|innovation|industrial)|生产率|企业投资|制造业|绿色创新|企业创新"
+    },
+    "agri_rural": {
+      "land": "land tenure|land titl|land reform|farmland|land rental|land right|land expropriat|collective land|土地|确权|宅基地|农地|耕地",
+      "agriculture_food": "agricultur|farmer|irrigat|fertiliz|grain|crop|food secur|农业|农户|粮食|化肥|灌溉|农技",
+      "rural_public": "rural|village|农村|乡村|村庄|农民|三农",
+      "migration_hukou": "hukou|household registration|rural.urban|migrant worker|rural migra|户籍|户口|农民工|农村劳动力"
+    }
+  },
+  "task": "T16",
+  "metadata_dates": [
+    "2026-11-22",
+    "2026-11-23"
+  ],
+  "publication_window": "2005-01-01..2026-11-22",
+  "draft_sha256": "1e4ce532c21d7413fce95656c1b15d1adffab507e91ba46300f26e139805f4db",
+  "protected_hashes_unchanged": true,
+  "main_manifest_unchanged": true,
+  "raw_pdf_inbox_unchanged": true,
+  "candidate_pdf_downloads": 0,
+  "public_chinese_technical_pdf_samples": 2,
+  "network_passes": {
+    "first_pass": {
+      "requests": 222,
+      "cache_hits": 153,
+      "errors": {
+        "429": 181,
+        "URLError": 6
+      }
+    },
+    "pre_final": {
+      "requests": 59,
+      "cache_hits": 188,
+      "errors": {
+        "429": 145,
+        "URLError": 1
+      }
+    },
+    "crossref_20261123": {
+      "requests": 23,
+      "cache_hits": 0,
+      "errors": {}
+    }
+  },
+  "metadata_cache_files": 274,
+  "missing_fields": {
+    "en_env_industry": {
+      "authors": 0,
+      "year": 0,
+      "venue": 20,
+      "doi": 20,
+      "oa_url": 34,
+      "title_en": 50
+    },
+    "en_agri_rural": {
+      "authors": 0,
+      "year": 0,
+      "venue": 10,
+      "doi": 10,
+      "oa_url": 36,
+      "title_en": 50
+    },
+    "zh_env_industry": {
+      "authors": 0,
+      "year": 0,
+      "venue": 0,
+      "doi": 11,
+      "oa_url": 25,
+      "title_en": 11
+    },
+    "zh_agri_rural": {
+      "authors": 0,
+      "year": 0,
+      "venue": 0,
+      "doi": 17,
+      "oa_url": 25,
+      "title_en": 17
+    }
+  },
+  "technical_chinese_checks": [
+    {
+      "name": "farmland_2022",
+      "url": "https://qks.sufe.edu.cn/J/PDFFullDown/0c1326eb-9148-4de4-a74d-e4ce97fa0616?lang=cn",
+      "sha256": "0523a08bc18566123f6ab2601d20ad935113124e4de3019486327448170fe3e6",
+      "pages": 15,
+      "han_characters": 15047,
+      "garbled_pages": [
+        5,
+        7,
+        11,
+        12
+      ],
+      "chinese_reference_heading_pages": [
+        13
+      ],
+      "reference_pages_detected": [],
+      "quoted_page": 4,
+      "literal_quote_verified": true,
+      "wrong_page_relocated": false,
+      "quote_word_count": 1,
+      "flagged_page_checked": 5,
+      "flagged_page_quality": {
+        "readable_word_coverage": 0.0179,
+        "latin_letter_ratio": 0.0849,
+        "symbol_ratio": 0.0903,
+        "common_english_word_ratio": 0.0606,
+        "english_tokens": 33,
+        "shifted_text": true,
+        "garbled": true
+      },
+      "literal_quote_score": 93.0,
+      "render_visually_checked": true,
+      "flagged_page_visually_readable": true
+    },
+    {
+      "name": "land_2024",
+      "url": "https://qks.sufe.edu.cn/J/PDFFull/A890fd482-0bb0-4598-be5e-320e8beeb901.pdf",
+      "sha256": "fbda7c2dae15ce3bd4c04a426f9a482f9cb367a1892994d6dd996a25928cd44e",
+      "pages": 15,
+      "han_characters": 15060,
+      "garbled_pages": [
+        5,
+        6,
+        14
+      ],
+      "chinese_reference_heading_pages": [
+        14
+      ],
+      "reference_pages_detected": [],
+      "quoted_page": 11,
+      "literal_quote_verified": true,
+      "wrong_page_relocated": false,
+      "quote_word_count": 1,
+      "flagged_page_checked": 5,
+      "flagged_page_quality": {
+        "readable_word_coverage": 0.0415,
+        "latin_letter_ratio": 0.1987,
+        "symbol_ratio": 0.2019,
+        "common_english_word_ratio": 0.0377,
+        "english_tokens": 159,
+        "shifted_text": true,
+        "garbled": true
+      },
+      "literal_quote_score": 100.0,
+      "render_visually_checked": true,
+      "flagged_page_visually_readable": true
+    }
+  ],
+  "chinese_token_set_ratio_demo": 50.0,
+  "priority_candidate_ids": {
+    "en_env_industry": [
+      "s4_env_2019_4aad84e59",
+      "s4_env_2016_ce6aed7f7",
+      "s4_env_2022_492f3df14",
+      "s4_env_2014_cf15c9b95",
+      "s4_env_2017_9511655ab",
+      "s4_env_2010_11e3fdc08",
+      "s4_env_2022_e31b8509a",
+      "s4_env_2020_2adf2df9c",
+      "s4_env_2019_304743517",
+      "s4_env_2023_f51e80576",
+      "s4_env_2020_f51a9c1db",
+      "s4_env_2024_1dc7ac757",
+      "s4_env_2024_c57d426fe",
+      "s4_env_2024_448a460b9",
+      "s4_env_2019_1d082d752",
+      "s4_env_2025_f8a636d50",
+      "s4_env_2015_4cd7d4869",
+      "s4_env_2023_00a85d916"
+    ],
+    "en_agri_rural": [
+      "s4_agri_2020_e63c4d27b",
+      "s4_agri_2019_95a95e00d",
+      "s4_agri_2012_1dd49edc8",
+      "s4_agri_2010_151e99f98",
+      "s4_agri_2020_418849644",
+      "s4_agri_2026_e8bb9e466",
+      "s4_agri_2025_cbbeee2ad",
+      "s4_agri_2026_49a7de50e",
+      "s4_agri_2013_30d8cb5ba",
+      "s4_agri_2023_41d271fb7",
+      "s4_agri_2023_38db95b5d",
+      "s4_agri_2019_f704ed01d",
+      "s4_agri_2011_a11518d78",
+      "s4_agri_2015_327d28560",
+      "s4_agri_2013_902568a6c",
+      "s4_agri_2012_905f3bc12",
+      "s4_agri_2011_936b19dbf",
+      "s4_agri_2006_ec9a19271"
+    ],
+    "zh_env_industry": [
+      "s4_env_2023_ace7fee70",
+      "s4_env_2015_390f8be36",
+      "s4_env_2014_faf863ee0",
+      "s4_env_2016_77e69fd9e",
+      "s4_env_2022_c31fd3bc8",
+      "s4_env_2023_faec7fcad",
+      "s4_env_2015_0035a8b0d",
+      "s4_env_2022_8352aa0a6"
+    ],
+    "zh_agri_rural": [
+      "s4_agri_2024_81b0cf466",
+      "s4_agri_2009_ef291126d",
+      "s4_agri_2015_47f33057f",
+      "s4_agri_2026_5516518ba",
+      "s4_agri_2025_6c6dab339",
+      "s4_agri_2022_726068701",
+      "s4_agri_2026_441a8b2d5",
+      "s4_agri_2025_6c587dee8"
+    ]
+  },
+  "pytest": {
+    "passed": 586,
+    "seconds": 136.498
+  },
+  "privacy": {
+    "user_agent": "Paper2Case-Metadata/1.0",
+    "mailto_used": false,
+    "api_key_used": false,
+    "max_workers": 3,
+    "minimum_request_spacing_seconds": 0.35,
+    "recovered_crossref_spacing_seconds": 1.2
+  }
+}

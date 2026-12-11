@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "missing_before": [
+    "estout"
+  ],
+  "package": {
+    "package": "estout",
+    "source": {
+      "method": "net",
+      "url": "https://raw.githubusercontent.com/benjann/estout/80cbefd8471650096ca7b5a67484fa2b845dce7a",
+      "revision": "80cbefd8471650096ca7b5a67484fa2b845dce7a"
+    },
+    "file": "cache/stata/ado/plus/e/estout.ado",
+    "version_headers": [
+      "*! version 3.34  23oct2026  Ben Jann"
+    ],
+    "sha256": "ba0bb0b2c4e3d5f331a77d8ff2eda87730b48906c9868921bbd90c9718c40282"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "runtime": "claude",
+  "elapsed_seconds": 301.875,
+  "workspace": "${LOCALAPPDATA}/Temp/p2c-query-9h9e99km",
+  "request_hash": "497e3292d2117d41683fd5fe1216422abf858cf5096b0ba919fbef5fa47a1f89",
+  "error": "LLM request failed after 1 attempts (497e3292d211): CLITimeout",
+  "trace_dir": "cache/eval_runtime/85664978cfcc34c7"
+}

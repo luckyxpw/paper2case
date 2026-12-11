@@ -1,0 +1,81 @@
+{
+  "dry_run": false,
+  "counts": {
+    "design_cards": 9721,
+    "threat_cards": 155,
+    "critique_cards": 3,
+    "base_rates_threat": 3779,
+    "base_rates_method": 465,
+    "papers": 19
+  },
+  "design_by_source": [
+    {
+      "design": "DID",
+      "source": "ccie_light",
+      "n": 6763
+    },
+    {
+      "design": "DID",
+      "source": "self",
+      "n": 3
+    },
+    {
+      "design": "IV",
+      "source": "ccie_light",
+      "n": 2903
+    },
+    {
+      "design": "IV",
+      "source": "self",
+      "n": 4
+    },
+    {
+      "design": "SSIV",
+      "source": "ccie_light",
+      "n": 46
+    },
+    {
+      "design": "SSIV",
+      "source": "self",
+      "n": 2
+    }
+  ],
+  "threat_by_kind": [
+    {
+      "design": "DID",
+      "card_kind": "generic",
+      "n": 26
+    },
+    {
+      "design": "DID",
+      "card_kind": "instance",
+      "n": 37
+    },
+    {
+      "design": "IV",
+      "card_kind": "generic",
+      "n": 11
+    },
+    {
+      "design": "IV",
+      "card_kind": "instance",
+      "n": 48
+    },
+    {
+      "design": "SSIV",
+      "card_kind": "generic",
+      "n": 11
+    },
+    {
+      "design": "SSIV",
+      "card_kind": "instance",
+      "n": 22
+    }
+  ],
+  "threat_rates_years": [
+    1991,
+    2016
+  ],
+  "max_threat_denominator": 4,
+  "all_threat_rates_small_sample": true
+}

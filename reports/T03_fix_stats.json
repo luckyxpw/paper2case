@@ -1,0 +1,598 @@
+{
+  "accepted_cards": 155,
+  "lowconf_cards": 102,
+  "gen_other_accepted_share": 0.03870967741935484,
+  "hard_gates_passed": true,
+  "by_source": {
+    "goodmanbacon2021timing": {
+      "accepted": 9,
+      "lowconf": 2,
+      "motifs_all": {
+        "ANY-BAD-CONTROLS": 2,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-PT-PRETEST": 1,
+        "DID-PT-TREND": 2,
+        "DID-TWFE-STAGGERED": 4,
+        "GEN-OTHER": 1
+      },
+      "motifs_retained": {
+        "ANY-BAD-CONTROLS": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-PT-PRETEST": 1,
+        "DID-PT-TREND": 2,
+        "DID-TWFE-STAGGERED": 3,
+        "GEN-OTHER": 1
+      },
+      "evidence_passed": 27,
+      "evidence_total": 28
+    },
+    "roth2023trending": {
+      "accepted": 17,
+      "lowconf": 7,
+      "motifs_all": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DYNAMICS": 2,
+        "ANY-SPILLOVER": 2,
+        "DID-ANTICIPATION": 2,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-ES-CONTAMINATION": 1,
+        "DID-FUNCTIONAL-FORM": 1,
+        "DID-INFERENCE": 6,
+        "DID-PT-PRETEST": 2,
+        "DID-PT-TREND": 3,
+        "DID-SELECTION-TIMING": 1,
+        "DID-TWFE-STAGGERED": 1,
+        "GEN-OTHER": 1
+      },
+      "motifs_retained": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DYNAMICS": 1,
+        "ANY-SPILLOVER": 1,
+        "DID-ANTICIPATION": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-ES-CONTAMINATION": 1,
+        "DID-FUNCTIONAL-FORM": 1,
+        "DID-INFERENCE": 3,
+        "DID-PT-PRETEST": 2,
+        "DID-PT-TREND": 3,
+        "DID-SELECTION-TIMING": 1,
+        "DID-TWFE-STAGGERED": 1
+      },
+      "evidence_passed": 52,
+      "evidence_total": 53
+    },
+    "andrews2019weakiv": {
+      "accepted": 11,
+      "lowconf": 5,
+      "motifs_all": {
+        "GEN-OTHER": 2,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-SPECIFICATION-SEARCH": 1,
+        "IV-WEAK": 12
+      },
+      "motifs_retained": {
+        "GEN-OTHER": 1,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-SPECIFICATION-SEARCH": 1,
+        "IV-WEAK": 8
+      },
+      "evidence_passed": 42,
+      "evidence_total": 42
+    },
+    "borusyak2025ssguide": {
+      "accepted": 11,
+      "lowconf": 11,
+      "motifs_all": {
+        "ANY-SPILLOVER": 2,
+        "IV-EXCLUSION": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-MANY": 1,
+        "IV-WEAK": 1,
+        "SSIV-DYNAMICS": 1,
+        "SSIV-INCOMPLETE-SHARES": 1,
+        "SSIV-INFERENCE": 1,
+        "SSIV-MECHANICAL": 1,
+        "SSIV-SHARES": 5,
+        "SSIV-SHOCKS": 5,
+        "IV-INSTRUMENT-SPEC": 1,
+        "SSIV-NONRANDOM-EXPOSURE": 1
+      },
+      "motifs_retained": {
+        "ANY-SPILLOVER": 1,
+        "IV-EXCLUSION": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-MANY": 1,
+        "IV-WEAK": 1,
+        "SSIV-DYNAMICS": 1,
+        "SSIV-INCOMPLETE-SHARES": 1,
+        "SSIV-INFERENCE": 1,
+        "SSIV-MECHANICAL": 1,
+        "SSIV-SHARES": 1,
+        "SSIV-SHOCKS": 1
+      },
+      "evidence_passed": 51,
+      "evidence_total": 51
+    },
+    "stevenson2006divorce": {
+      "accepted": 8,
+      "lowconf": 4,
+      "motifs_all": {
+        "ANY-DYNAMICS": 1,
+        "ANY-SAMPLE-SELECTION": 3,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-MEASUREMENT": 3,
+        "DID-PT-TREND": 2,
+        "ANY-DATA-ERROR": 1,
+        "DID-CONCURRENT": 1
+      },
+      "motifs_retained": {
+        "ANY-DYNAMICS": 1,
+        "ANY-SAMPLE-SELECTION": 2,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-MEASUREMENT": 2,
+        "DID-PT-TREND": 2
+      },
+      "evidence_passed": 28,
+      "evidence_total": 28
+    },
+    "gentzkow2011newspapers": {
+      "accepted": 9,
+      "lowconf": 6,
+      "motifs_all": {
+        "ANY-DATA-ERROR": 2,
+        "ANY-SPILLOVER": 1,
+        "DID-CONCURRENT": 2,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 4,
+        "DID-PT-TREND": 2,
+        "DID-SELECTION-TIMING": 1,
+        "ANY-DYNAMICS": 1
+      },
+      "motifs_retained": {
+        "ANY-DATA-ERROR": 1,
+        "ANY-SPILLOVER": 1,
+        "DID-CONCURRENT": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 1,
+        "DID-PT-TREND": 2,
+        "DID-SELECTION-TIMING": 1
+      },
+      "evidence_passed": 40,
+      "evidence_total": 40
+    },
+    "angrist1991qob": {
+      "accepted": 6,
+      "lowconf": 1,
+      "motifs_all": {
+        "ANY-DATA-ERROR": 2,
+        "IV-EXCLUSION": 3,
+        "IV-INDEPENDENCE": 1,
+        "IV-LATE-INTERPRETATION": 1
+      },
+      "motifs_retained": {
+        "ANY-DATA-ERROR": 1,
+        "IV-EXCLUSION": 3,
+        "IV-INDEPENDENCE": 1,
+        "IV-LATE-INTERPRETATION": 1
+      },
+      "evidence_passed": 18,
+      "evidence_total": 18
+    },
+    "dobbie2018bail": {
+      "accepted": 8,
+      "lowconf": 7,
+      "motifs_all": {
+        "ANY-MISSING-INTERCEPT": 2,
+        "ANY-SAMPLE-SELECTION": 1,
+        "GEN-OTHER": 3,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 2,
+        "IV-MECHANICAL": 1,
+        "IV-MONOTONICITY": 2,
+        "IV-WEAK": 2,
+        "IV-LATE-INTERPRETATION": 1
+      },
+      "motifs_retained": {
+        "ANY-MISSING-INTERCEPT": 1,
+        "ANY-SAMPLE-SELECTION": 1,
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "IV-MECHANICAL": 1,
+        "IV-MONOTONICITY": 1,
+        "IV-WEAK": 1
+      },
+      "evidence_passed": 33,
+      "evidence_total": 33
+    },
+    "autor2013china": {
+      "accepted": 14,
+      "lowconf": 14,
+      "motifs_all": {
+        "ANY-MISSING-INTERCEPT": 2,
+        "ANY-SAMPLE-SELECTION": 1,
+        "ANY-SPILLOVER": 1,
+        "GEN-OTHER": 4,
+        "IV-EXCLUSION": 3,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 2,
+        "SSIV-SHARES": 4,
+        "SSIV-SHOCKS": 4,
+        "IV-INDEPENDENCE": 4
+      },
+      "motifs_retained": {
+        "ANY-MISSING-INTERCEPT": 1,
+        "ANY-SAMPLE-SELECTION": 1,
+        "ANY-SPILLOVER": 1,
+        "GEN-OTHER": 1,
+        "IV-EXCLUSION": 1,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "SSIV-SHARES": 2,
+        "SSIV-SHOCKS": 3
+      },
+      "evidence_passed": 58,
+      "evidence_total": 58
+    },
+    "card2001immigrant": {
+      "accepted": 8,
+      "lowconf": 6,
+      "motifs_all": {
+        "ANY-DYNAMICS": 1,
+        "ANY-MISSING-INTERCEPT": 1,
+        "ANY-SAMPLE-SELECTION": 1,
+        "ANY-SPILLOVER": 4,
+        "GEN-OTHER": 5,
+        "IV-INDEPENDENCE": 1,
+        "SSIV-SHARES": 1
+      },
+      "motifs_retained": {
+        "ANY-DYNAMICS": 1,
+        "ANY-MISSING-INTERCEPT": 1,
+        "ANY-SAMPLE-SELECTION": 1,
+        "ANY-SPILLOVER": 2,
+        "GEN-OTHER": 1,
+        "IV-INDEPENDENCE": 1,
+        "SSIV-SHARES": 1
+      },
+      "evidence_passed": 34,
+      "evidence_total": 34
+    },
+    "acemoglu2001institutions": {
+      "accepted": 11,
+      "lowconf": 9,
+      "motifs_all": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DATA-ERROR": 4,
+        "IV-EXCLUSION": 5,
+        "IV-INDEPENDENCE": 2,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-INSTRUMENT-SPEC": 2,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 2,
+        "IV-WEAK": 1
+      },
+      "motifs_retained": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DATA-ERROR": 1,
+        "IV-EXCLUSION": 2,
+        "IV-INDEPENDENCE": 1,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-INSTRUMENT-SPEC": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "IV-WEAK": 1
+      },
+      "evidence_passed": 48,
+      "evidence_total": 48
+    },
+    "albouy2012institutions": {
+      "accepted": 10,
+      "lowconf": 9,
+      "motifs_all": {
+        "ANY-DATA-ERROR": 8,
+        "IV-EXCLUSION": 2,
+        "IV-INDEPENDENCE": 4,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-INSTRUMENT-SPEC": 3,
+        "IV-WEAK": 1
+      },
+      "motifs_retained": {
+        "ANY-DATA-ERROR": 4,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-INSTRUMENT-SPEC": 2,
+        "IV-WEAK": 1
+      },
+      "evidence_passed": 55,
+      "evidence_total": 55
+    },
+    "miguel2004conflict": {
+      "accepted": 11,
+      "lowconf": 7,
+      "motifs_all": {
+        "ANY-DATA-ERROR": 2,
+        "ANY-DYNAMICS": 1,
+        "IV-EXCLUSION": 5,
+        "IV-INDEPENDENCE": 1,
+        "IV-INFERENCE-LEVERAGE": 2,
+        "IV-INSTRUMENT-SPEC": 2,
+        "IV-OLS-GAP": 2,
+        "IV-WEAK": 2,
+        "IV-LATE-INTERPRETATION": 1
+      },
+      "motifs_retained": {
+        "ANY-DATA-ERROR": 2,
+        "ANY-DYNAMICS": 1,
+        "IV-EXCLUSION": 3,
+        "IV-INDEPENDENCE": 1,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-INSTRUMENT-SPEC": 1,
+        "IV-OLS-GAP": 1,
+        "IV-WEAK": 1
+      },
+      "evidence_passed": 35,
+      "evidence_total": 35
+    },
+    "ciccone2011conflict": {
+      "accepted": 2,
+      "lowconf": 2,
+      "motifs_all": {
+        "ANY-DYNAMICS": 1,
+        "IV-INSTRUMENT-SPEC": 2,
+        "IV-INFERENCE-LEVERAGE": 1
+      },
+      "motifs_retained": {
+        "ANY-DYNAMICS": 1,
+        "IV-INSTRUMENT-SPEC": 1
+      },
+      "evidence_passed": 11,
+      "evidence_total": 11
+    },
+    "donohue2001crime": {
+      "accepted": 13,
+      "lowconf": 10,
+      "motifs_all": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DYNAMICS": 2,
+        "ANY-SPILLOVER": 5,
+        "DID-CONCURRENT": 2,
+        "DID-CONTINUOUS": 1,
+        "DID-CONTROL-CHOICE": 2,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 6,
+        "DID-PT-TREND": 2,
+        "DID-COMPOSITION": 1
+      },
+      "motifs_retained": {
+        "ANY-BAD-CONTROLS": 1,
+        "ANY-DYNAMICS": 1,
+        "ANY-SPILLOVER": 2,
+        "DID-CONCURRENT": 1,
+        "DID-CONTINUOUS": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 4,
+        "DID-PT-TREND": 1
+      },
+      "evidence_passed": 55,
+      "evidence_total": 55
+    },
+    "foote2008crime": {
+      "accepted": 7,
+      "lowconf": 2,
+      "motifs_all": {
+        "ANY-DATA-ERROR": 1,
+        "DID-CONCURRENT": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 3,
+        "DID-PT-TREND": 2,
+        "GEN-OTHER": 1
+      },
+      "motifs_retained": {
+        "ANY-DATA-ERROR": 1,
+        "DID-CONCURRENT": 1,
+        "DID-INFERENCE": 1,
+        "DID-MEASUREMENT": 2,
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 1
+      },
+      "evidence_passed": 25,
+      "evidence_total": 25
+    }
+  },
+  "gen_other": [
+    {
+      "card_id": "T:andrews2019weakiv:GEN-OTHER:1",
+      "source": "andrews2019weakiv",
+      "retained": true,
+      "label": "Misspecification invalidates weak-IV robust coverage",
+      "mechanism": "Instrument invalidity or heterogeneous treatment effects can break the restrictions used to establish size control, so protection against weak identification does not ensure protection against misspecification. The closest applicable motif is IV-WEAK, but this threat concerns failure of the maintained model even for pseudo-true parameters, rather than weak first-stage strength alone."
+    },
+    {
+      "card_id": "T:autor2013china:GEN-OTHER:1",
+      "source": "autor2013china",
+      "retained": true,
+      "label": "Incomplete coverage of trade exposure channels",
+      "mechanism": "These omitted dimensions can change the scale and interpretation of the trade exposure measure and offset or add to its measured labor-demand effects. The closest motif is IV-EXCLUSION, but the authors discuss the coverage of the treatment measure rather than establish an exclusion violation by the instrument."
+    },
+    {
+      "card_id": "T:card2001immigrant:GEN-OTHER:1",
+      "source": "card2001immigrant",
+      "retained": true,
+      "label": "Heterogeneous efficiency units within occupations",
+      "mechanism": "Differences in hours, efficiency units, and participation preferences can make raw population shares differ from economically relevant labor supplies. The closest motif is ANY-DATA-ERROR, but the issue is a restrictive labor aggregation assumption rather than an identified construction or coding mistake."
+    },
+    {
+      "card_id": "T:dobbie2018bail:GEN-OTHER:2",
+      "source": "dobbie2018bail",
+      "retained": true,
+      "label": "Unobserved informal earnings and consumption limit welfare interpretation",
+      "mechanism": "Administrative tax outcomes identify formal-sector changes but do not reveal whether total resources or consumption fall, limiting welfare interpretation of the earnings estimates. The closest applicable motif is ANY-DATA-ERROR, but it does not apply because the authors describe an unobserved economic margin rather than erroneous construction or coding of the observed tax outcomes."
+    },
+    {
+      "card_id": "T:donohue2001crime:GEN-OTHER",
+      "source": "foote2008crime",
+      "retained": true,
+      "label": "Mechanical denominator coupling and failure to isolate selection",
+      "mechanism": "Birth fluctuations unrelated to abortion simultaneously lower the abortion-births ratio and enlarge the cohort generating total arrests, mechanically producing a negative association. Total arrests also fail to measure individual criminal propensity. The closest applicable motif is DID-MEASUREMENT, but this mechanism arises from the relationship between correctly measured counts and a shared birth denominator rather than measurement or coding error."
+    },
+    {
+      "card_id": "T:goodmanbacon2021timing:GEN-OTHER",
+      "source": "goodmanbacon2021timing",
+      "retained": true,
+      "label": "Generated-outcome uncertainty after pre-trend estimation",
+      "mechanism": "Subtracting estimated pre-treatment trends introduces first-stage estimation uncertainty into the transformed outcome, which ordinary second-stage inference does not account for. The closest motif is DID-INFERENCE, but its supplied mechanism concerns serial correlation and few clusters rather than uncertainty from an estimated outcome."
+    },
+    {
+      "card_id": "T:andrews2019weakiv:GEN-OTHER:2",
+      "source": "andrews2019weakiv",
+      "retained": false,
+      "label": "Misspecified constant-effect IV model",
+      "mechanism": "Misspecification invalidates the model restrictions used to derive robust test distributions. In overidentified weak-IV models, size-control arguments can fail even for pseudo-true 2SLS or GMM coefficients. The closest motif is IV-EXCLUSION, but it does not cover this general misspecification mechanism, which also includes treatment-effect heterogeneity and inference on pseudo-true parameters without a specified exclusion violation."
+    },
+    {
+      "card_id": "T:autor2013china:GEN-OTHER:2",
+      "source": "autor2013china",
+      "retained": false,
+      "label": "Nominal wages may misrepresent real earnings effects",
+      "mechanism": "Without local price data, nominal wage estimates omit changes in purchasing power and can overstate real earnings losses. The closest motif is ANY-MISSING-INTERCEPT, but this concern concerns unmeasured regional price adjustment rather than common national effects absorbed by time dummies."
+    },
+    {
+      "card_id": "T:autor2013china:GEN-OTHER:3",
+      "source": "autor2013china",
+      "retained": false,
+      "label": "Nominal earnings versus local purchasing power",
+      "mechanism": "If import competition lowers non-traded goods and services prices alongside nominal wages, purchasing-power losses are smaller than nominal earnings losses. The closest motif is ANY-SPILLOVER, but this concern concerns unmeasured local prices and real-income interpretation rather than transmission across comparison units."
+    },
+    {
+      "card_id": "T:autor2013china:GEN-OTHER:4",
+      "source": "autor2013china",
+      "retained": false,
+      "label": "Nominal wages omit local cost-of-living adjustment",
+      "mechanism": "Local goods and services prices may fall with nominal wages, cushioning real purchasing power losses. The closest motif is ANY-DATA-ERROR, but it does not apply because the authors describe unavailable price information and an interpretation limitation rather than erroneous data construction."
+    },
+    {
+      "card_id": "T:card2001immigrant:GEN-OTHER:2",
+      "source": "card2001immigrant",
+      "retained": false,
+      "label": "Occupation-based skill classification and endogenous occupational choice",
+      "mechanism": "Actual occupations can respond to local supply pressure, while using only observed workers fails to measure the potential occupational labor supply of nonworkers. The closest applicable motif is ANY-SAMPLE-SELECTION, but this concern concerns constructing potential skill groups for the entire population rather than selection into observed outcome wages."
+    },
+    {
+      "card_id": "T:card2001immigrant:GEN-OTHER:3",
+      "source": "card2001immigrant",
+      "retained": false,
+      "label": "Skill-group definition and substitution restrictions",
+      "mechanism": "Endogenous occupational sorting undermines grouping workers by observed jobs, while non-CES substitution means a group's outcomes can depend on other groups' supplies and estimates need not be invariant to the occupations included. The closest motif is ANY-DATA-ERROR, but this concern is about economic aggregation and production restrictions rather than erroneous data construction."
+    },
+    {
+      "card_id": "T:card2001immigrant:GEN-OTHER:4",
+      "source": "card2001immigrant",
+      "retained": false,
+      "label": "CES restriction on substitution across occupation groups",
+      "mechanism": "Unequal substitution across groups would invalidate invariance of the estimated population-share coefficient to which occupations are included, changing the interpretation of the common substitution elasticity. The closest applicable motif is IV-INSTRUMENT-SPEC, but the restriction concerns the production technology and outcome equation rather than the instrument's functional form or timing."
+    },
+    {
+      "card_id": "T:card2001immigrant:GEN-OTHER:5",
+      "source": "card2001immigrant",
+      "retained": false,
+      "label": "Occupation grouping and substitution restrictions",
+      "mechanism": "Incorrect group boundaries or substitution restrictions can mismeasure competition and impose an inappropriate relationship between relative supplies and outcomes. The closest motif is ANY-DATA-ERROR, but this concern concerns economic classification and functional-form assumptions rather than a documented coding or data construction error."
+    },
+    {
+      "card_id": "T:dobbie2018bail:GEN-OTHER:1",
+      "source": "dobbie2018bail",
+      "retained": false,
+      "label": "Unobserved informal earnings and consumption",
+      "mechanism": "Substitution into informal work could make measured formal earnings losses overstate losses in total economic resources. The closest motif is ANY-DATA-ERROR, but it does not apply because the authors describe unmeasured outcomes rather than erroneous construction of observed earnings."
+    },
+    {
+      "card_id": "T:dobbie2018bail:GEN-OTHER:3",
+      "source": "dobbie2018bail",
+      "retained": false,
+      "label": "Unobserved informal earnings and consumption",
+      "mechanism": "Informal earnings could replace lost formal earnings, making formal-sector outcomes an incomplete measure of defendants' economic welfare. The closest motif is ANY-DATA-ERROR, but it does not apply because the authors describe unobserved outcome domains rather than erroneous construction or coding of observed outcomes."
+    },
+    {
+      "card_id": "T:roth2023trending:GEN-OTHER",
+      "source": "roth2023trending",
+      "retained": false,
+      "label": "Covariate-adjusted linear regression imposes effect homogeneity",
+      "mechanism": "The augmented regression restricts the outcome-change conditional expectation to have the same covariate slope in treated and untreated groups, although covariate-dependent treatment effects imply different slopes. The closest motif is DID-TWFE-STAGGERED, but it does not apply because this failure occurs in the canonical two-period design without staggered adoption or already-treated comparisons."
+    }
+  ],
+  "aggregation_policy": {
+    "version": 4,
+    "taxonomy_version": 3,
+    "similarity": "NFKC + default_process + token_set_ratio",
+    "threshold": 70,
+    "clustering": "complete_link",
+    "agreement": "motif_distinct_runs",
+    "retention": "motif_runs>=2 and verified_quote and (cluster_runs>=2 or best_fallback_if_no_repeated_cluster)"
+  },
+  "retention_reasons": {
+    "repeated_statement_cluster": 147,
+    "singleton_beside_repeated_cluster": 88,
+    "best_evidenced_singleton_fallback": 8,
+    "motif_single_run": 14
+  },
+  "motif_agreement": {
+    "3/3": 217,
+    "2/3": 26,
+    "1/3": 14
+  },
+  "statement_support": {
+    "3": 74,
+    "1": 110,
+    "2": 73
+  },
+  "failed_initial_request_seconds": {
+    "goodmanbacon2021timing": 0,
+    "roth2023trending": 0,
+    "andrews2019weakiv": 0,
+    "borusyak2025ssguide": 0,
+    "stevenson2006divorce": 0,
+    "gentzkow2011newspapers": 0,
+    "angrist1991qob": 0,
+    "dobbie2018bail": 338.528,
+    "autor2013china": 0,
+    "card2001immigrant": 0,
+    "acemoglu2001institutions": 0,
+    "albouy2012institutions": 0,
+    "miguel2004conflict": 0,
+    "ciccone2011conflict": 0,
+    "donohue2001crime": 0,
+    "foote2008crime": 0
+  },
+  "providers": {
+    "claude_cli": {
+      "attempts": 4,
+      "success": 0,
+      "failed": 4,
+      "unknown_usage_events": 4,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "codex_cli": {
+      "attempts": 53,
+      "success": 48,
+      "failed": 5,
+      "unknown_usage_events": 0,
+      "input_tokens": 2322139,
+      "output_tokens": 225839,
+      "cache_read_input_tokens": 20992
+    }
+  },
+  "protected_sha256": {
+    "docs/PLAN_v1.md": "e9f5001b843df72a3899be37ad99d43079b060ccab439ea65fae2c1524bd1ded",
+    "specs/threat_taxonomy_v1.yaml": "57a7a240a5832dcd0e553f398b913d03d99795492f55e9cdde39ed624c7b9ac8",
+    "specs/diagnostics_v1.yaml": "0c1d26285367defe694ccab1336c71a238484b0b8c17c8063e018124df4713fb"
+  }
+}

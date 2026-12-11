@@ -1,0 +1,29 @@
+{
+  "dry_run": false,
+  "pair_ids": [
+    "police",
+    "institutions",
+    "rainfall",
+    "abortion"
+  ],
+  "added": [],
+  "existing": [
+    "levitt1997police",
+    "mccrary2002police",
+    "levitt2002police",
+    "acemoglu2001institutions",
+    "albouy2012institutions",
+    "acemoglu2012institutions",
+    "miguel2004conflict",
+    "ciccone2011conflict",
+    "miguel2011conflict",
+    "donohue2001crime",
+    "foote2008crime",
+    "donohue2008crime"
+  ],
+  "missing_pdfs": [],
+  "uncertain_metadata": [],
+  "conflicts": [],
+  "papers_rows": 81,
+  "manifest_changed": false
+}

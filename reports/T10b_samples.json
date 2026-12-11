@@ -1,0 +1,374 @@
+[
+  {
+    "motif_id": "DID-CONTROL-CHOICE",
+    "motif_other_label": null,
+    "threat_statement": "The geographic concentration of DTB adoption and an unbalanced event-study panel raise concerns about whether particular states or comparison samples drive the results.",
+    "mechanism": "Changing state representation across event times or reliance on particular states could make estimated dynamics reflect sample composition or comparison-group choice.",
+    "bias_direction": "ambiguous",
+    "response_type": "robustness_check",
+    "response_detail": "Balanced event studies using the small set of states with sufficient pre- and post-treatment observations retain no pre-trends and yield somewhat larger effects. Fifty leave-one-state-out estimations show male estimates are insensitive to any single state. The authors lack power to drop entire regions or all never-treated states; region-by-cohort controls yield similar results.",
+    "response_outcome": "mixed",
+    "severity": "medium",
+    "severity_rationale": "Balanced-panel and individual-state checks support robustness, but dependence on never-treated states or entire regions cannot be directly assessed.",
+    "data_requirements": "State-specific pre- and post-DTB outcome panels, region identifiers, and never-treated state indicators.",
+    "evidence": [
+      {
+        "quote": "There is no evidence that the unbalanced panel we use throughout drives our results and conclusions.",
+        "page": 17,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Our male estimates are insensitive to excluding any one state.",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We also lack the power to drop states that never pass DTB laws (many of which are in the south).",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "DID",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:lovenheim2019bargaining:DID-CONTROL-CHOICE",
+    "paper_id": "lovenheim2019bargaining",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "lovenheim2019bargaining",
+    "available_year": 2018,
+    "fields": [
+      "J"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "lovenheim2019bargaining",
+      "source_role": "applied",
+      "source_year": "2019",
+      "pdf_sha256": "f0278265f94f855c235bb856631140709d8b8ea0fb37de1b9ffa2a6ae68330d4",
+      "request_hash": "eb3295217b8441b9f1d0be62d03eb0d41264b024fa9a528ee036c18c9af9499c",
+      "card_id": "T:lovenheim2019bargaining:DID-CONTROL-CHOICE",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "ANY-SAMPLE-SELECTION",
+    "motif_other_label": null,
+    "threat_statement": "The Census cannot track children across households, so older mothers whose children have left home are increasingly excluded from the reconstructed fertility sample.",
+    "mechanism": "Requiring resident children to match children ever born can select mothers according to children's departure from home, making samples of older mothers less representative.",
+    "bias_direction": "unknown",
+    "response_type": "robustness_check",
+    "response_detail": "The main sample is restricted to mothers aged 21–35 whose oldest child is under 18. CPS data indicate that at least 93 percent of 35-year-old mothers with two or more children have an oldest child under 18. Expanding the 1980 sample through age 45 yields 552,606 observations and an employment effect of -0.096 with standard error 0.021; the authors describe the results as insensitive to the selection rule.",
+    "response_outcome": "passed",
+    "severity": "low",
+    "severity_rationale": "The age restriction covers nearly all relevant children in the chosen cohort, and expanding the age range preserves a significant negative employment effect.",
+    "data_requirements": "Maternal and child ages, household residence, children ever born, labor outcomes, and CPS fertility histories measuring oldest-child ages.",
+    "evidence": [
+      {
+        "quote": "Relaxing this restriction, a greater fraction of\nwomen with two or more children are lost be-\ncause the oldest child is increasingly unlikely\nto be at home.",
+        "page": 18,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We note, however, that the re-\nsults are not very sensitive to this sample-\nselection rule.",
+        "page": 18,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "IV",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+    "paper_id": "angrist1998kids",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "angrist1998kids",
+    "available_year": 1998,
+    "fields": [
+      "J"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "angrist1998kids",
+      "source_role": "applied",
+      "source_year": "1998",
+      "pdf_sha256": "1553fcc4b39571a25a37b2ecb444fcc52615a1b266f0691123db337031a71248",
+      "request_hash": "63e4957aa0e378846aafd8f201bb33560830d758f3900adbc6e734846ef9abf7",
+      "card_id": "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "IV-EXCLUSION",
+    "motif_other_label": null,
+    "threat_statement": "Mobilization could affect postwar labor markets directly through veterans' difficulty reintegrating or their use of the GI Bill for schooling. Persistent wartime demand could also generate greater female employment without an exogenous female supply shift.",
+    "mechanism": "Mobilization-induced changes in male employment, veterans' earnings, or postwar labor demand would link the instrument to wages through channels other than female labor supply.",
+    "bias_direction": "ambiguous",
+    "response_type": "diagnostic_test",
+    "response_detail": "The authors estimate male labor-supply models overall and separately for veterans and non-veterans, finding no significant systematic mobilization effects. They also estimate wage effects separately for veterans and non-veterans and report negative effects for both, although estimates with state aggregate controls are insignificant in Table 9. Falling wages for both genders weigh against persistent positive labor-demand shocks, but the authors explicitly acknowledge that this does not establish the absence of demand differences.",
+    "response_outcome": "mixed",
+    "severity": "medium",
+    "severity_rationale": "The labor-supply and wage checks weaken the proposed direct channels but cannot rule them out, and subgroup wage estimates lose significance with aggregate controls.",
+    "data_requirements": "1940 and 1950 Census employment, wages, demographic characteristics and veteran status, paired with state mobilization rates and initial state aggregates.",
+    "evidence": [
+      {
+        "quote": "There may still have been post-war diﬀerences in the demand for female labor across states correlated with WWII mobilization rates, however.",
+        "page": 25,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "For example, men who served in the War may have had diﬃculty reintegrating into the workforce, or may have taken advantage of the WWII GI Bill by attaining further education rather than working.",
+        "page": 25,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Depending on covariates, estimates for male labor supply range from weakly positive to weakly negative and are never signiﬁcant.",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "IV",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:acemoglu2004women:IV-EXCLUSION",
+    "paper_id": "acemoglu2004women",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "acemoglu2004women",
+    "available_year": 2002,
+    "fields": [
+      "J"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "acemoglu2004women",
+      "source_role": "applied",
+      "source_year": "2004",
+      "pdf_sha256": "1cd9ba71e25196c8f96443eea28cf7a32bfbf4c9850d54a3672358e4bdda5b7e",
+      "request_hash": "3d2f849f4446843dc9c8f50347babd4c2d4bc557f97e37fe2445c6247c11ad29",
+      "card_id": "T:acemoglu2004women:IV-EXCLUSION",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "IV-LATE-INTERPRETATION",
+    "motif_other_label": null,
+    "threat_statement": "The IV estimate identifies an average effect for applicants whose receipt changes with examiner assignment, rather than all beneficiaries. It also reflects the applicant population, rules, and economic conditions of the study period, and does not measure the effect of eliminating the entire SSDI program.",
+    "mechanism": "Effects vary with impairment severity, so the examiner-induced marginal effect need not generalize to always takers, never takers, different entry thresholds, or later policy environments. Benefit receipt also captures only one component of the program’s overall labor supply effect.",
+    "bias_direction": "ambiguous",
+    "response_type": "alternative_estimator",
+    "response_detail": "The authors estimate subgroup effects and marginal treatment effects using the continuous instrument. Employment effects range from statistically indistinguishable from zero for the most severe marginal impairments to reductions exceeding 50 percentage points for the least severe. They characterize the marginal population as approximately 23 percent of applicants and explicitly qualify temporal and program-wide extrapolation.",
+    "response_outcome": "mixed",
+    "severity": "medium",
+    "severity_rationale": "Heterogeneity is documented and the identified population is characterized, but broader population and total-program effects remain unidentified.",
+    "data_requirements": "Continuous examiner propensities, applicant characteristics, benefit receipt, employment outcomes, and sufficient instrument support to estimate marginal treatment effects.",
+    "evidence": [
+      {
+        "quote": "Our main estimates imply that the employment rate of new beneficiaries would have been 28 percentage points higher in the absence of benefit receipt. However, there is no reason to expect this effect to be the same for all beneficiaries; those with more severe impairments should have less employment capacity than those with less severe impairments.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Subsequent changes in economic conditions, disability policy, or healthcare policy could alter the composition of applicants and beneficiaries in different ways, creating different labor supply disincentives",
+        "page": 31,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "If the SSDI program diminishes labor supply through channels other than benefit receipt, such as the application and appeals process, then our estimate of the effect of benefit receipt is just one component of the program’s total effect on labor supply.",
+        "page": 31,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "IV",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:maestas2013disability:IV-LATE-INTERPRETATION",
+    "paper_id": "maestas2013disability",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "maestas2013disability",
+    "available_year": 2013,
+    "fields": [
+      "H"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "maestas2013disability",
+      "source_role": "applied",
+      "source_year": "2013",
+      "pdf_sha256": "fad26b151534496a32ac51e83f32da86618e73861f87e6cdff05da42320d5636",
+      "request_hash": "e76e39f4ede47a2e0e18c266e8a8acc09c3982ab4909d3569d50ed33adbadb29",
+      "card_id": "T:maestas2013disability:IV-LATE-INTERPRETATION",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  },
+  {
+    "motif_id": "DID-MEASUREMENT",
+    "motif_other_label": null,
+    "threat_statement": "HRS respondents may misclassify disability or survivor benefits as Social Security Retirement Income, complicating attribution of earnings insurance to specific programs.",
+    "mechanism": "Reported retirement benefits among people below retirement eligibility can shift measured payments between Social Security categories without reflecting the true source of insurance.",
+    "bias_direction": "unknown",
+    "response_type": "argument_only",
+    "response_detail": "The authors examine program components, note nonzero reported retirement income even among single respondents younger than 62, and cite HRS documentation supporting measurement error across benefit types. They interpret the aggregate social insurance increase as likely reflecting disability payments but provide no correction.",
+    "response_outcome": "na",
+    "severity": "medium",
+    "severity_rationale": "The program-specific attribution remains uncertain even though aggregate social insurance payments are reported.",
+    "data_requirements": "HRS benefit components, ages, marital status, spousal earnings, and documentation on benefit classification.",
+    "evidence": [
+      {
+        "quote": "However, by construction, our sample consists of individuals who will not be age eligible for SSRI during the three years post-admission.",
+        "page": 18,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "It is possible that some may have spouses who are eligible, but given the lack of a change in earnings of spouses and the fact that mean reported Social Security Retirement Income is nonzero at ages below 62 even for single individuals in the HRS, we suspect there is some noise in the data in attributing benefits to Social Security Retirement Income as opposed to other Social Security benefits such as disability insurance and survivor benefits.",
+        "page": 18,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "design": "DID",
+    "card_kind": "instance",
+    "raised_by": "authors",
+    "card_id": "T:dobkin2018hospital:DID-MEASUREMENT:1",
+    "paper_id": "dobkin2018hospital",
+    "agreement": 1.0,
+    "layer": "identification",
+    "source_paper_id": "dobkin2018hospital",
+    "available_year": 2018,
+    "fields": [
+      "I"
+    ],
+    "linked_critique_ids": [],
+    "provenance": {
+      "selected_run": 0,
+      "statement_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_support_runs": [
+        0,
+        1,
+        2
+      ],
+      "motif_agreement": 1.0,
+      "retained": true,
+      "selection_reason": "repeated_statement_cluster",
+      "source_paper_id": "dobkin2018hospital",
+      "source_role": "applied",
+      "source_year": "2018",
+      "pdf_sha256": "d13e3415a4075f2bf6ed7d5d9956d70e29ccdedc94722f2b8e0bebb1833f093e",
+      "request_hash": "622439d929e4e24390ec84b633eca38c21bd2361263510eb2f7aac0d8bd79287",
+      "card_id": "T:dobkin2018hospital:DID-MEASUREMENT:1",
+      "provider": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "model_selector": null,
+      "default_model_selector": "gpt-6.1-sol",
+      "effective_model_selector": "gpt-6.1-sol",
+      "selection_mode": "cli_default",
+      "actual_model": null,
+      "run_id": "T03_threats_v1:0",
+      "cli_version": "codex-cli 0.167.0-alpha.4.1"
+    }
+  }
+]

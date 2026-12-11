@@ -1,0 +1,108 @@
+[
+  {
+    "pair_id": "police",
+    "available_year": 2002,
+    "source_years": {
+      "mccrary2002police": 2002,
+      "levitt2002police": 2002
+    },
+    "evidence_sources": [
+      "mccrary2002police",
+      "mccrary2002police",
+      "levitt2002police"
+    ],
+    "request_hash": "4a39b759ca11ef5e84e9d6f420b904418f066c134c3c1a5a5eba5172ea8a7005",
+    "provider": "codex_cli",
+    "card_id": "C:mccrary2002police",
+    "model": "gpt-6.1-sol",
+    "model_selector": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default",
+    "actual_model": null,
+    "run_id": "T04_critique_v1:police",
+    "cli_version": "codex-cli 0.167.0-alpha.4.1"
+  },
+  {
+    "pair_id": "institutions",
+    "available_year": 2012,
+    "source_years": {
+      "albouy2012institutions": 2006,
+      "acemoglu2012institutions": 2012
+    },
+    "evidence_sources": [
+      "albouy2012institutions",
+      "albouy2012institutions",
+      "albouy2012institutions",
+      "albouy2012institutions",
+      "acemoglu2012institutions",
+      "acemoglu2012institutions",
+      "acemoglu2012institutions",
+      "acemoglu2012institutions"
+    ],
+    "request_hash": "be533221ebeb7bd0dfce2864ac713448e46602381d79809688177be22e4ccb4e",
+    "provider": "codex_cli",
+    "card_id": "C:albouy2012institutions",
+    "model": "gpt-6.1-sol",
+    "model_selector": null,
+    "run_id": "T04_critique_v1:institutions",
+    "cli_version": "codex-cli 0.167.0-alpha.4.1",
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default"
+  },
+  {
+    "pair_id": "rainfall",
+    "available_year": 2011,
+    "source_years": {
+      "ciccone2011conflict": 2011,
+      "miguel2011conflict": 2011
+    },
+    "evidence_sources": [
+      "ciccone2011conflict",
+      "ciccone2011conflict",
+      "miguel2011conflict",
+      "miguel2011conflict"
+    ],
+    "request_hash": "32fb50fd04a2f1bfd53ec00e2bfee6d08531e010d0403727fe9290564b25a40f",
+    "provider": "codex_cli",
+    "card_id": "C:ciccone2011conflict",
+    "model": "gpt-6.1-sol",
+    "model_selector": null,
+    "run_id": "T04_critique_v1:rainfall",
+    "cli_version": "codex-cli 0.167.0-alpha.4.1",
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default"
+  },
+  {
+    "pair_id": "abortion",
+    "available_year": 2008,
+    "source_years": {
+      "foote2008crime": 2008,
+      "donohue2008crime": 2006
+    },
+    "evidence_sources": [
+      "foote2008crime",
+      "foote2008crime",
+      "foote2008crime",
+      "foote2008crime",
+      "donohue2008crime",
+      "donohue2008crime",
+      "donohue2008crime"
+    ],
+    "request_hash": "667062dc21d18e86632f00e8fb1076ffe78319d9cca522d1aac92faf56124472",
+    "provider": "codex_cli",
+    "card_id": "C:foote2008crime",
+    "model": "gpt-6.1-sol",
+    "model_selector": null,
+    "run_id": "T04_critique_v1:abortion",
+    "cli_version": "codex-cli 0.167.0-alpha.4.1",
+    "actual_model": null,
+    "default_model_selector": "gpt-6.1-sol",
+    "effective_model_selector": "gpt-6.1-sol",
+    "selection_mode": "cli_default"
+  }
+]

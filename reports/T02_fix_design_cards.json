@@ -1,0 +1,600 @@
+[
+  {
+    "title": "Does Compulsory School Attendance Affect Schooling and Earnings?",
+    "authors": [
+      "Joshua D. Angrist",
+      "Alan B. Krueger"
+    ],
+    "year": 1991,
+    "venue": "The Quarterly Journal of Economics",
+    "doi": "10.2307/2937954",
+    "research_question": "Does the variation in years of completed schooling that is induced by the interaction of school-entry age (determined by season of birth) and compulsory schooling laws causally raise educational attainment, and does the resulting compulsory-schooling-induced increase in education raise men's earnings?",
+    "x_concept": "Years of completed schooling attained because compulsory attendance laws force students who start school later (owing to season of birth) to remain enrolled until a legal dropout age, before they can leave school",
+    "y_concept": "Labor-market earnings, primarily measured as the log weekly wage",
+    "x_variable": "Years of completed education (endogenous regressor), instrumented with quarter-of-birth dummies interacted with year-of-birth dummies and, in extended specifications, with state-of-birth dummies",
+    "y_variable": "Log weekly wage (also log annual salary and log weeks worked examined in auxiliary analyses)",
+    "jel_source": "inferred",
+    "x_jel": [
+      "I21",
+      "I28",
+      "J24"
+    ],
+    "y_jel": [
+      "J31",
+      "J24"
+    ],
+    "unit_of_analysis": "Individual men (Census respondents)",
+    "sample_scope": "U.S.-born men (and, for enrollment tabulations, boys and girls) drawn from the 1960, 1970, and 1980 Decennial Census Public Use Samples, with earnings analyses focused on men born 1920-1949 (ages roughly 30-49) with positive wage and salary earnings; a separate black-male subsample born 1930-1939 is also analyzed",
+    "design": "IV",
+    "design_subtype": "continuous_treatment; other",
+    "variation_source": "Season (quarter) of birth interacted with year-of-birth (and, in extended models, state-of-birth) dummies, which generates exogenous variation in age at school entry and therefore in how much schooling a compulsory-attendance-constrained student completes before reaching the legal dropout age; a dummy for first-quarter birth alone is used in the simpler Wald estimator.",
+    "main_spec": "Two-stage least squares estimation of a log-wage equation where years of education is instrumented by three quarter-of-birth dummies interacted with nine year-of-birth dummies (and, in an extended specification, additionally interacted with fifty state-of-birth dummies), with year-of-birth dummies (and state-of-birth dummies) included as exogenous regressors in the wage equation, sometimes augmented with age/age-squared and demographic covariates (race, SMSA, marital status, region).",
+    "key_result": "TSLS estimates of the return to education are close to OLS estimates across cohorts and specifications (e.g., 0.077 vs. 0.080 OLS for 1970 Census men with year-of-birth controls; 0.060 vs. 0.063 OLS for 1980 Census men with covariates), indicating roughly a 6-8 percent return to an additional year of schooling and little evidence of omitted-ability bias; when instruments are expanded to include quarter-of-birth by state-of-birth interactions, the TSLS estimate rises to about 0.083 versus an OLS estimate of 0.063, nearly 30 percent larger, though generally differences between TSLS and OLS are not statistically significant.",
+    "evidence": [
+      {
+        "quote": "We establish that season of birth is related to educational attainment because of school start age policy and compulsory school attendance laws.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We estimate the impact of compulsory schooling on earnings by using quarter of birth as an instrument for education.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Because one's birthday is unlikely to be correlated with personal attributes other than age at school entry, season of birth generates exogenous variation in education that can be used to estimate the impact of compulsory schooling on education and earnings.",
+        "page": 3,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Two-stage  least squares (TSLS) estimates  are used in which the source of identification  is variation in education that results solely from differences in season of birth-which,   in turn, results from the effect of compulsory schooling laws.",
+        "page": 4,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The estimated monetary return to an additional year of schooling for those who are compelled to attend school by compulsory schooling laws  is about  7.5 percent,  which  is hardly different from the ordinary-least-squares  (OLS) estimate  of the return to education for all male workers.",
+        "page": 4,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The excluded instruments  from the wage equation  in the TSLS estimates  are three  quarter-of-birth dummies  interacted  with nine year-of-birth dummies.",
+        "page": 21,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "For example,  comparing the OLS and TSLS models in columns (7) and (8)-which  include quadratic age and several covariates-the  OLS estimate  of the return  to education  is 0.063 (with a t-ratio of 210.7), and the TSLS estimate of the return to education is 0.060 (with a t-ratio of 2).",
+        "page": 21,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "To incorporate the cross-state seasonal variation in education, we computed TSLS estimates  that use as instruments  for education a set of three quarter-of-birth dummies interacted with fifty state-of-birth dummies, in addition to three quarter-of-birth dum-mies interacted with nine year-of-birth dummies.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "For example,  the  TSLS  estimate  in column  (6) of Table VII is 0.083 with a standard error of 0.010, and the OLS estimate   is 0.063  with a standard  error of 0.0003:  the TSLS estimate  is nearly 30 percent greater than the OLS estimate.",
+        "page": 27,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:angrist1991qob",
+    "paper_id": "angrist1991qob",
+    "source": "self",
+    "ccie_paper_id": null,
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:03.862074Z",
+      "manifest_year": 1991
+    }
+  },
+  {
+    "title": "The China Syndrome: Local Labor Market Effects of Import Competition in the United States",
+    "authors": [
+      "David H. Autor",
+      "David Dorn",
+      "Gordon H. Hanson"
+    ],
+    "year": 2013,
+    "venue": "American Economic Review",
+    "doi": "10.1257/aer.103.6.2121",
+    "research_question": "How does rising import competition from China between 1990 and 2007 causally affect US local labor markets, including manufacturing employment, nonmanufacturing employment, unemployment, labor force participation, wages, household income, and take-up of government transfer payments?",
+    "x_concept": "Exposure of a local labor market (commuting zone) to growth in Chinese import competition, driven by China's rising productivity and falling trade costs",
+    "y_concept": "Local labor market outcomes: manufacturing and nonmanufacturing employment, unemployment, labor force nonparticipation, wages, household income, and government transfer receipts",
+    "x_variable": "Change in Chinese import exposure per worker in a commuting zone (ΔIPW), constructed as the sum across industries of start-of-period CZ industry employment shares times the realized change in US imports from China in that industry, instrumented by an analogous measure using contemporaneous Chinese import growth in eight other high-income countries apportioned using lagged (ten-year prior) CZ industry employment shares",
+    "y_variable": "Decadal change in manufacturing employment as a share of working-age population (main outcome); also changes in nonmanufacturing employment, unemployment and nonparticipation shares, log weekly wages, household income, and per-capita transfer payments (unemployment, disability, retirement, medical, income assistance, TAA)",
+    "jel_source": "paper",
+    "x_jel": [
+      "F16",
+      "F14",
+      "R12"
+    ],
+    "y_jel": [
+      "J23",
+      "E24",
+      "L60"
+    ],
+    "unit_of_analysis": "US Commuting Zone (CZ) by decade (stacked first-differences across 1990–2000 and 2000–2007)",
+    "sample_scope": "722 US commuting zones covering the entire mainland United States (metropolitan and rural areas), analyzed over 1990–2007, with regressions stacking two decadal periods (1990–2000 and 2000–2007)",
+    "design": "SSIV",
+    "design_subtype": "bartik; continuous_treatment",
+    "variation_source": "Cross-commuting-zone variation in exposure to rising Chinese imports arising from initial (pre-period) differences in industry employment specialization, combined with industry-level growth in Chinese imports; the endogenous US-import-exposure measure is instrumented using the contemporaneous growth of Chinese imports in eight other high-income countries apportioned to CZs with lagged industry employment shares, isolating the supply-driven (Chinese productivity and trade-cost) component of import growth",
+    "main_spec": "2SLS stacked first-difference regressions of the decadal change in CZ manufacturing employment share (and other outcomes) on the change in import exposure per worker, instrumented with the non-US exposure measure; models include decade time dummies, control for start-of-period manufacturing employment share, Census division dummies, and demographic/labor-force composition controls (college share, foreign-born share, female employment share, routine-occupation share, offshorability index); observations weighted by start-of-period CZ share of national population; standard errors clustered by state.",
+    "key_result": "A $1,000 per-worker decadal increase in a CZ's exposure to Chinese import competition (instrumented) reduces the manufacturing employment share of the working-age population by about 0.596 percentage points in the preferred fully-controlled specification, and leads to higher unemployment, lower labor force participation, lower wages (concentrated outside manufacturing), and increased per-capita transfer payments (disability, retirement, medical, income assistance), while showing no significant effect on cross-CZ population mobility.",
+    "evidence": [
+      {
+        "quote": "We analyze the effect of rising Chinese import competition between 1990 and 2007 on US local labor markets, exploiting ­cross-market variation in import exposure stemming from initial differences in industry specialization and instrumenting for US imports using changes in Chinese imports by other high-income countries.",
+        "page": 1,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Rising imports cause higher unemployment, lower labor force participation, and reduced wages in local labor markets that house  ­import-competing manufacturing  industries.",
+        "page": 1,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Comparing two CZs over the period of 2000 through 2007, one at the 25th percentile and the other at the 75th percentile of exposure to Chinese import growth, the more exposed CZ would be expected to experience a differential 4.5 percent fall in the number of manufacturing employees, a 0.8 percentage point larger reduction in the employment to population rate, a 0.8 percent larger decline in mean log weekly earnings, and larger increases in per capita unemployment, dis-ability, and income assistance transfer benefits on the order of 2 to 3.5 percent.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "To identify the supply-driven component of Chinese imports, we instrument for growth in Chinese imports to the United States using the contemporaneous composition and growth of Chinese imports in eight other developed countries.",
+        "page": 9,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Using the full sample of 722 CZs and weighting each observation by start of period CZ population, we fit models of the following form:",
+        "page": 13,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Standard errors are clus-tered at the state level to account for spatial correlations across CZs.",
+        "page": 14,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Our preferred specification with full controls in column 6 of Table 3 implies that a $1,000 per worker increase in import exposure over a decade reduces manufactur-ing employment per working-age population by 0.596 percentage points.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We find that local labor markets that are exposed to rising low-income-country imports due to China’s rising competitiveness experience increased unemployment, decreased labor-force participation, and increased use of disability and other transfer benefits, as well as lower wages.",
+        "page": 5,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:autor2013china",
+    "paper_id": "autor2013china",
+    "source": "self",
+    "ccie_paper_id": "w18054",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:55.929639Z",
+      "manifest_year": 2013
+    }
+  },
+  {
+    "title": "Immigrant Inflows, Native Outflows, and the Local Labor Market Impacts of Higher Immigration",
+    "authors": [
+      "David Card"
+    ],
+    "year": 2001,
+    "venue": "Journal of Labor Economics",
+    "doi": null,
+    "research_question": "Does immigration into a city raise the local supply of labor in specific occupation groups, and does this increased relative supply reduce the wages and employment rates of natives and earlier immigrants in the same occupations, after accounting for possible offsetting migration by natives/earlier immigrants and for unobserved local demand shocks that could bias cross-city comparisons?",
+    "x_concept": "Occupation-specific labor supply shock generated by inflows of recent immigrants (supply-push component based on national-origin inflows combined with historical enclave settlement patterns), measured via the resulting log population share of the occupation group in the city",
+    "y_concept": "Local labor market outcomes for natives and earlier immigrants in the same occupation group: out-migration/in-migration/net population growth rates, employment-population rates, and mean log hourly wages",
+    "x_variable": "Log population share of an occupation group in a city (and, in the mobility analysis, the recent-immigrant inflow rate for the occupation-city cell), instrumented by the predicted supply-push immigrant inflow rate constructed from 1985-90 national inflows by source country, source-country occupation distributions, and 1985 city settlement shares of earlier immigrants from that country",
+    "y_variable": "Occupation-city native/pre-1985-immigrant outflow, inflow, and net population growth rates (Table 4); occupation-city employment-population rate (Table 6); occupation-city mean log hourly wage (Table 7)",
+    "jel_source": "inferred",
+    "x_jel": [
+      "F22",
+      "J61",
+      "J15"
+    ],
+    "y_jel": [
+      "J31",
+      "J21"
+    ],
+    "unit_of_analysis": "City-occupation group cell (175 largest U.S. metropolitan areas crossed with six predicted occupation groups), separately by gender and nativity (native men, native women, pre-1985 immigrant men, pre-1985 immigrant women)",
+    "sample_scope": "1990 U.S. Census (5% PUMS), individuals aged 16-68 with at least one year of potential labor market experience in 1989/1990; 100% of foreign-born and a 25% random sample of U.S.-born individuals; 175 largest MSAs/sub-cities; labor market outcomes measured for 1989 and mobility measured between 1985 and 1990",
+    "design": "SSIV",
+    "design_subtype": "immigrant_enclave; bartik; other",
+    "variation_source": "Exogenous supply-push component of occupation-specific recent immigrant inflows to each city, constructed by combining (i) total 1985-90 national immigrant inflows by source country, (ii) the national occupation distribution of recent immigrants from that source country, and (iii) the 1985 geographic distribution (enclave shares) of earlier (1975-84) immigrants from that country across cities; this interaction of baseline settlement shares with national-origin inflow shocks is used as an instrument for the actual (potentially demand-driven) occupation-specific immigrant inflow rate and population share.",
+    "main_spec": "Equation (8)/(8')-type regressions of occupation-city outcomes (migration flow components in Table 4; employment rates in Table 6; log wages in Table 7) on the occupation group's recent-immigrant inflow rate or log population share, including occupation-group fixed effects, city fixed effects, and controls for group characteristics (mean age, age-squared, education, percent black, percent married, and for immigrants mean years in the U.S. and origin-region shares), estimated first by weighted OLS and then by 2SLS/IV using the supply-push predicted immigrant inflow as the instrument for the occupation-specific inflow rate or population share.",
+    "key_result": "OLS estimates show modest negative effects of occupation population share on employment (coefficients around -0.03 to -0.06) and wages, while IV estimates using the supply-push instrument are two to three times larger in magnitude (employment coefficients around -0.1 to -0.2), consistent with unobserved occupation-specific local demand shocks biasing OLS toward zero; native and earlier-immigrant mobility rates are found to be largely insensitive (if anything slightly complementary) to immigrant inflows, and the combined estimates imply that 1985-90 immigrant inflows reduced employment rates of low-skilled natives and earlier immigrants by up to 1 percentage point generally and up to 3 percentage points in high-immigration gateway cities like Los Angeles or Miami, while reducing their relative wages by no more than about 3%.",
+    "evidence": [
+      {
+        "quote": "I find that intercity mobility rates of natives and earlier immigrants are insensitive to immigrant inflows. However, occupation-specific wages and employment rates are systematically lower in cities with higher relative supplies of workers in a given occupation. The results imply that immigrant inflows over the 1980s reduced wages and employment rates of low-skilled natives in traditional gateway cities like Miami and Los Angeles by 1-3 percentage points.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The tendency of newly arriving immigrants to move to enclaves established by earlier immigrants from the same source country (Bartel 1989) suggests one such instrument.",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "In particular, suppose that the total number of immigrants from a given source country who enter the United States is independent of occupation-specific demand conditions in any particu-lar city.",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Multiplying the total inflow from a given source country by a factor reflecting the national fraction of immigrants from that country who fall into a certain occupation group gives an estimate of the supply-push component of recent immigrant inflows of a given skill group that can be used as an instrumental variable in the estimation of equation (8).",
+        "page": 23,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Following the approach in the previous section, I use the supply-push component of recent immigrant inflows to each city as an instru-mental variable  for the population  shares of the various occupation groups.",
+        "page": 29,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The IV estimates are uniformly more negative than the corresponding OLS estimates (compare rows D and E to rows A and C, respectively), which suggests the presence of skill-group-specific local demand shocks that are correlated with local population shares.",
+        "page": 31,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The IV estimates suggest that a rise in the local population share of the lowest occupation group from 20% to 24% (equivalent to the difference between St. Louis and New York) would be expected to reduce the employment-population  rate for individuals in this occupation by 0.02 to 0.04.",
+        "page": 33,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Despite these sources of uncertainty, it seems likely that immigrant inflows over the late 1980s reduced the relative wages of laborers and less-skilled service workers in high immi-grant cities by no more than 3%.",
+        "page": 37,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The point estimates of the coefficient y are very similar to the corresponding OLS estimates (from rows A and C, respectively) providing no evidence of endogeneity bias attributable to occupation-specific local demand shocks that draw new immigrants and other migrants in specific skill groups to certain cities.",
+        "page": 26,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:card2001immigrant",
+    "paper_id": "card2001immigrant",
+    "source": "self",
+    "ccie_paper_id": null,
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:37:54.427358Z",
+      "manifest_year": 2001
+    }
+  },
+  {
+    "title": "The Effects of Pre-Trial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges",
+    "authors": [
+      "Will Dobbie",
+      "Jacob Goldin",
+      "Crystal Yang"
+    ],
+    "year": 2016,
+    "venue": "Working paper (July 2016 draft)",
+    "doi": null,
+    "research_question": "Does being detained before trial (versus released) causally affect defendants' subsequent criminal case outcomes (conviction), future crime and bail jumping, and formal-sector employment, tax filing, and social benefit receipt?",
+    "x_concept": "Pre-trial detention versus pre-trial release of criminal defendants, driven by quasi-random assignment to bail judges of differing leniency",
+    "y_concept": "Criminal case outcomes (conviction, guilty pleas, incarceration), bail-jumping/failure-to-appear, future criminal rearrest, and formal-sector labor market outcomes (employment, earnings, tax filing, UI and EITC receipt)",
+    "x_variable": "Indicator for whether the defendant was released from jail within three days of the bail hearing (Released_ict), instrumented by a leave-out, residualized measure of the assigned bail judge's leniency (Z_ctj)",
+    "y_variable": "Indicators for being found guilty, pleading guilty, being incarcerated, failing to appear in court/absconding, being rearrested (pre-disposition and in years 0-2 and 3-4 post-bail), formal-sector employment, having any income, earnings, tax return filing, and UI/EITC dollar receipt",
+    "jel_source": "inferred",
+    "x_jel": [
+      "K41",
+      "K42"
+    ],
+    "y_jel": [
+      "K42",
+      "J21",
+      "H24"
+    ],
+    "unit_of_analysis": "Individual defendant-case, linked to administrative court records and IRS tax records",
+    "sample_scope": "328,492 cases from 172,407 unique defendants in Philadelphia (arrested/charged 2007-2014) and 97,538 cases from 66,067 unique defendants in Miami-Dade (arrested 2006-2014), matched (77 percent) to IRS administrative tax records",
+    "design": "IV",
+    "design_subtype": "judge_iv",
+    "variation_source": "Quasi-random rotation-based assignment of defendants to bail judges who systematically differ in their leniency (propensity to release defendants pre-trial), measured via a leave-out, residualized judge-leniency instrument that nets out court-by-time fixed effects",
+    "main_spec": "Two-stage least squares estimation of equation Released_ict = alpha1*Z_ctj + alpha2*X_ict + epsilon_ict (first stage) and Y_ict = beta0 + beta1*Released_ict + beta2*X_ict + epsilon_ict (second stage), where Z_ctj is the leave-out judge leniency instrument constructed from other cases handled by the same judge in the same year net of court-by-bail-year-by-day-of-week and court-by-bail-month-by-day-of-week (and, in Philadelphia, shift) fixed effects; specifications progressively add baseline crime/defendant controls (race, gender, age, prior offense, number of charges, crime type, severity) and baseline IRS controls (prior-year tax filing, earnings, UI, EITC); robust standard errors clustered at the individual level.",
+    "key_result": "The judge-leniency instrument strongly predicts release (first-stage F-statistic of 569.1); moving from the least to most lenient judge raises the probability of pre-trial release by 22.7 percentage points (41.1 percent). The 2SLS estimates show that pre-trial release reduces the probability of being found guilty by 15.6 percentage points (27.3 percent of the detained mean) and reduces guilty pleas by 12.0 percentage points (27.5 percent), with effects driven mainly by plea bargaining rather than trial outcomes. Release increases failure to appear in court by 15.0 percentage points (124.0 percent) and pre-disposition rearrest by 7.6 percentage points (37.6 percent), but has no statistically detectable effect on rearrest in subsequent years. Release also increases formal-sector employment (10.2 percentage points, 27.0 percent) and tax filing, UI, and EITC receipt three to four years after the bail hearing, though these labor-market estimates are less precisely estimated than the case-outcome results.",
+    "evidence": [
+      {
+        "quote": "To address this issue, we estimate the causal impact of pre-trial release using a measure of the tendency of a quasi-randomly-assigned bail judge to release a defendant pre-trial as an instrument for release.",
+        "page": 13,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "This empirical design identiﬁes the local average treatment eﬀect (LATE), i.e., the causal eﬀect of bail decisions for individuals on the margin of being released before trial.",
+        "page": 13,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Second, the assignment of judges is based on rotation systems, providing quasi-random variation in which bail judge a defendant is assigned to.",
+        "page": 9,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Given the rotation systems in both counties, we account for court-by-bail year-by-bail day of week ﬁxed eﬀects and court-by-bail month-by-bail day of week ﬁxed eﬀects.",
+        "page": 14,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Consistent with Figure 1, we ﬁnd that our residualized judge instrument is highly predictive of whether an arrested defendant is released pre-trial, with an F-statistic for the instrument of 569.1.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "With all controls (column 4), our results show that a defendant assigned to a bail judge that is 10 percentage points more likely to release a defendant pre-trial is 6.9 percentage points more likely to be released pre-trial.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "With the full set of controls (column 7), we ﬁnd that the marginal released defendant is 15.6 percentage points less likely to be found guilty, a 27.3 percent decrease from the mean, and 12.0 percentage points less likely to plead guilty, a 27.5 percent decrease from the mean.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Controlling for our full set of controls (column 7), we ﬁnd that the marginal released defendant is 15.0 percentage points more likely to fail to appear in court, a 124.0 percent increase from the mean.",
+        "page": 20,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "By three to four years post-bail hearing, released defendants are 10.2 percentage points more likely to be employed in the formal labor sector, a 27.0 percent increase from the mean.",
+        "page": 22,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:dobbie2018bail",
+    "paper_id": "dobbie2018bail",
+    "source": "self",
+    "ccie_paper_id": "w22511",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:36:01.796606Z",
+      "manifest_year": 2018
+    }
+  },
+  {
+    "title": "The Effect of Newspaper Entry and Exit on Electoral Politics",
+    "authors": [
+      "Matthew Gentzkow",
+      "Jesse M. Shapiro",
+      "Michael Sinkinson"
+    ],
+    "year": 2011,
+    "venue": "American Economic Review",
+    "doi": "10.1257/aer.101.7.2980",
+    "research_question": "Using a new panel of US daily newspapers from 1869 to 2004, the paper asks how entries and exits of newspapers causally affect political participation (voter turnout), party vote shares, and incumbency advantage, and how these effects vary with the degree of newspaper competition and ideological diversity, and change over time with the introduction of radio and television.",
+    "x_concept": "Newspaper entry and exit, i.e., discrete changes in the local newspaper market (number of newspapers, and the balance of Republican vs. Democratic newspapers)",
+    "y_concept": "Political participation and electoral outcomes: voter turnout, party vote shares, and incumbency advantage",
+    "x_variable": "County-year change in the number of daily newspapers (Δn_ct), also decomposed into indicators for having ≥1, ≥2, ≥3 newspapers and into the change in the difference between the number of Republican and Democratic newspapers",
+    "y_variable": "County-year change in presidential and congressional turnout per eligible voter; change in Republican share of the two-party presidential/congressional vote; change in congressional incumbent vote share or probability of running unopposed",
+    "jel_source": "paper",
+    "x_jel": [
+      "L82",
+      "N81",
+      "N82"
+    ],
+    "y_jel": [
+      "D72",
+      "N41",
+      "N42"
+    ],
+    "unit_of_analysis": "County-year (presidential election year); congressional district-year for the incumbency analysis",
+    "sample_scope": "US counties with at least one newspaper entry or exit event between 1868 and 1928 (main \"newspaper period\" sample), with supplementary comparisons extending through the \"radio period\" (1932–1952) and \"television period\" (1956–2004)",
+    "design": "DID",
+    "design_subtype": "first_difference; non_binary_treatment; on_off_treatment; event_study",
+    "variation_source": "Identification exploits the precise timing of discrete, large newspaper entry and exit events, comparing changes in political outcomes in counties experiencing such an event to changes in other counties in the same state and year that do not, under the assumption that short-run profitability shocks explain only a small share of the variance in the timing of entry/exit (an RD-like intuition), validated via pretrend plots.",
+    "main_spec": "Estimating equation (2): a first-differenced regression of the change in an outcome (turnout, vote share, or incumbent outcome) on the change in the number of newspapers (or related competition/affiliation indicators), including state-year fixed effects (which absorb county fixed effects via differencing) and changes in demographic controls (population shares by race/nativity/sex, urbanization shares, manufacturing employment share, and log manufacturing output per capita as an income proxy); standard errors are clustered by county (district for incumbency regressions).",
+    "key_result": "Newspapers have a robust positive effect on political participation: with demographic controls, one additional newspaper raises presidential turnout by about 0.34 percentage points (0.26 pp without controls), and effects are similar for congressional turnout; the effect is driven mainly by the first newspaper in a market (1.0 percentage point) with significantly smaller, often insignificant, marginal effects of second and third entrants. The presidential turnout effect shrinks after the diffusion of radio and television while the congressional turnout effect persists. In contrast, partisan newspaper entry/exit has essentially zero estimated effect on Republican vote share, with confidence intervals ruling out effects larger than about 0.2–0.6 percentage points, and there is no clear evidence of an effect on incumbency advantage.",
+    "evidence": [
+      {
+        "quote": "Our basic strategy is to look at changes in political outcomes in counties that experience an entry or exit relative to other counties in the same state and year that do not.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Our identification strategy exploits the fact that exits and entries cause large, discrete changes in newspaper readership.",
+        "page": 2,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We estimate the model in first differences.",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We choose this specification over one with county fixed effects because the data display highly persistent shocks.",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "We cluster our standard errors at the county level to allow for correlation over time within a county.",
+        "page": 12,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The results show that the average event changes the share of eligible voters reading at least one newspaper by approximately 13 percentage points.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "With no controls, we estimate that the average event increases turnout by 0.26 percentage points.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "As we would expect based on Figure 2, including controls increases the coefficient to 0.34 percentage points.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The entry or exit of the first paper has a significant positive effect of 1.0 percentage point.",
+        "page": 22,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Subsequent entries have smaller marginal effects that are not consistently significantly different from zero.",
+        "page": 22,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:gentzkow2011newspapers",
+    "paper_id": "gentzkow2011newspapers",
+    "source": "self",
+    "ccie_paper_id": "w15544",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:34:36.279040Z",
+      "manifest_year": 2011
+    }
+  },
+  {
+    "title": "Bargaining in the Shadow of the Law: Divorce Laws and Family Distress",
+    "authors": [
+      "Betsey Stevenson",
+      "Justin Wolfers"
+    ],
+    "year": 2003,
+    "venue": "NBER Working Paper",
+    "doi": null,
+    "research_question": "Does the shift from consent to unilateral divorce regimes, by changing spousal bargaining power and access to divorce, causally affect family distress outcomes—specifically suicide, domestic violence, and spousal/intimate homicide rates—among men and women in U.S. states?",
+    "x_concept": "Adoption of unilateral divorce law (legal regime allowing divorce without spousal consent), used as a quasi-experimental shock to spousal bargaining power and divorce access",
+    "y_concept": "Indicators of family distress and adult wellbeing: suicide rates, domestic violence incidence, and intimate/spousal homicide rates, separately for men and women",
+    "x_variable": "Dummy variable(s) indicating whether a state currently has a unilateral divorce regime, and a set of dummies for the number of years since (or until) unilateral divorce was adopted",
+    "y_variable": "State-level annual suicide rate per million population by sex; household-level dummy for occurrence of domestic violence incident (overall/severe, husband-to-wife and wife-to-husband) from 1976/1985 Family Violence Surveys; state-level annual intimate/spousal homicide rate per million population by sex",
+    "jel_source": "inferred",
+    "x_jel": [
+      "K36",
+      "J12"
+    ],
+    "y_jel": [
+      "I31",
+      "J12",
+      "K42"
+    ],
+    "unit_of_analysis": "State-year panel (for suicide and homicide); household (individual couple) observations within state-year cells (for domestic violence survey data)",
+    "sample_scope": "U.S. states (and DC), suicide data 1964-1996 (33 years, 1683 state-years); homicide data 1968-1994 (27 years, 1323 state-years, excluding Illinois and DC); domestic violence data from 1976 and 1985 Family Violence Surveys (72 state-years, household level, excluding states missing from 1976 survey)",
+    "design": "DID",
+    "design_subtype": "staggered; event_study",
+    "variation_source": "Staggered timing of unilateral divorce law adoption across states between 1969 and 1985 (37 states that changed regime versus states that retained consent divorce or had pre-existing unilateral divorce statutes), generating state-year variation in treatment exposure exploited via state and year panel fixed effects models and lead/lag event-time dummies",
+    "main_spec": "OLS panel regression of the state suicide (or homicide) rate on a series of dummy variables indicating the number of years since (or until) a state adopted unilateral divorce, together with state and year fixed effects and a set of economic, demographic and social-policy controls (AFDC maximum payment, state income per capita, unemployment rate, female-to-male employment ratio, age composition, racial composition); coefficients are reported as elasticities evaluated at the unweighted cell mean. For domestic violence, the analogous household-level specification regresses a violence incidence dummy on a Treatment×Year1985 interaction with year and state fixed effects and individual-level controls.",
+    "key_result": "Female suicide fell substantially after unilateral divorce adoption, with the preferred specification (state/year fixed effects plus controls) showing an average decline of about 8% over the 20 years following reform and a long-run decline of roughly double that (about 18-20%); no discernible effect is found for male suicide. Domestic violence fell sharply: the simple difference-in-differences shows husband-to-wife violence declining by 4.3 percentage points (about one-third) more in reform states than controls between 1976 and 1985, with similarly large, statistically significant declines across overall and severe violence categories in household-level regressions. Intimate homicide of women declined by roughly 8-13% across three definitions of intimate relationship, robust to controls, though timing (event-study) evidence is less supportive of a clean causal timing pattern; effects on men murdered are imprecisely estimated and sensitive to specification.",
+    "evidence": [
+      {
+        "quote": "We use the natural variation resulting from the different timing of the adoption of unilateral divorce laws across states to estimate the effects of these laws on murder, suicide, and domestic violence rates for men and women independently.",
+        "page": 8,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Consequently, we use state-based panel estimation, including both state and time fixed effects in all regressions.",
+        "page": 8,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "A dummy variable indicating whether the state currently has a unilateral divorce regime is our variable of interest.",
+        "page": 8,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "The dependent variable is the annual suicide, domestic violence, or murder rate.",
+        "page": 8,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "There is a large and statistically significant reduction in the female suicide rate following the change to unilateral divorce.",
+        "page": 10,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Averaging the effects over the twenty years following reform suggests an aggregate decline of 5-10%.",
+        "page": 10,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "This column represents our preferred estimate, suggesting an average decline in female suicide of around eight percent, and a long run decline that is perhaps double that.",
+        "page": 11,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Table 3 shows illustrative differences-in-differences estimates of the effects of unilateral divorce on domestic violence.24 The first row of Panel A tells us that between 1976 and 1985 domestic violence towards women declined by 1.7 percentage points in reform states, while it rose 2.5 percentage points in the control states.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "Thus, the difference-in-difference estimate suggests that the treatment—adoption of unilateral divorce—led domestic violence rates to decline by 4.3 percentage points, or by around one-third, over the 1976-85 period.",
+        "page": 16,
+        "verified": true,
+        "origin": "paper_text"
+      },
+      {
+        "quote": "For women murdered, Table 5 suggests a large and significant decline following the adoption of unilateral divorce for all three definitions of intimate homicide, with column 1 suggesting declines on the order of around 10 percent.",
+        "page": 19,
+        "verified": true,
+        "origin": "paper_text"
+      }
+    ],
+    "card_id": "D:stevenson2006divorce",
+    "paper_id": "stevenson2006divorce",
+    "source": "self",
+    "ccie_paper_id": "w10175",
+    "extraction_meta": {
+      "model": "claude-sonnet-5",
+      "run_id": "T02_design_v2",
+      "created_at": "2026-11-12T00:34:24.156142Z",
+      "manifest_year": 2006
+    }
+  }
+]

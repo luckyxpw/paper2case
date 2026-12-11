@@ -1,0 +1,205 @@
+{
+  "status": "stopped_at_T02_fix_acceptance",
+  "review": "reviews/T02_review.md",
+  "jel_all_valid": true,
+  "evidence_all_papers_at_least_90_percent": true,
+  "gentzkow_subtype_exact_match": false,
+  "gentzkow_expected": "first_difference; non_binary_treatment; on_off_treatment",
+  "gentzkow_actual": "first_difference; non_binary_treatment; on_off_treatment; event_study",
+  "papers": [
+    {
+      "paper_id": "angrist1991qob",
+      "x_jel": [
+        "I21",
+        "I28",
+        "J24"
+      ],
+      "y_jel": [
+        "J31",
+        "J24"
+      ],
+      "jel_source": "inferred",
+      "year": 1991,
+      "manifest_year": 1991,
+      "design_subtype": "continuous_treatment; other",
+      "passed": 9,
+      "total": 9,
+      "elapsed_seconds": 99.656,
+      "usage": {
+        "input_tokens": 3,
+        "output_tokens": 10989,
+        "cache_read_input_tokens": 39971,
+        "cache_creation_input_tokens": 38037
+      },
+      "request_hash": "5caf684a65689f95b9debb2db9b3633e1270cd0c44a00e86391de88b3243234e",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "paper_id": "autor2013china",
+      "x_jel": [
+        "F16",
+        "F14",
+        "R12"
+      ],
+      "y_jel": [
+        "J23",
+        "E24",
+        "L60"
+      ],
+      "jel_source": "paper",
+      "year": 2013,
+      "manifest_year": 2013,
+      "design_subtype": "bartik; continuous_treatment",
+      "passed": 8,
+      "total": 8,
+      "elapsed_seconds": 54.119,
+      "usage": {
+        "input_tokens": 1,
+        "output_tokens": 5277,
+        "cache_read_input_tokens": 5280,
+        "cache_creation_input_tokens": 60471
+      },
+      "request_hash": "2ba86a8d08f4518fa9b169f652fb719f9bec7e1d927bcb015f2422ec28b9c50c",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "paper_id": "card2001immigrant",
+      "x_jel": [
+        "F22",
+        "J61",
+        "J15"
+      ],
+      "y_jel": [
+        "J31",
+        "J21"
+      ],
+      "jel_source": "inferred",
+      "year": 2001,
+      "manifest_year": 2001,
+      "design_subtype": "immigrant_enclave; bartik; other",
+      "passed": 9,
+      "total": 9,
+      "elapsed_seconds": 110.592,
+      "usage": {
+        "input_tokens": 6,
+        "output_tokens": 11820,
+        "cache_read_input_tokens": 93432,
+        "cache_creation_input_tokens": 44678
+      },
+      "request_hash": "7a3d4cd8ae7bbb53871b05b356dd8d6b4d37dbcd53279aacab36b6ad6e490f00",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "paper_id": "dobbie2018bail",
+      "x_jel": [
+        "K41",
+        "K42"
+      ],
+      "y_jel": [
+        "K42",
+        "J21",
+        "H24"
+      ],
+      "jel_source": "inferred",
+      "year": 2016,
+      "manifest_year": 2018,
+      "design_subtype": "judge_iv",
+      "passed": 9,
+      "total": 9,
+      "elapsed_seconds": 85.521,
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 9028,
+        "cache_read_input_tokens": 5280,
+        "cache_creation_input_tokens": 64439
+      },
+      "request_hash": "0f708d28ed47b5d8db0a3094699d0547778a6a47833f22279f700e40f7f753ab",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "paper_id": "gentzkow2011newspapers",
+      "x_jel": [
+        "L82",
+        "N81",
+        "N82"
+      ],
+      "y_jel": [
+        "D72",
+        "N41",
+        "N42"
+      ],
+      "jel_source": "paper",
+      "year": 2011,
+      "manifest_year": 2011,
+      "design_subtype": "first_difference; non_binary_treatment; on_off_treatment; event_study",
+      "passed": 10,
+      "total": 10,
+      "elapsed_seconds": 70.354,
+      "usage": {
+        "input_tokens": 1,
+        "output_tokens": 7026,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 47410
+      },
+      "request_hash": "5f1bb7dab1875e91821ddcd27ddb104fcf381885ff2483d069b6c2b993e4d2f0",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    },
+    {
+      "paper_id": "stevenson2006divorce",
+      "x_jel": [
+        "K36",
+        "J12"
+      ],
+      "y_jel": [
+        "I31",
+        "J12",
+        "K42"
+      ],
+      "jel_source": "inferred",
+      "year": 2003,
+      "manifest_year": 2006,
+      "design_subtype": "staggered; event_study",
+      "passed": 10,
+      "total": 10,
+      "elapsed_seconds": 58.187,
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 5583,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 31734
+      },
+      "request_hash": "db6b75f342994222cea90ae0fce6b3eaf932fca451672370ec79de3724f092d5",
+      "provider": "claude_cli",
+      "model": "claude-sonnet-5"
+    }
+  ],
+  "resume": {
+    "exit_code": 0,
+    "usage_events_before": 23,
+    "usage_events_after": 23,
+    "parquet_unchanged": true,
+    "last_run": {
+      "paper_ids": [
+        "stevenson2006divorce",
+        "gentzkow2011newspapers",
+        "angrist1991qob",
+        "dobbie2018bail",
+        "autor2013china",
+        "card2001immigrant"
+      ],
+      "wall_seconds": 0.56,
+      "extracted": 0,
+      "skipped": 6,
+      "failed": 0
+    },
+    "stderr": ""
+  },
+  "T08_status": "registry compatibility only; render guards pending",
+  "S2_status": "not started",
+  "T03_status": "not started"
+}

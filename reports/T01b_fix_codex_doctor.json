@@ -1,0 +1,22 @@
+{
+  "binaries": [
+    {
+      "source": "desktop",
+      "path": "${LOCALAPPDATA}/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe",
+      "selected": true,
+      "binary": "${LOCALAPPDATA}/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe",
+      "version": "codex-cli 0.167.0-alpha.3.2"
+    },
+    {
+      "source": "PATH",
+      "path": "${APPDATA}/npm/codex.CMD",
+      "selected": false,
+      "binary": "${APPDATA}/npm/node_modules/@openai/codex/node_modules/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/bin/codex.exe",
+      "version": "codex-cli 0.142.4"
+    }
+  ],
+  "warnings": [
+    "PATH 上的 codex 过旧，建议 npm i -g @openai/codex@latest"
+  ],
+  "resolution_error": null
+}

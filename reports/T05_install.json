@@ -1,0 +1,56 @@
+{
+  "dry_run": false,
+  "registrations": [
+    {
+      "target": "claude",
+      "scope": "user",
+      "config_path": "${HOME}/.claude.json",
+      "version": "2.1.209 (Claude Code)",
+      "command": [
+        "${APPDATA}/npm/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+        "mcp",
+        "add",
+        "--scope",
+        "user",
+        "--transport",
+        "stdio",
+        "paper2case",
+        "--",
+        ".tools/bin/uv.exe",
+        "run",
+        "--project",
+        ".",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ],
+      "status": "installed",
+      "backup": "${HOME}/.claude.json.p2c-backup-1794710002598434600"
+    },
+    {
+      "target": "codex",
+      "scope": "user",
+      "config_path": "${HOME}/.codex/config.toml",
+      "version": "codex-cli 0.167.0-alpha.4.1",
+      "command": [
+        "${LOCALAPPDATA}/OpenAI/Codex/bin/9e1da79431da526b/codex.exe",
+        "mcp",
+        "add",
+        "paper2case",
+        "--",
+        ".tools/bin/uv.exe",
+        "run",
+        "--project",
+        ".",
+        "python",
+        "-m",
+        "p2c",
+        "serve"
+      ],
+      "status": "installed",
+      "backup": "${HOME}/.codex/config.toml.p2c-backup-1794710003520602300"
+    }
+  ],
+  "skill_installation": "T06 (not installed by this task)"
+}

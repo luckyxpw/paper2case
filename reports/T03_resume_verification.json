@@ -1,0 +1,43 @@
+{
+  "normalization_refresh": {
+    "usage_before": 81,
+    "usage_after": 81,
+    "before_accepted": 284,
+    "before_lowconf": 13,
+    "after_accepted": 242,
+    "after_lowconf": 13,
+    "first_complete_run_seconds": 2864.021,
+    "aggregation_policy": {
+      "version": 2,
+      "similarity": "NFKC + default_process + token_set_ratio",
+      "threshold": 70,
+      "clustering": "complete_link",
+      "agreement": "motif_distinct_runs"
+    }
+  },
+  "idempotent_resume": {
+    "usage_before": 81,
+    "usage_after": 81,
+    "all_48_skipped": true,
+    "parquet_unchanged": true,
+    "resume_seconds": 1.019,
+    "first_complete_run_seconds": 2864.021,
+    "quality_failed": []
+  },
+  "agreement_policy_refresh": {
+    "before_accepted": 242,
+    "before_lowconf": 13,
+    "after_accepted": 144,
+    "after_lowconf": 111,
+    "usage_before": 81,
+    "usage_after": 81,
+    "checkpoint_files_unchanged": true,
+    "policy": {
+      "version": 3,
+      "similarity": "NFKC + default_process + token_set_ratio",
+      "threshold": 70,
+      "clustering": "complete_link",
+      "agreement": "within_motif_statement_cluster_distinct_runs"
+    }
+  }
+}

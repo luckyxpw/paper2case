@@ -1,0 +1,87 @@
+{
+  "ccie": {
+    "dry_run": false,
+    "limit": null,
+    "outputs": [
+      "kb/cards_design_ccie.parquet",
+      "kb/base_rates_method.parquet",
+      "data/manifest/candidates_s3.csv",
+      "reports/T01_ccie.md",
+      "reports/T01_ccie_local.md",
+      "data/raw/ccie/import_audit.json",
+      "data/raw/ccie/candidate_pool.parquet"
+    ],
+    "source_revision": "b61a86736ccf6ec58428404f44ac32882808523a",
+    "resumed": false,
+    "card_counts": {
+      "DID": 6765,
+      "IV": 2906,
+      "SSIV": 46
+    },
+    "candidate_counts": {
+      "IV": 80,
+      "DID": 120,
+      "SSIV": 46
+    },
+    "papers_rows": 71,
+    "missing_pdfs": 7,
+    "excluded_draft_matches": 16
+  },
+  "pairs": {
+    "dry_run": false,
+    "pair_ids": [
+      "police",
+      "institutions",
+      "rainfall",
+      "abortion"
+    ],
+    "added": [
+      "levitt1997police",
+      "mccrary2002police",
+      "levitt2002police"
+    ],
+    "existing": [
+      "acemoglu2001institutions",
+      "albouy2012institutions",
+      "acemoglu2012institutions",
+      "miguel2004conflict",
+      "ciccone2011conflict",
+      "miguel2011conflict",
+      "donohue2001crime",
+      "foote2008crime",
+      "donohue2008crime"
+    ],
+    "missing_pdfs": [],
+    "uncertain_metadata": [],
+    "conflicts": [],
+    "papers_rows": 74,
+    "manifest_changed": true
+  },
+  "added_paper_ids": [
+    "angrist1998kids",
+    "dixcarneiro2017trade",
+    "dobkin2018hospital",
+    "duflo2001inpres",
+    "imbens1994late",
+    "kovak2013trade",
+    "levitt1997police",
+    "levitt2002police",
+    "lovenheim2019bargaining",
+    "maestas2013disability",
+    "mccrary2002police",
+    "meyer1995natural"
+  ],
+  "manifest_rows": 74,
+  "reviewed_new_pdf_ids": [
+    "angrist1998kids",
+    "dixcarneiro2017trade",
+    "dobkin2018hospital",
+    "duflo2001inpres",
+    "imbens1994late",
+    "kovak2013trade",
+    "levitt1997police",
+    "lovenheim2019bargaining",
+    "maestas2013disability",
+    "meyer1995natural"
+  ]
+}

@@ -1,0 +1,4494 @@
+{
+  "task": "T13",
+  "old_kb_fingerprint": "fe032936bec4d0bb7abfdf6130542cdf621043a0e94dd078fb6310966a0c31a8",
+  "new_kb_fingerprint": "e858d4c259522669f5ccd34bf4c28a8aed513d77782d625466971179cb8cb75f",
+  "old_stats": {
+    "dry_run": false,
+    "counts": {
+      "design_cards": 9732,
+      "threat_cards": 582,
+      "critique_cards": 4,
+      "base_rates_threat": 9856,
+      "base_rates_method": 465,
+      "papers": 74
+    },
+    "design_by_source": [
+      {
+        "design": "DID",
+        "source": "ccie_light",
+        "n": 6756
+      },
+      {
+        "design": "DID",
+        "source": "self",
+        "n": 14
+      },
+      {
+        "design": "IV",
+        "source": "ccie_light",
+        "n": 2898
+      },
+      {
+        "design": "IV",
+        "source": "self",
+        "n": 10
+      },
+      {
+        "design": "SSIV",
+        "source": "ccie_light",
+        "n": 46
+      },
+      {
+        "design": "SSIV",
+        "source": "self",
+        "n": 8
+      }
+    ],
+    "threat_by_kind": [
+      {
+        "design": "DID",
+        "card_kind": "generic",
+        "n": 115
+      },
+      {
+        "design": "DID",
+        "card_kind": "instance",
+        "n": 163
+      },
+      {
+        "design": "IV",
+        "card_kind": "generic",
+        "n": 57
+      },
+      {
+        "design": "IV",
+        "card_kind": "instance",
+        "n": 111
+      },
+      {
+        "design": "SSIV",
+        "card_kind": "generic",
+        "n": 60
+      },
+      {
+        "design": "SSIV",
+        "card_kind": "instance",
+        "n": 76
+      }
+    ],
+    "available_year_distribution": {
+      "design_cards": [
+        {
+          "design": "DID",
+          "available_year": 1974,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1975,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1976,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1977,
+          "n": 4
+        },
+        {
+          "design": "DID",
+          "available_year": 1978,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1979,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1980,
+          "n": 16
+        },
+        {
+          "design": "DID",
+          "available_year": 1981,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1982,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1983,
+          "n": 14
+        },
+        {
+          "design": "DID",
+          "available_year": 1984,
+          "n": 24
+        },
+        {
+          "design": "DID",
+          "available_year": 1985,
+          "n": 29
+        },
+        {
+          "design": "DID",
+          "available_year": 1986,
+          "n": 25
+        },
+        {
+          "design": "DID",
+          "available_year": 1987,
+          "n": 34
+        },
+        {
+          "design": "DID",
+          "available_year": 1988,
+          "n": 26
+        },
+        {
+          "design": "DID",
+          "available_year": 1989,
+          "n": 18
+        },
+        {
+          "design": "DID",
+          "available_year": 1990,
+          "n": 23
+        },
+        {
+          "design": "DID",
+          "available_year": 1991,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 1992,
+          "n": 9
+        },
+        {
+          "design": "DID",
+          "available_year": 1993,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1994,
+          "n": 29
+        },
+        {
+          "design": "DID",
+          "available_year": 1995,
+          "n": 12
+        },
+        {
+          "design": "DID",
+          "available_year": 1996,
+          "n": 40
+        },
+        {
+          "design": "DID",
+          "available_year": 1997,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1998,
+          "n": 24
+        },
+        {
+          "design": "DID",
+          "available_year": 1999,
+          "n": 49
+        },
+        {
+          "design": "DID",
+          "available_year": 2000,
+          "n": 59
+        },
+        {
+          "design": "DID",
+          "available_year": 2001,
+          "n": 69
+        },
+        {
+          "design": "DID",
+          "available_year": 2002,
+          "n": 112
+        },
+        {
+          "design": "DID",
+          "available_year": 2003,
+          "n": 127
+        },
+        {
+          "design": "DID",
+          "available_year": 2004,
+          "n": 188
+        },
+        {
+          "design": "DID",
+          "available_year": 2005,
+          "n": 202
+        },
+        {
+          "design": "DID",
+          "available_year": 2006,
+          "n": 223
+        },
+        {
+          "design": "DID",
+          "available_year": 2007,
+          "n": 201
+        },
+        {
+          "design": "DID",
+          "available_year": 2008,
+          "n": 202
+        },
+        {
+          "design": "DID",
+          "available_year": 2009,
+          "n": 191
+        },
+        {
+          "design": "DID",
+          "available_year": 2010,
+          "n": 214
+        },
+        {
+          "design": "DID",
+          "available_year": 2011,
+          "n": 268
+        },
+        {
+          "design": "DID",
+          "available_year": 2012,
+          "n": 217
+        },
+        {
+          "design": "DID",
+          "available_year": 2013,
+          "n": 237
+        },
+        {
+          "design": "DID",
+          "available_year": 2014,
+          "n": 264
+        },
+        {
+          "design": "DID",
+          "available_year": 2015,
+          "n": 259
+        },
+        {
+          "design": "DID",
+          "available_year": 2016,
+          "n": 241
+        },
+        {
+          "design": "DID",
+          "available_year": 2017,
+          "n": 250
+        },
+        {
+          "design": "DID",
+          "available_year": 2018,
+          "n": 402
+        },
+        {
+          "design": "DID",
+          "available_year": 2019,
+          "n": 441
+        },
+        {
+          "design": "DID",
+          "available_year": 2020,
+          "n": 605
+        },
+        {
+          "design": "DID",
+          "available_year": 2021,
+          "n": 447
+        },
+        {
+          "design": "DID",
+          "available_year": 2022,
+          "n": 447
+        },
+        {
+          "design": "DID",
+          "available_year": 2023,
+          "n": 427
+        },
+        {
+          "design": "IV",
+          "available_year": 1976,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 1977,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1978,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1979,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1980,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1981,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1982,
+          "n": 3
+        },
+        {
+          "design": "IV",
+          "available_year": 1983,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1984,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1985,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 1986,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 1987,
+          "n": 15
+        },
+        {
+          "design": "IV",
+          "available_year": 1988,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1989,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1990,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1991,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1992,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 1993,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1994,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 1995,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1996,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 1997,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1998,
+          "n": 9
+        },
+        {
+          "design": "IV",
+          "available_year": 1999,
+          "n": 18
+        },
+        {
+          "design": "IV",
+          "available_year": 2000,
+          "n": 24
+        },
+        {
+          "design": "IV",
+          "available_year": 2001,
+          "n": 28
+        },
+        {
+          "design": "IV",
+          "available_year": 2002,
+          "n": 53
+        },
+        {
+          "design": "IV",
+          "available_year": 2003,
+          "n": 55
+        },
+        {
+          "design": "IV",
+          "available_year": 2004,
+          "n": 90
+        },
+        {
+          "design": "IV",
+          "available_year": 2005,
+          "n": 102
+        },
+        {
+          "design": "IV",
+          "available_year": 2006,
+          "n": 120
+        },
+        {
+          "design": "IV",
+          "available_year": 2007,
+          "n": 110
+        },
+        {
+          "design": "IV",
+          "available_year": 2008,
+          "n": 100
+        },
+        {
+          "design": "IV",
+          "available_year": 2009,
+          "n": 119
+        },
+        {
+          "design": "IV",
+          "available_year": 2010,
+          "n": 120
+        },
+        {
+          "design": "IV",
+          "available_year": 2011,
+          "n": 133
+        },
+        {
+          "design": "IV",
+          "available_year": 2012,
+          "n": 104
+        },
+        {
+          "design": "IV",
+          "available_year": 2013,
+          "n": 133
+        },
+        {
+          "design": "IV",
+          "available_year": 2014,
+          "n": 118
+        },
+        {
+          "design": "IV",
+          "available_year": 2015,
+          "n": 147
+        },
+        {
+          "design": "IV",
+          "available_year": 2016,
+          "n": 90
+        },
+        {
+          "design": "IV",
+          "available_year": 2017,
+          "n": 124
+        },
+        {
+          "design": "IV",
+          "available_year": 2018,
+          "n": 170
+        },
+        {
+          "design": "IV",
+          "available_year": 2019,
+          "n": 119
+        },
+        {
+          "design": "IV",
+          "available_year": 2020,
+          "n": 224
+        },
+        {
+          "design": "IV",
+          "available_year": 2021,
+          "n": 153
+        },
+        {
+          "design": "IV",
+          "available_year": 2022,
+          "n": 183
+        },
+        {
+          "design": "IV",
+          "available_year": 2023,
+          "n": 144
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2001,
+          "n": 1
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2004,
+          "n": 1
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2009,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2010,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2013,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2014,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2015,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2016,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2017,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2018,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2019,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2020,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2021,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2022,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2023,
+          "n": 5
+        }
+      ],
+      "threat_cards": [
+        {
+          "design": "DID",
+          "available_year": 1981,
+          "n": 1
+        },
+        {
+          "design": "DID",
+          "available_year": 1985,
+          "n": 3
+        },
+        {
+          "design": "DID",
+          "available_year": 1989,
+          "n": 6
+        },
+        {
+          "design": "DID",
+          "available_year": 1990,
+          "n": 1
+        },
+        {
+          "design": "DID",
+          "available_year": 1995,
+          "n": 14
+        },
+        {
+          "design": "DID",
+          "available_year": 2000,
+          "n": 18
+        },
+        {
+          "design": "DID",
+          "available_year": 2001,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 2003,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2004,
+          "n": 6
+        },
+        {
+          "design": "DID",
+          "available_year": 2005,
+          "n": 22
+        },
+        {
+          "design": "DID",
+          "available_year": 2006,
+          "n": 16
+        },
+        {
+          "design": "DID",
+          "available_year": 2007,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2008,
+          "n": 7
+        },
+        {
+          "design": "DID",
+          "available_year": 2009,
+          "n": 11
+        },
+        {
+          "design": "DID",
+          "available_year": 2011,
+          "n": 9
+        },
+        {
+          "design": "DID",
+          "available_year": 2015,
+          "n": 9
+        },
+        {
+          "design": "DID",
+          "available_year": 2017,
+          "n": 20
+        },
+        {
+          "design": "DID",
+          "available_year": 2018,
+          "n": 22
+        },
+        {
+          "design": "DID",
+          "available_year": 2019,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2020,
+          "n": 5
+        },
+        {
+          "design": "DID",
+          "available_year": 2021,
+          "n": 30
+        },
+        {
+          "design": "DID",
+          "available_year": 2022,
+          "n": 3
+        },
+        {
+          "design": "DID",
+          "available_year": 2023,
+          "n": 23
+        },
+        {
+          "design": "DID",
+          "available_year": 2024,
+          "n": 18
+        },
+        {
+          "design": "IV",
+          "available_year": 1991,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1994,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1995,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1997,
+          "n": 17
+        },
+        {
+          "design": "IV",
+          "available_year": 1998,
+          "n": 10
+        },
+        {
+          "design": "IV",
+          "available_year": 2000,
+          "n": 11
+        },
+        {
+          "design": "IV",
+          "available_year": 2001,
+          "n": 9
+        },
+        {
+          "design": "IV",
+          "available_year": 2002,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 2004,
+          "n": 11
+        },
+        {
+          "design": "IV",
+          "available_year": 2006,
+          "n": 10
+        },
+        {
+          "design": "IV",
+          "available_year": 2007,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 2011,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 2012,
+          "n": 15
+        },
+        {
+          "design": "IV",
+          "available_year": 2013,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 2016,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 2019,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 2022,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 2024,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2001,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2009,
+          "n": 9
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2010,
+          "n": 12
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2013,
+          "n": 22
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2016,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2017,
+          "n": 20
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2018,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2019,
+          "n": 15
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2020,
+          "n": 11
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2022,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2023,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2025,
+          "n": 11
+        }
+      ]
+    },
+    "threat_rates_years": [
+      1991,
+      2019
+    ],
+    "max_threat_denominator": 14,
+    "all_threat_rates_small_sample": false
+  },
+  "new_stats": {
+    "dry_run": false,
+    "counts": {
+      "design_cards": 9732,
+      "threat_cards": 624,
+      "critique_cards": 4,
+      "base_rates_threat": 9856,
+      "base_rates_method": 465,
+      "papers": 81
+    },
+    "design_by_source": [
+      {
+        "design": "DID",
+        "source": "ccie_light",
+        "n": 6756
+      },
+      {
+        "design": "DID",
+        "source": "self",
+        "n": 14
+      },
+      {
+        "design": "IV",
+        "source": "ccie_light",
+        "n": 2898
+      },
+      {
+        "design": "IV",
+        "source": "self",
+        "n": 10
+      },
+      {
+        "design": "SSIV",
+        "source": "ccie_light",
+        "n": 46
+      },
+      {
+        "design": "SSIV",
+        "source": "self",
+        "n": 8
+      }
+    ],
+    "threat_by_kind": [
+      {
+        "design": "DID",
+        "card_kind": "generic",
+        "n": 143
+      },
+      {
+        "design": "DID",
+        "card_kind": "instance",
+        "n": 163
+      },
+      {
+        "design": "IV",
+        "card_kind": "generic",
+        "n": 71
+      },
+      {
+        "design": "IV",
+        "card_kind": "instance",
+        "n": 111
+      },
+      {
+        "design": "SSIV",
+        "card_kind": "generic",
+        "n": 60
+      },
+      {
+        "design": "SSIV",
+        "card_kind": "instance",
+        "n": 76
+      }
+    ],
+    "available_year_distribution": {
+      "design_cards": [
+        {
+          "design": "DID",
+          "available_year": 1974,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1975,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1976,
+          "n": 2
+        },
+        {
+          "design": "DID",
+          "available_year": 1977,
+          "n": 4
+        },
+        {
+          "design": "DID",
+          "available_year": 1978,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1979,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1980,
+          "n": 16
+        },
+        {
+          "design": "DID",
+          "available_year": 1981,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1982,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1983,
+          "n": 14
+        },
+        {
+          "design": "DID",
+          "available_year": 1984,
+          "n": 24
+        },
+        {
+          "design": "DID",
+          "available_year": 1985,
+          "n": 29
+        },
+        {
+          "design": "DID",
+          "available_year": 1986,
+          "n": 25
+        },
+        {
+          "design": "DID",
+          "available_year": 1987,
+          "n": 34
+        },
+        {
+          "design": "DID",
+          "available_year": 1988,
+          "n": 26
+        },
+        {
+          "design": "DID",
+          "available_year": 1989,
+          "n": 18
+        },
+        {
+          "design": "DID",
+          "available_year": 1990,
+          "n": 23
+        },
+        {
+          "design": "DID",
+          "available_year": 1991,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 1992,
+          "n": 9
+        },
+        {
+          "design": "DID",
+          "available_year": 1993,
+          "n": 19
+        },
+        {
+          "design": "DID",
+          "available_year": 1994,
+          "n": 29
+        },
+        {
+          "design": "DID",
+          "available_year": 1995,
+          "n": 12
+        },
+        {
+          "design": "DID",
+          "available_year": 1996,
+          "n": 40
+        },
+        {
+          "design": "DID",
+          "available_year": 1997,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 1998,
+          "n": 24
+        },
+        {
+          "design": "DID",
+          "available_year": 1999,
+          "n": 49
+        },
+        {
+          "design": "DID",
+          "available_year": 2000,
+          "n": 59
+        },
+        {
+          "design": "DID",
+          "available_year": 2001,
+          "n": 69
+        },
+        {
+          "design": "DID",
+          "available_year": 2002,
+          "n": 112
+        },
+        {
+          "design": "DID",
+          "available_year": 2003,
+          "n": 127
+        },
+        {
+          "design": "DID",
+          "available_year": 2004,
+          "n": 188
+        },
+        {
+          "design": "DID",
+          "available_year": 2005,
+          "n": 202
+        },
+        {
+          "design": "DID",
+          "available_year": 2006,
+          "n": 223
+        },
+        {
+          "design": "DID",
+          "available_year": 2007,
+          "n": 201
+        },
+        {
+          "design": "DID",
+          "available_year": 2008,
+          "n": 202
+        },
+        {
+          "design": "DID",
+          "available_year": 2009,
+          "n": 191
+        },
+        {
+          "design": "DID",
+          "available_year": 2010,
+          "n": 214
+        },
+        {
+          "design": "DID",
+          "available_year": 2011,
+          "n": 268
+        },
+        {
+          "design": "DID",
+          "available_year": 2012,
+          "n": 217
+        },
+        {
+          "design": "DID",
+          "available_year": 2013,
+          "n": 237
+        },
+        {
+          "design": "DID",
+          "available_year": 2014,
+          "n": 264
+        },
+        {
+          "design": "DID",
+          "available_year": 2015,
+          "n": 259
+        },
+        {
+          "design": "DID",
+          "available_year": 2016,
+          "n": 241
+        },
+        {
+          "design": "DID",
+          "available_year": 2017,
+          "n": 250
+        },
+        {
+          "design": "DID",
+          "available_year": 2018,
+          "n": 402
+        },
+        {
+          "design": "DID",
+          "available_year": 2019,
+          "n": 441
+        },
+        {
+          "design": "DID",
+          "available_year": 2020,
+          "n": 605
+        },
+        {
+          "design": "DID",
+          "available_year": 2021,
+          "n": 447
+        },
+        {
+          "design": "DID",
+          "available_year": 2022,
+          "n": 447
+        },
+        {
+          "design": "DID",
+          "available_year": 2023,
+          "n": 427
+        },
+        {
+          "design": "IV",
+          "available_year": 1976,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 1977,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1978,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1979,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1980,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1981,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1982,
+          "n": 3
+        },
+        {
+          "design": "IV",
+          "available_year": 1983,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1984,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1985,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 1986,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 1987,
+          "n": 15
+        },
+        {
+          "design": "IV",
+          "available_year": 1988,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1989,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1990,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1991,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1992,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 1993,
+          "n": 1
+        },
+        {
+          "design": "IV",
+          "available_year": 1994,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 1995,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1996,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 1997,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1998,
+          "n": 9
+        },
+        {
+          "design": "IV",
+          "available_year": 1999,
+          "n": 18
+        },
+        {
+          "design": "IV",
+          "available_year": 2000,
+          "n": 24
+        },
+        {
+          "design": "IV",
+          "available_year": 2001,
+          "n": 28
+        },
+        {
+          "design": "IV",
+          "available_year": 2002,
+          "n": 53
+        },
+        {
+          "design": "IV",
+          "available_year": 2003,
+          "n": 55
+        },
+        {
+          "design": "IV",
+          "available_year": 2004,
+          "n": 90
+        },
+        {
+          "design": "IV",
+          "available_year": 2005,
+          "n": 102
+        },
+        {
+          "design": "IV",
+          "available_year": 2006,
+          "n": 120
+        },
+        {
+          "design": "IV",
+          "available_year": 2007,
+          "n": 110
+        },
+        {
+          "design": "IV",
+          "available_year": 2008,
+          "n": 100
+        },
+        {
+          "design": "IV",
+          "available_year": 2009,
+          "n": 119
+        },
+        {
+          "design": "IV",
+          "available_year": 2010,
+          "n": 120
+        },
+        {
+          "design": "IV",
+          "available_year": 2011,
+          "n": 133
+        },
+        {
+          "design": "IV",
+          "available_year": 2012,
+          "n": 104
+        },
+        {
+          "design": "IV",
+          "available_year": 2013,
+          "n": 133
+        },
+        {
+          "design": "IV",
+          "available_year": 2014,
+          "n": 118
+        },
+        {
+          "design": "IV",
+          "available_year": 2015,
+          "n": 147
+        },
+        {
+          "design": "IV",
+          "available_year": 2016,
+          "n": 90
+        },
+        {
+          "design": "IV",
+          "available_year": 2017,
+          "n": 124
+        },
+        {
+          "design": "IV",
+          "available_year": 2018,
+          "n": 170
+        },
+        {
+          "design": "IV",
+          "available_year": 2019,
+          "n": 119
+        },
+        {
+          "design": "IV",
+          "available_year": 2020,
+          "n": 224
+        },
+        {
+          "design": "IV",
+          "available_year": 2021,
+          "n": 153
+        },
+        {
+          "design": "IV",
+          "available_year": 2022,
+          "n": 183
+        },
+        {
+          "design": "IV",
+          "available_year": 2023,
+          "n": 144
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2001,
+          "n": 1
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2004,
+          "n": 1
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2009,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2010,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2013,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2014,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2015,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2016,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2017,
+          "n": 2
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2018,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2019,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2020,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2021,
+          "n": 3
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2022,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2023,
+          "n": 5
+        }
+      ],
+      "threat_cards": [
+        {
+          "design": "DID",
+          "available_year": 1981,
+          "n": 1
+        },
+        {
+          "design": "DID",
+          "available_year": 1985,
+          "n": 3
+        },
+        {
+          "design": "DID",
+          "available_year": 1989,
+          "n": 6
+        },
+        {
+          "design": "DID",
+          "available_year": 1990,
+          "n": 1
+        },
+        {
+          "design": "DID",
+          "available_year": 1995,
+          "n": 14
+        },
+        {
+          "design": "DID",
+          "available_year": 2000,
+          "n": 18
+        },
+        {
+          "design": "DID",
+          "available_year": 2001,
+          "n": 10
+        },
+        {
+          "design": "DID",
+          "available_year": 2003,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2004,
+          "n": 6
+        },
+        {
+          "design": "DID",
+          "available_year": 2005,
+          "n": 22
+        },
+        {
+          "design": "DID",
+          "available_year": 2006,
+          "n": 16
+        },
+        {
+          "design": "DID",
+          "available_year": 2007,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2008,
+          "n": 7
+        },
+        {
+          "design": "DID",
+          "available_year": 2009,
+          "n": 11
+        },
+        {
+          "design": "DID",
+          "available_year": 2011,
+          "n": 12
+        },
+        {
+          "design": "DID",
+          "available_year": 2015,
+          "n": 9
+        },
+        {
+          "design": "DID",
+          "available_year": 2017,
+          "n": 20
+        },
+        {
+          "design": "DID",
+          "available_year": 2018,
+          "n": 22
+        },
+        {
+          "design": "DID",
+          "available_year": 2019,
+          "n": 8
+        },
+        {
+          "design": "DID",
+          "available_year": 2020,
+          "n": 14
+        },
+        {
+          "design": "DID",
+          "available_year": 2021,
+          "n": 39
+        },
+        {
+          "design": "DID",
+          "available_year": 2022,
+          "n": 3
+        },
+        {
+          "design": "DID",
+          "available_year": 2023,
+          "n": 30
+        },
+        {
+          "design": "DID",
+          "available_year": 2024,
+          "n": 18
+        },
+        {
+          "design": "IV",
+          "available_year": 1991,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 1994,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 1995,
+          "n": 4
+        },
+        {
+          "design": "IV",
+          "available_year": 1997,
+          "n": 17
+        },
+        {
+          "design": "IV",
+          "available_year": 1998,
+          "n": 10
+        },
+        {
+          "design": "IV",
+          "available_year": 2000,
+          "n": 11
+        },
+        {
+          "design": "IV",
+          "available_year": 2001,
+          "n": 9
+        },
+        {
+          "design": "IV",
+          "available_year": 2002,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 2004,
+          "n": 11
+        },
+        {
+          "design": "IV",
+          "available_year": 2006,
+          "n": 10
+        },
+        {
+          "design": "IV",
+          "available_year": 2007,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 2011,
+          "n": 2
+        },
+        {
+          "design": "IV",
+          "available_year": 2012,
+          "n": 15
+        },
+        {
+          "design": "IV",
+          "available_year": 2013,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 2016,
+          "n": 8
+        },
+        {
+          "design": "IV",
+          "available_year": 2017,
+          "n": 5
+        },
+        {
+          "design": "IV",
+          "available_year": 2019,
+          "n": 13
+        },
+        {
+          "design": "IV",
+          "available_year": 2020,
+          "n": 3
+        },
+        {
+          "design": "IV",
+          "available_year": 2022,
+          "n": 12
+        },
+        {
+          "design": "IV",
+          "available_year": 2023,
+          "n": 6
+        },
+        {
+          "design": "IV",
+          "available_year": 2024,
+          "n": 4
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2001,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2009,
+          "n": 9
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2010,
+          "n": 12
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2013,
+          "n": 22
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2016,
+          "n": 5
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2017,
+          "n": 20
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2018,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2019,
+          "n": 15
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2020,
+          "n": 11
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2022,
+          "n": 8
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2023,
+          "n": 7
+        },
+        {
+          "design": "SSIV",
+          "available_year": 2025,
+          "n": 11
+        }
+      ]
+    },
+    "threat_rates_years": [
+      1991,
+      2019
+    ],
+    "max_threat_denominator": 14,
+    "all_threat_rates_small_sample": false
+  },
+  "protected_changes": [],
+  "old_card_checks": {
+    "cards_design_self.parquet": {
+      "old_cards": 32,
+      "unchanged": 32,
+      "changed_ids": [],
+      "old_row_hash_manifest_sha256": "ebc8759712487a35c3b8a14bfb0e98748bdab5d98d065dd973f71c7989af98e0"
+    },
+    "cards_threat.parquet": {
+      "old_cards": 582,
+      "unchanged": 582,
+      "changed_ids": [],
+      "old_row_hash_manifest_sha256": "9d556985388b95f4506921a5ead861a84efd680d49f741ae31a8857527c39a79"
+    },
+    "cards_threat_lowconf.parquet": {
+      "old_cards": 381,
+      "unchanged": 381,
+      "changed_ids": [],
+      "old_row_hash_manifest_sha256": "b33240aa30caca6881ca4e4e0580b24544e3319141a2b1b80982ae9f059fc9b5"
+    },
+    "cards_critique.parquet": {
+      "old_cards": 4,
+      "unchanged": 4,
+      "changed_ids": [],
+      "old_row_hash_manifest_sha256": "827f71882f0ab0c2119324111c0c1eadbd8c87bb60a61cebb3dcbf25dbb151f7"
+    }
+  },
+  "unchanged_whole_files": {
+    "kb/cards_design_ccie.parquet": true,
+    "kb/base_rates_method.parquet": true,
+    "kb/cards_design_provenance.json": true,
+    "kb/cards_critique_provenance.json": true,
+    "specs/threat_taxonomy_v1.yaml": true
+  },
+  "old_manifest_rows_unchanged": 74,
+  "base_rates_rows_all_columns_unchanged": true,
+  "base_rates_rows": 9856,
+  "denominator_columns": [
+    "n_papers_design",
+    "n_papers_with_motif",
+    "n"
+  ],
+  "new_generic_high": 42,
+  "new_generic_low": 29,
+  "new_design_cards": 0,
+  "papers": [
+    {
+      "paper_id": "santanna2020drdid",
+      "year": 2020,
+      "design": "DID",
+      "required_motif": "DID-BAD-CONTROLS",
+      "canonical_motif": "ANY-BAD-CONTROLS",
+      "required_motif_retained": false,
+      "literal_review_label_retained": false,
+      "matching_card_ids": [],
+      "accepted_generic_cards": 9,
+      "lowconf_generic_cards": 3,
+      "accepted_motifs": {
+        "DID-COMPOSITION": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 6
+      },
+      "lowconf_motifs": {
+        "DID-PT-TREND": 1,
+        "GEN-OTHER": 2
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "DID-PT-TREND": 1,
+          "DID-COMPOSITION": 1,
+          "GEN-OTHER": 5,
+          "DID-CONTROL-CHOICE": 1
+        },
+        {
+          "DID-PT-TREND": 1,
+          "DID-COMPOSITION": 1,
+          "GEN-OTHER": 6,
+          "DID-CONTROL-CHOICE": 1
+        },
+        {
+          "DID-PT-TREND": 2,
+          "DID-COMPOSITION": 1,
+          "GEN-OTHER": 6
+        }
+      ],
+      "evidence_gate": {
+        "passed": 27,
+        "total": 27,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 14,
+          "total": 14
+        },
+        {
+          "passed": 21,
+          "total": 21
+        },
+        {
+          "passed": 21,
+          "total": 21
+        }
+      ],
+      "pdf_sha256": "042b2b95f84d8e208d7bc4ce26b26139574501f6d80f1e831aa9b4e9c46d06b2"
+    },
+    {
+      "paper_id": "conley2011fewpolicy",
+      "year": 2011,
+      "design": "DID",
+      "required_motif": "DID-INFERENCE",
+      "canonical_motif": "DID-INFERENCE",
+      "required_motif_retained": true,
+      "literal_review_label_retained": true,
+      "matching_card_ids": [
+        "T:conley2011fewpolicy:DID-INFERENCE:1",
+        "T:conley2011fewpolicy:DID-INFERENCE:4",
+        "T:conley2011fewpolicy:DID-INFERENCE:7"
+      ],
+      "accepted_generic_cards": 3,
+      "lowconf_generic_cards": 5,
+      "accepted_motifs": {
+        "DID-INFERENCE": 3
+      },
+      "lowconf_motifs": {
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 4
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "DID-INFERENCE": 4
+        },
+        {
+          "DID-INFERENCE": 4
+        },
+        {
+          "DID-INFERENCE": 3,
+          "DID-CONTROL-CHOICE": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 20,
+        "total": 20,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 10,
+          "total": 10
+        },
+        {
+          "passed": 9,
+          "total": 9
+        },
+        {
+          "passed": 11,
+          "total": 11
+        }
+      ],
+      "pdf_sha256": "fc5863382147349d0973712b0aac95d6cc21d07c405e9d8f5151f7d9db9a2bbe"
+    },
+    {
+      "paper_id": "arkhangelsky2021sdid",
+      "year": 2021,
+      "design": "DID",
+      "required_motif": "DID-CONTROL-CHOICE",
+      "canonical_motif": "DID-CONTROL-CHOICE",
+      "required_motif_retained": true,
+      "literal_review_label_retained": true,
+      "matching_card_ids": [
+        "T:arkhangelsky2021sdid:DID-CONTROL-CHOICE:2"
+      ],
+      "accepted_generic_cards": 9,
+      "lowconf_generic_cards": 1,
+      "accepted_motifs": {
+        "DID-CONCURRENT": 1,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 4,
+        "DID-PT-PRETEST": 1,
+        "DID-PT-TREND": 1,
+        "DID-TWFE-STAGGERED": 1
+      },
+      "lowconf_motifs": {
+        "DID-CONTROL-CHOICE": 1
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "DID-PT-TREND": 1,
+          "DID-CONTROL-CHOICE": 1,
+          "DID-CONCURRENT": 1,
+          "DID-PT-PRETEST": 1,
+          "DID-INFERENCE": 3,
+          "DID-TWFE-STAGGERED": 1
+        },
+        {
+          "DID-PT-TREND": 1,
+          "DID-CONCURRENT": 1,
+          "DID-CONTROL-CHOICE": 1,
+          "DID-INFERENCE": 4,
+          "DID-TWFE-STAGGERED": 1
+        },
+        {
+          "DID-PT-TREND": 1,
+          "DID-CONCURRENT": 1,
+          "DID-PT-PRETEST": 1,
+          "DID-CONTROL-CHOICE": 1,
+          "DID-INFERENCE": 3,
+          "DID-TWFE-STAGGERED": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 21,
+        "total": 21,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 16,
+          "total": 16
+        },
+        {
+          "passed": 13,
+          "total": 14
+        },
+        {
+          "passed": 15,
+          "total": 15
+        }
+      ],
+      "pdf_sha256": "82a770331231a558a0383be94fc8a76d468e41872451fca9fe13b83af8c83491"
+    },
+    {
+      "paper_id": "butts2023spillover",
+      "year": 2023,
+      "design": "DID",
+      "required_motif": "DID-SPILLOVER",
+      "canonical_motif": "ANY-SPILLOVER",
+      "required_motif_retained": true,
+      "literal_review_label_retained": false,
+      "matching_card_ids": [
+        "T:butts2023spillover:ANY-SPILLOVER:1",
+        "T:butts2023spillover:ANY-SPILLOVER:3",
+        "T:butts2023spillover:ANY-SPILLOVER:4"
+      ],
+      "accepted_generic_cards": 7,
+      "lowconf_generic_cards": 9,
+      "accepted_motifs": {
+        "ANY-SPILLOVER": 3,
+        "DID-INFERENCE": 2,
+        "DID-PT-TREND": 1,
+        "DID-TWFE-STAGGERED": 1
+      },
+      "lowconf_motifs": {
+        "ANY-SPILLOVER": 4,
+        "DID-CONTROL-CHOICE": 1,
+        "DID-INFERENCE": 2,
+        "DID-PT-TREND": 2
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "ANY-SPILLOVER": 4,
+          "DID-CONTROL-CHOICE": 1,
+          "DID-INFERENCE": 2,
+          "DID-TWFE-STAGGERED": 1,
+          "DID-PT-TREND": 1
+        },
+        {
+          "ANY-SPILLOVER": 4,
+          "DID-PT-TREND": 1,
+          "DID-INFERENCE": 2,
+          "DID-TWFE-STAGGERED": 1
+        },
+        {
+          "ANY-SPILLOVER": 4,
+          "DID-PT-TREND": 1,
+          "DID-INFERENCE": 2,
+          "DID-TWFE-STAGGERED": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 43,
+        "total": 43,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 20,
+          "total": 20
+        },
+        {
+          "passed": 21,
+          "total": 22
+        },
+        {
+          "passed": 23,
+          "total": 23
+        }
+      ],
+      "pdf_sha256": "d13f8920afe5edf2a2bd36b330e1feaf5baf7d254e2a94cf9c4852dc059508b3"
+    },
+    {
+      "paper_id": "brodeur2020methods",
+      "year": 2020,
+      "design": "IV",
+      "required_motif": "IV-SPECIFICATION-SEARCH",
+      "canonical_motif": "IV-SPECIFICATION-SEARCH",
+      "required_motif_retained": true,
+      "literal_review_label_retained": true,
+      "matching_card_ids": [
+        "T:brodeur2020methods:IV-SPECIFICATION-SEARCH:2"
+      ],
+      "accepted_generic_cards": 3,
+      "lowconf_generic_cards": 2,
+      "accepted_motifs": {
+        "GEN-OTHER": 1,
+        "IV-INFERENCE-LEVERAGE": 1,
+        "IV-SPECIFICATION-SEARCH": 1
+      },
+      "lowconf_motifs": {
+        "GEN-OTHER": 1,
+        "IV-SPECIFICATION-SEARCH": 1
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "IV-SPECIFICATION-SEARCH": 1,
+          "GEN-OTHER": 1,
+          "IV-INFERENCE-LEVERAGE": 1
+        },
+        {
+          "IV-SPECIFICATION-SEARCH": 1,
+          "GEN-OTHER": 1
+        },
+        {
+          "IV-SPECIFICATION-SEARCH": 1,
+          "GEN-OTHER": 1,
+          "IV-INFERENCE-LEVERAGE": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 13,
+        "total": 13,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 7,
+          "total": 7
+        },
+        {
+          "passed": 6,
+          "total": 6
+        },
+        {
+          "passed": 7,
+          "total": 7
+        }
+      ],
+      "pdf_sha256": "cb6d72e998f69e55d29c243f74300ccad238305015f3b02158d4cb2ca33b1806"
+    },
+    {
+      "paper_id": "jiang2017ivtruth",
+      "year": 2017,
+      "design": "IV",
+      "required_motif": "IV-OLS-GAP",
+      "canonical_motif": "IV-OLS-GAP",
+      "required_motif_retained": true,
+      "literal_review_label_retained": true,
+      "matching_card_ids": [
+        "T:jiang2017ivtruth:IV-OLS-GAP:1"
+      ],
+      "accepted_generic_cards": 5,
+      "lowconf_generic_cards": 4,
+      "accepted_motifs": {
+        "IV-EXCLUSION": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-OLS-GAP": 1,
+        "IV-SPECIFICATION-SEARCH": 1,
+        "IV-WEAK": 1
+      },
+      "lowconf_motifs": {
+        "IV-OLS-GAP": 2,
+        "IV-WEAK": 2
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "IV-LATE-INTERPRETATION": 1,
+          "IV-EXCLUSION": 1,
+          "IV-WEAK": 1,
+          "IV-SPECIFICATION-SEARCH": 1,
+          "IV-OLS-GAP": 1
+        },
+        {
+          "IV-LATE-INTERPRETATION": 1,
+          "IV-EXCLUSION": 1,
+          "IV-WEAK": 1,
+          "IV-SPECIFICATION-SEARCH": 1,
+          "IV-OLS-GAP": 1
+        },
+        {
+          "IV-LATE-INTERPRETATION": 1,
+          "IV-WEAK": 1,
+          "IV-SPECIFICATION-SEARCH": 1,
+          "IV-OLS-GAP": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 25,
+        "total": 25,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 12,
+          "total": 12
+        },
+        {
+          "passed": 14,
+          "total": 14
+        },
+        {
+          "passed": 12,
+          "total": 12
+        }
+      ],
+      "pdf_sha256": "165677b394d967015cdfa6ea1665819394598e2c1fa4925a272f1d2f50c5fe32"
+    },
+    {
+      "paper_id": "frandsen2023judges",
+      "year": 2023,
+      "design": "IV",
+      "required_motif": "IV-MONOTONICITY",
+      "canonical_motif": "IV-MONOTONICITY",
+      "required_motif_retained": true,
+      "literal_review_label_retained": true,
+      "matching_card_ids": [
+        "T:frandsen2023judges:IV-MONOTONICITY"
+      ],
+      "accepted_generic_cards": 6,
+      "lowconf_generic_cards": 5,
+      "accepted_motifs": {
+        "GEN-OTHER": 1,
+        "IV-COVARIATE-WEIGHTING": 1,
+        "IV-EXCLUSION": 1,
+        "IV-INDEPENDENCE": 1,
+        "IV-LATE-INTERPRETATION": 1,
+        "IV-MONOTONICITY": 1
+      },
+      "lowconf_motifs": {
+        "GEN-OTHER": 5
+      },
+      "raw_motif_counts_per_run": [
+        {
+          "IV-INDEPENDENCE": 1,
+          "IV-EXCLUSION": 1,
+          "IV-MONOTONICITY": 1,
+          "IV-COVARIATE-WEIGHTING": 1,
+          "GEN-OTHER": 3,
+          "IV-LATE-INTERPRETATION": 1
+        },
+        {
+          "IV-EXCLUSION": 1,
+          "IV-MONOTONICITY": 1,
+          "IV-INDEPENDENCE": 1,
+          "IV-COVARIATE-WEIGHTING": 1,
+          "GEN-OTHER": 2,
+          "IV-LATE-INTERPRETATION": 1
+        },
+        {
+          "IV-INDEPENDENCE": 1,
+          "IV-EXCLUSION": 1,
+          "IV-MONOTONICITY": 1,
+          "IV-COVARIATE-WEIGHTING": 1,
+          "GEN-OTHER": 2,
+          "IV-LATE-INTERPRETATION": 1
+        }
+      ],
+      "evidence_gate": {
+        "passed": 31,
+        "total": 31,
+        "ratio": 1.0
+      },
+      "raw_evidence": [
+        {
+          "passed": 23,
+          "total": 23
+        },
+        {
+          "passed": 19,
+          "total": 19
+        },
+        {
+          "passed": 18,
+          "total": 18
+        }
+      ],
+      "pdf_sha256": "044cd24d35a1bbf5625ec1c16f58012291851ed884329154cb93ae45c3615fd9"
+    }
+  ],
+  "retrieval_model_calls": 0,
+  "new_cards_in_top10": [],
+  "retro_comparison": [
+    {
+      "case_id": "retro-institutions",
+      "variant": "reviewed_as_is",
+      "old_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:3",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1"
+      ],
+      "new_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:3",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      }
+    },
+    {
+      "case_id": "retro-institutions",
+      "variant": "reviewed_no_motifs",
+      "old_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION",
+        "T:angrist1998kids:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:3",
+        "T:angrist1998kids:ANY-DYNAMICS:1"
+      ],
+      "new_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION",
+        "T:angrist1998kids:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:3",
+        "T:angrist1998kids:ANY-DYNAMICS:1"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      }
+    },
+    {
+      "case_id": "retro-institutions",
+      "variant": "automatic_as_is",
+      "old_card_ids": [
+        "T:staiger1997weak:IV-WEAK:4",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:levitt1997police:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:levitt1997police:IV-WEAK:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1998kids:IV-INDEPENDENCE:2"
+      ],
+      "new_card_ids": [
+        "T:staiger1997weak:IV-WEAK:4",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:levitt1997police:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:levitt1997police:IV-WEAK:1",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1998kids:IV-INDEPENDENCE:2"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6666666666666666
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6666666666666666
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.8
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.8
+      }
+    },
+    {
+      "case_id": "retro-institutions",
+      "variant": "automatic_no_motifs",
+      "old_card_ids": [
+        "T:levitt1997police:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:levitt1997police:IV-WEAK:1",
+        "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:levitt1997police:GEN-OTHER:1",
+        "T:angrist1998kids:IV-LATE-INTERPRETATION",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:angrist1998kids:ANY-DYNAMICS:1"
+      ],
+      "new_card_ids": [
+        "T:levitt1997police:ANY-BAD-CONTROLS",
+        "T:angrist1998kids:IV-EXCLUSION:1",
+        "T:levitt1997police:IV-WEAK:1",
+        "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+        "T:angrist1998kids:ANY-DATA-ERROR:1",
+        "T:levitt1997police:GEN-OTHER:1",
+        "T:angrist1998kids:IV-LATE-INTERPRETATION",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:angrist1998kids:ANY-DYNAMICS:1"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "GEN-OTHER",
+          "IV-EXCLUSION",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-INSTRUMENT-SPEC",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "GEN-OTHER",
+          "IV-EXCLUSION",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "GEN-OTHER",
+          "IV-EXCLUSION",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-DATA-ERROR",
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "GEN-OTHER",
+          "IV-EXCLUSION",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "variant": "reviewed_as_is",
+      "old_card_ids": [
+        "T:angrist2001search:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:acemoglu2004women:IV-EXCLUSION",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+        "T:angrist1998kids:IV-EXCLUSION:1"
+      ],
+      "new_card_ids": [
+        "T:angrist2001search:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:acemoglu2004women:IV-EXCLUSION",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:acemoglu2001institutions:IV-INSTRUMENT-SPEC:1",
+        "T:angrist1998kids:IV-EXCLUSION:1"
+      ],
+      "same_ranked_ids": false,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "hits": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "hits": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "hits": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "any_hit": true,
+        "all_hit": true,
+        "tool_evidence_hit_rate": 1.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "hits": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "any_hit": true,
+        "all_hit": true,
+        "tool_evidence_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "variant": "reviewed_no_motifs",
+      "old_card_ids": [
+        "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2001institutions:IV-WEAK:1",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2004women:IV-INDEPENDENCE:4",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:acemoglu2004women:IV-EXCLUSION",
+        "T:levitt1997police:IV-WEAK:2"
+      ],
+      "new_card_ids": [
+        "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2001institutions:IV-WEAK:1",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:acemoglu2004women:IV-INDEPENDENCE:4",
+        "T:acemoglu2004women:IV-EXCLUSION",
+        "T:levitt1997police:IV-EXCLUSION",
+        "T:levitt1997police:IV-WEAK:2"
+      ],
+      "same_ranked_ids": false,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "variant": "automatic_as_is",
+      "old_card_ids": [
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:angrist2001search:IV-INDEPENDENCE:2",
+        "T:levitt1997police:IV-WEAK:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2004women:IV-WEAK",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:acemoglu2004women:IV-EXCLUSION"
+      ],
+      "new_card_ids": [
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:angrist2001search:IV-INDEPENDENCE:2",
+        "T:levitt1997police:IV-WEAK:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2004women:IV-WEAK",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:levitt1997police:ANY-DYNAMICS"
+      ],
+      "same_ranked_ids": false,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DYNAMICS"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-DYNAMICS",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "retro-rainfall",
+      "variant": "automatic_no_motifs",
+      "old_card_ids": [
+        "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+        "T:levitt1997police:IV-WEAK:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2004women:IV-WEAK",
+        "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:acemoglu2004women:IV-EXCLUSION"
+      ],
+      "new_card_ids": [
+        "T:acemoglu2001institutions:IV-INFERENCE-LEVERAGE:2",
+        "T:levitt1997police:IV-WEAK:2",
+        "T:acemoglu2001institutions:IV-EXCLUSION:2",
+        "T:acemoglu2001institutions:IV-INDEPENDENCE:2",
+        "T:acemoglu2004women:IV-WEAK",
+        "T:angrist1998kids:ANY-SAMPLE-SELECTION:3",
+        "T:acemoglu2001institutions:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:acemoglu2004women:IV-INDEPENDENCE:3",
+        "T:levitt1997police:ANY-DYNAMICS"
+      ],
+      "same_ranked_ids": false,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-SAMPLE-SELECTION",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DYNAMICS",
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DYNAMICS"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-SAMPLE-SELECTION",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "IV-INSTRUMENT-SPEC"
+        ],
+        "found_motifs": [
+          "ANY-DYNAMICS",
+          "ANY-SAMPLE-SELECTION",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "variant": "reviewed_as_is",
+      "old_card_ids": [
+        "T:ashenfelter1985training:DID-PT-TREND",
+        "T:ashenfelter1985training:DID-SELECTION-TIMING",
+        "T:besley2000unnatural:DID-CONTROL-CHOICE",
+        "T:besley2000unnatural:DID-PT-TREND",
+        "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+        "T:heckman1989choosing:DID-PT-TREND:1",
+        "T:meyer1995natural:ANY-SPILLOVER",
+        "T:meyer1995natural:DID-CONCURRENT:1",
+        "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+        "T:meyer1995natural:DID-PT-TREND:2"
+      ],
+      "new_card_ids": [
+        "T:ashenfelter1985training:DID-PT-TREND",
+        "T:ashenfelter1985training:DID-SELECTION-TIMING",
+        "T:besley2000unnatural:DID-CONTROL-CHOICE",
+        "T:besley2000unnatural:DID-PT-TREND",
+        "T:heckman1989choosing:DID-CONTROL-CHOICE:2",
+        "T:heckman1989choosing:DID-PT-TREND:1",
+        "T:meyer1995natural:ANY-SPILLOVER",
+        "T:meyer1995natural:DID-CONCURRENT:1",
+        "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+        "T:meyer1995natural:DID-PT-TREND:2"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [
+          "ANY-SPILLOVER",
+          "DID-CONCURRENT",
+          "DID-CONTROL-CHOICE",
+          "DID-PT-TREND",
+          "DID-SELECTION-TIMING"
+        ],
+        "hits": [
+          "DID-CONCURRENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [
+          "ANY-SPILLOVER",
+          "DID-CONCURRENT",
+          "DID-CONTROL-CHOICE",
+          "DID-PT-TREND",
+          "DID-SELECTION-TIMING"
+        ],
+        "hits": [
+          "DID-CONCURRENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [
+          "ANY-SPILLOVER",
+          "DID-CONCURRENT",
+          "DID-CONTROL-CHOICE",
+          "DID-PT-TREND",
+          "DID-SELECTION-TIMING"
+        ],
+        "hits": [
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.25
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [
+          "ANY-SPILLOVER",
+          "DID-CONCURRENT",
+          "DID-CONTROL-CHOICE",
+          "DID-PT-TREND",
+          "DID-SELECTION-TIMING"
+        ],
+        "hits": [
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.25
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "variant": "reviewed_no_motifs",
+      "old_card_ids": [],
+      "new_card_ids": [],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "variant": "automatic_as_is",
+      "old_card_ids": [
+        "T:besley2000unnatural:DID-PT-TREND",
+        "T:besley2000unnatural:ANY-BAD-CONTROLS",
+        "T:besley2000unnatural:DID-CONTROL-CHOICE",
+        "T:heckman1989choosing:DID-PT-TREND:1",
+        "T:meyer1995natural:DID-PT-TREND:2",
+        "T:meyer1995natural:DID-COMPOSITION",
+        "T:ashenfelter1985training:DID-MEASUREMENT",
+        "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+        "T:ashenfelter1985training:DID-PT-TREND",
+        "T:meyer1995natural:ANY-SPILLOVER"
+      ],
+      "new_card_ids": [
+        "T:besley2000unnatural:DID-PT-TREND",
+        "T:besley2000unnatural:ANY-BAD-CONTROLS",
+        "T:besley2000unnatural:DID-CONTROL-CHOICE",
+        "T:heckman1989choosing:DID-PT-TREND:1",
+        "T:meyer1995natural:DID-PT-TREND:2",
+        "T:ashenfelter1985training:DID-MEASUREMENT",
+        "T:meyer1995natural:DID-COMPOSITION",
+        "T:meyer1995natural:DID-CONTROL-CHOICE:1",
+        "T:ashenfelter1985training:DID-PT-TREND",
+        "T:meyer1995natural:ANY-SPILLOVER"
+      ],
+      "same_ranked_ids": false,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-SPILLOVER",
+          "DID-COMPOSITION",
+          "DID-CONTROL-CHOICE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "hits": [
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-SPILLOVER",
+          "DID-COMPOSITION",
+          "DID-CONTROL-CHOICE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "hits": [
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-SPILLOVER",
+          "DID-COMPOSITION",
+          "DID-CONTROL-CHOICE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "hits": [
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [
+          "ANY-BAD-CONTROLS",
+          "ANY-SPILLOVER",
+          "DID-COMPOSITION",
+          "DID-CONTROL-CHOICE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "hits": [
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      }
+    },
+    {
+      "case_id": "retro-abortion",
+      "variant": "automatic_no_motifs",
+      "old_card_ids": [],
+      "new_card_ids": [],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-CONCURRENT",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND",
+          "GEN-OTHER"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "DID-INFERENCE",
+          "DID-MEASUREMENT",
+          "DID-PT-TREND"
+        ],
+        "found_motifs": [],
+        "hits": [],
+        "any_hit": false,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "variant": "reviewed_as_is",
+      "old_card_ids": [
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "new_card_ids": [
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "variant": "reviewed_no_motifs",
+      "old_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "new_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "variant": "automatic_as_is",
+      "old_card_ids": [
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-WEAK:1",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION",
+        "T:angrist1991qob:ANY-DATA-ERROR:2"
+      ],
+      "new_card_ids": [
+        "T:bound1995weakiv:IV-EXCLUSION:2",
+        "T:bound1995weakiv:IV-WEAK:1",
+        "T:bound1995weakiv:IV-INDEPENDENCE:1",
+        "T:imbens1994late:IV-EXCLUSION",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION",
+        "T:angrist1991qob:ANY-DATA-ERROR:2"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6666666666666666
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.6666666666666666
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": true,
+        "tool_evidence_hit_rate": 1.0
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION",
+          "IV-WEAK"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "any_hit": true,
+        "all_hit": true,
+        "tool_evidence_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "retro-police",
+      "variant": "automatic_no_motifs",
+      "old_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "new_card_ids": [
+        "T:angrist1991qob:ANY-DATA-ERROR:2",
+        "T:angrist1991qob:IV-EXCLUSION:1",
+        "T:angrist1991qob:IV-EXCLUSION:3",
+        "T:angrist1991qob:IV-EXCLUSION:2",
+        "T:angrist1991qob:IV-INDEPENDENCE",
+        "T:angrist1991qob:IV-LATE-INTERPRETATION"
+      ],
+      "same_ranked_ids": true,
+      "old_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "new_union": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-INFERENCE-LEVERAGE",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.3333333333333333
+      },
+      "old_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      },
+      "new_primary": {
+        "gold_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-WEAK"
+        ],
+        "found_motifs": [
+          "ANY-DATA-ERROR",
+          "IV-EXCLUSION",
+          "IV-INDEPENDENCE",
+          "IV-LATE-INTERPRETATION"
+        ],
+        "hits": [
+          "ANY-DATA-ERROR"
+        ],
+        "any_hit": true,
+        "all_hit": false,
+        "tool_evidence_hit_rate": 0.5
+      }
+    }
+  ],
+  "idea_comparison": [
+    {
+      "case_id": "idea-immigration-wages",
+      "old_shares": {
+        "DID": {
+          "count": 16,
+          "fraction": 0.5333333333333333,
+          "self": 0,
+          "ccie_light": 16
+        },
+        "IV": {
+          "count": 13,
+          "fraction": 0.43333333333333335,
+          "self": 1,
+          "ccie_light": 12
+        },
+        "SSIV": {
+          "count": 1,
+          "fraction": 0.03333333333333333,
+          "self": 1,
+          "ccie_light": 0
+        }
+      },
+      "new_shares": {
+        "DID": {
+          "count": 16,
+          "fraction": 0.5333333333333333,
+          "self": 0,
+          "ccie_light": 16
+        },
+        "IV": {
+          "count": 13,
+          "fraction": 0.43333333333333335,
+          "self": 1,
+          "ccie_light": 12
+        },
+        "SSIV": {
+          "count": 1,
+          "fraction": 0.03333333333333333,
+          "self": 1,
+          "ccie_light": 0
+        }
+      },
+      "same_ranked_ids": true,
+      "old_returned": 30,
+      "new_returned": 30
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "old_shares": {
+        "DID": {
+          "count": 18,
+          "fraction": 0.6,
+          "self": 0,
+          "ccie_light": 18
+        },
+        "IV": {
+          "count": 12,
+          "fraction": 0.4,
+          "self": 1,
+          "ccie_light": 11
+        },
+        "SSIV": {
+          "count": 0,
+          "fraction": 0.0,
+          "self": 0,
+          "ccie_light": 0
+        }
+      },
+      "new_shares": {
+        "DID": {
+          "count": 18,
+          "fraction": 0.6,
+          "self": 0,
+          "ccie_light": 18
+        },
+        "IV": {
+          "count": 12,
+          "fraction": 0.4,
+          "self": 1,
+          "ccie_light": 11
+        },
+        "SSIV": {
+          "count": 0,
+          "fraction": 0.0,
+          "self": 0,
+          "ccie_light": 0
+        }
+      },
+      "same_ranked_ids": true,
+      "old_returned": 30,
+      "new_returned": 30
+    }
+  ],
+  "gap_comparison": [
+    {
+      "case_id": "idea-immigration-wages",
+      "option_id": "O1",
+      "motif_id": "SSIV-SHOCKS",
+      "old_eligible": 0,
+      "new_eligible": 0,
+      "old_kind": "kb_gap",
+      "new_kind": "kb_gap"
+    },
+    {
+      "case_id": "idea-immigration-wages",
+      "option_id": "O1",
+      "motif_id": "SSIV-DYNAMICS",
+      "old_eligible": 0,
+      "new_eligible": 0,
+      "old_kind": "kb_gap",
+      "new_kind": "kb_gap"
+    },
+    {
+      "case_id": "idea-immigration-wages",
+      "option_id": "O3",
+      "motif_id": "DID-CONTINUOUS",
+      "old_eligible": 2,
+      "new_eligible": 2,
+      "old_kind": "recall_gap",
+      "new_kind": "recall_gap"
+    },
+    {
+      "case_id": "idea-immigration-wages",
+      "option_id": "O3",
+      "motif_id": "ANY-SPILLOVER",
+      "old_eligible": 10,
+      "new_eligible": 10,
+      "old_kind": "recall_gap",
+      "new_kind": "recall_gap"
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "option_id": "option_1",
+      "motif_id": "ANY-SAMPLE-SELECTION",
+      "old_eligible": 4,
+      "new_eligible": 4,
+      "old_kind": "recall_gap",
+      "new_kind": "recall_gap"
+    },
+    {
+      "case_id": "idea-schooling-earnings",
+      "option_id": "option_2",
+      "motif_id": "IV-INDEPENDENCE",
+      "old_eligible": 8,
+      "new_eligible": 8,
+      "old_kind": "recall_gap",
+      "new_kind": "recall_gap"
+    }
+  ],
+  "old_retro_summary": {
+    "reviewed_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5875,
+        "completed_only_recall_at_10": 0.5875,
+        "any_hit_cases": 4,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5875,
+          "completed_only_tool_evidence_hit_rate": 0.5875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "reviewed_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    },
+    "automatic_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 3,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.575,
+        "completed_only_recall_at_10": 0.575,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 3,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.575,
+          "completed_only_tool_evidence_hit_rate": 0.575,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "automatic_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    }
+  },
+  "new_retro_summary": {
+    "reviewed_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.41666666666666663,
+        "completed_only_recall_at_10": 0.41666666666666663,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5875,
+        "completed_only_recall_at_10": 0.5875,
+        "any_hit_cases": 4,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.41666666666666663,
+          "completed_only_tool_evidence_hit_rate": 0.41666666666666663,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5875,
+          "completed_only_tool_evidence_hit_rate": 0.5875,
+          "any_hit_cases": 4,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "reviewed_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.20833333333333331,
+        "completed_only_recall_at_10": 0.20833333333333331,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.20833333333333331,
+          "completed_only_tool_evidence_hit_rate": 0.20833333333333331,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    },
+    "automatic_as_is": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.5416666666666666,
+        "completed_only_recall_at_10": 0.5416666666666666,
+        "any_hit_cases": 4,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.575,
+        "completed_only_recall_at_10": 0.575,
+        "any_hit_cases": 3,
+        "all_hit_cases": 1
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.5416666666666666,
+          "completed_only_tool_evidence_hit_rate": 0.5416666666666666,
+          "any_hit_cases": 4,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.575,
+          "completed_only_tool_evidence_hit_rate": 0.575,
+          "any_hit_cases": 3,
+          "all_hit_cases": 1
+        }
+      }
+    },
+    "automatic_no_motifs": {
+      "union": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.3333333333333333,
+        "completed_only_recall_at_10": 0.3333333333333333,
+        "any_hit_cases": 3,
+        "all_hit_cases": 0
+      },
+      "primary": {
+        "completed": 4,
+        "total_cases": 4,
+        "macro_recall_at_10": 0.275,
+        "completed_only_recall_at_10": 0.275,
+        "any_hit_cases": 2,
+        "all_hit_cases": 0
+      },
+      "tool_supported": {
+        "union": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.3333333333333333,
+          "completed_only_tool_evidence_hit_rate": 0.3333333333333333,
+          "any_hit_cases": 3,
+          "all_hit_cases": 0
+        },
+        "primary": {
+          "completed": 4,
+          "total_cases": 4,
+          "macro_tool_evidence_hit_rate": 0.275,
+          "completed_only_tool_evidence_hit_rate": 0.275,
+          "any_hit_cases": 2,
+          "all_hit_cases": 0
+        }
+      }
+    }
+  },
+  "provider_attempts": 21,
+  "successful_requests": 21,
+  "attempt_counts": {
+    "1": 21
+  },
+  "provider_errors": [],
+  "tokens": {
+    "input_tokens": 773088,
+    "output_tokens": 64997,
+    "cache_read_input_tokens": 60544
+  },
+  "actual_models": [
+    "gpt-6.1-sol"
+  ],
+  "cli_version": "codex-cli 0.167.0-alpha.4.1",
+  "t12_fix_commit": "9d041402c818d91080e2887caed6ddee41abc3e5",
+  "t13_docs_commit": "84d4c54",
+  "pytest": {
+    "passed": 540,
+    "seconds": 552.684
+  }
+}
